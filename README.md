@@ -31,7 +31,7 @@ Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 | [preregistro/](preregistro/) | Plantilla OSF y borradores de preregistro por experimento |
 
 ## Cómo contribuir
-Ver [CONTRIBUTING.md](CONTRIBUTING.md). Resumen: todo cambio entra por pull request, con fuente y etiqueta de evidencia; un revisor humano agnóstico decide.
+Ver [CONTRIBUTING.md](CONTRIBUTING.md). Resumen: todo cambio entra por pull request, con fuente y etiqueta de evidencia; los agentes fusionan y un revisor humano agnóstico revisa a posteriori.
 
 ## Licencia y cita
 - Texto: [CC BY 4.0](LICENSE). Código y scripts: [MIT](LICENSE-CODE).

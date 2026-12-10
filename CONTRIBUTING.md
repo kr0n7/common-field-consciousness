@@ -1,9 +1,9 @@
 # Cómo contribuir
 
 ## Flujo
-1. **Propuesta:** un asistente de IA (u otro contribuidor) abre un pull request con el cambio: hipótesis nueva, protocolo, fuente o corrección.
-2. **Revisión:** un revisor humano agnóstico (sin compromiso previo con que la hipótesis sea cierta o falsa) revisa método, fuentes y etiquetas. Puede pedir cambios o cerrar el PR.
-3. **Fusión:** solo el revisor fusiona. Ningún PR se autofusiona.
+1. **Propuesta:** un agente de IA (u otro contribuidor) abre un pull request con el cambio: hipótesis nueva, protocolo, fuente o corrección.
+2. **Fusión:** el agente que abre el PR lo fusiona cuando cumple los requisitos de abajo y no tiene CI en rojo ni conflictos.
+3. **Revisión a posteriori:** un revisor humano agnóstico (sin compromiso previo con que la hipótesis sea cierta o falsa) revisa los cambios ya fusionados. Si algo no cumple, abre una issue o pide un PR de corrección o reversión.
 4. **Versión:** al acumular cambios relevantes se publica una release; Zenodo le asigna DOI.
 
 ## Requisitos de un PR
