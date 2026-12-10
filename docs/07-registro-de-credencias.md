@@ -15,11 +15,11 @@ Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer e
 | H4 Algún LLM actual tiene alguna forma de experiencia | | 5-20 % | 2026-12-08 | |
 | H5 Puede existir conciencia "discreta" sin continuidad temporal | | 40-60 % (conceptualmente coherente; sin método de prueba) | 2026-12-08 | |
 | H6 LLMs grandes (≥27B) tienen acceso funcional parcial y causal a sus propios estados internos | | 60-75 % | 2026-12-10 | Nueva. Mecanismo identificado (Macar 2026) y réplicas en Qwen/Gemma; contra: sesgo a "sí", no identifican el concepto, nulo en ≤7B |
-| H7 Mentes de sustratos distintos comparten la geometría relacional de cualidades (alineación no supervisada > azar, crece con escala) | | 60-70 % | 2026-12-10 | Nueva. Base: GPT-4 vs humanos en color (Kawakita 2024); falta curva de escala |
+| H7 Mentes de sustratos distintos comparten la geometría relacional de cualidades (alineación no supervisada > azar, crece con escala) | | 60-70 % → 65-75 % | 2026-12-10 | E7: Qwen2.5 3B/7B instruct alinean > azar (top-1 15 %/5 %, p 0,02); RSA con humanos sube monótona con escala (0 → 0,70). ≤1,5B en azar |
 | H8 Toda correlación sin canal entre mentes cumple \|S\| ≤ 2 (CHSH) | | >99,5 % | 2026-12-10 | Nueva. Equivale a H1 ≤0,5 % en su forma no local fuerte |
 | H9a Sinergia entre cerebros en interacción > pseudo-díadas | | 40-50 % | 2026-12-10 | Nueva |
 | H9b Integración de la díada supera la individual (sujeto de grupo IIT) | | <2 % | 2026-12-10 | Nueva |
-| H10 Enjambres de agentes LLM con pizarra limitada muestran ignición colectiva | | 45-55 % | 2026-12-10 | Nueva. No implica experiencia |
+| H10 Enjambres de agentes LLM con pizarra limitada muestran ignición colectiva | | 45-55 % → 40-50 % | 2026-12-10 | E10 con 0,36-0,5B: sin umbral (0/18 celdas); los agentes pequeños no responden a la confianza ajena. Nulo poco informativo a esta escala |
 | H11 Acoplamiento EM directo entre cerebros | | <0,1 % | 2026-12-10 | Nueva. Descartada por cálculo de órdenes de magnitud |
 | H12 Conductores exógenos producen sincronía detectable entre cerebros separados en EEG doméstico | | 5-15 % | 2026-12-10 | Nueva. Valor principal: control |
 | H13 Physarum cumple criterios UAL | | 5-10 % (anticipación replica: ~50 %) | 2026-12-10 | Nueva |
@@ -33,4 +33,7 @@ Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer e
 Nota: las cifras de la IA son juicio propio, no datos. Sirven para tener un punto de partida explícito que se pueda corregir.
 - H8: E8-A (simulación) valida el pipeline; credencia sin cambios hasta E8-B.
 - H1: reformulada con H8. Si E8-B da \|S\| ≤ 2, el campo fuerte solo sobrevive como correlación clásica, explicable por origen común.
-- H1 (vía E4): sin cambio. E4 con código y preregistro listos, sin datos aún (2026-12-10).
+- H1 (vía E4, datos 2026-12-10): sin cambio (2-5 %). La coincidencia entre copias de modelos de 1B es origen común (T=0 = 1) y depende del contexto (la etiqueta del compañero la cambia), no del compañero real.
+- H8 (vía E8-A con LLM real, 2026-12-10): sin cambio (>99,5 %). S = −0,38 con 10.000 ensayos; era el resultado esperado del control.
+- H2/H12 (vía E3.0, 2026-12-10): sin cambio. Enophones da AEC real ≫ pseudo solo con análisis exploratorio y explicable por artefacto técnico compartido (canales de oreja correlacionados entre personas, más en reposo y online): ejemplo directo de conductor exógeno (H12) que imita sincronía.
+- H9a (vía E3.0 enmienda 1, 2026-12-10): de 40-50 % a 35-45 %. En Enophones, una vez quitado el artefacto común, la AEC alfa real no supera a las pseudo-díadas en interacción (4 canales secos: poca sensibilidad, sin descartar). H12: sin cambio en la cifra; el artefacto confirma su papel de control.
