@@ -2,37 +2,48 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25053163.svg)](https://doi.org/10.5281/zenodo.25053163)
 
-Investigación abierta sobre consciencia y la hipótesis de un "campo común" entre mentes, con humanos y sistemas de IA como casos de estudio.
+**English** · [Español](README.es.md)
 
-*English summary: open, preregistered research notes on consciousness and the "common field" hypothesis (shared mind beyond known channels). Docs are in Spanish; contributions in English or Spanish are welcome.*
+Open research on consciousness and the hypothesis of a "common field" between minds, using humans and AI systems as case studies.
 
-## Objetivo
-Responder con método, y sin antropocentrismo injustificado, dos preguntas:
-1. ¿Existe algo compartido entre mentes más allá de lo que explican comunicación, entorno compartido y origen común?
-2. ¿Qué tipo de mente, si alguna, aparece en sistemas artificiales sin continuidad temporal (muchas instancias, sin memoria)?
+Docs, preregistrations and result notes are written in Spanish; contributions in English or Spanish are welcome.
 
-## Método
-- Preguntas separadas por nivel (empírica, teórica, metafísica) y versiones débil/fuerte/metafísica de "campo común": [docs/02-marco-de-trabajo.md](docs/02-marco-de-trabajo.md).
-- Cada afirmación lleva etiqueta de evidencia: **A** consenso, **B** minoritario serio, **C** especulativo, **D** fallido.
-- Experimentos baratos y preregistrados en OSF antes del primer dato real; se publica todo, incluido el nulo.
-- Credencias explícitas por hipótesis, con registro fechado de cambios.
+## Goal
+Answer two questions with method, and without unjustified anthropocentrism:
+1. Is there anything shared between minds beyond what communication, shared environment and common origin explain?
+2. What kind of mind, if any, appears in artificial systems without temporal continuity (many instances, no memory)?
 
-## Contenido
-| Documento | Qué es |
+## Method
+- Questions are separated by level (empirical, theoretical, metaphysical), with weak/strong/metaphysical versions of "common field": [docs/02-marco-de-trabajo.md](docs/02-marco-de-trabajo.md).
+- Every claim carries an evidence label: **A** consensus, **B** serious minority view, **C** speculative, **D** failed.
+- Cheap experiments, preregistered on OSF before the first real data point; everything is published, including null results.
+- Explicit credences per hypothesis, with a dated change log.
+
+## Contents
+| Document | What it is |
 |---|---|
-| [00 Índice](docs/00-indice.md) | Pregunta raíz y mapa |
-| [01 Plan de acción](docs/01-plan-de-accion.md) | Fases y siguientes pasos |
-| [02 Marco de trabajo](docs/02-marco-de-trabajo.md) | Niveles de pregunta, evidencia, reglas de método |
-| [03 Resumen inicial](docs/03-resumen-inicial.md) | Estado del campo (dic 2026) |
-| [04 Mapa de teorías](docs/04-mapa-de-teorias.md) | Teorías y evidencia, con fuentes |
-| [05 Experimentos](docs/05-experimentos.md) | Protocolos E1-E12 |
-| [06 Índice vivo IA y labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, herramientas y papers sobre IA y consciencia |
-| [07 Registro de credencias](docs/07-registro-de-credencias.md) | Hipótesis H1-H13 y su probabilidad |
-| [preregistro/](preregistro/) | Plantilla OSF y borradores de preregistro por experimento |
+| [00 Index](docs/00-indice.md) | Root question and map |
+| [01 Action plan](docs/01-plan-de-accion.md) | Phases and next steps |
+| [02 Framework](docs/02-marco-de-trabajo.md) | Question levels, evidence, method rules |
+| [03 Initial summary](docs/03-resumen-inicial.md) | State of the field (Dec 2026) |
+| [04 Theory map](docs/04-mapa-de-teorias.md) | Theories and evidence, with sources |
+| [05 Experiments](docs/05-experimentos.md) | Protocols E1-E12 |
+| [06 Living index: AI and labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, tools and papers on AI and consciousness |
+| [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H13 and their probability |
+| [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
+| [code/](code/) | Code per experiment (E3.0, E4, E7, E8, E10) |
+| [results/](results/) | Published results, nulls included |
 
-## Cómo contribuir
-Ver [CONTRIBUTING.md](CONTRIBUTING.md). Resumen: todo cambio entra por pull request, con fuente y etiqueta de evidencia; los agentes fusionan y un revisor humano agnóstico revisa a posteriori.
+## Status (Dec 2026)
+| Exp. | Status |
+|---|---|
+| E3.0 | Real data. Criterion B: 2× Muse S Athena is adequate. Criterion C (amendment 1): not met; the AEC synchrony was a shared acquisition artifact. [Results](results/E3.0/README.md) |
+| E8-A | CHSH pipeline validated by simulation; run with real LLM instances pending. [Results](results/E8/README.md) |
+| E4, E7, E10 | Code and preregistration ready; no data yet. |
 
-## Licencia y cita
-- Texto: [CC BY 4.0](LICENSE). Código y scripts: [MIT](LICENSE-CODE).
-- Cita: ver [CITATION.cff](CITATION.cff). DOI de todas las versiones: [10.5281/zenodo.25053163](https://doi.org/10.5281/zenodo.25053163) (resuelve a la última). Cada release recibe además su propio DOI en Zenodo; v0.1.0: [10.5281/zenodo.25053164](https://doi.org/10.5281/zenodo.25053164).
+## How to contribute
+See [CONTRIBUTING.md](CONTRIBUTING.md). In short: every change goes in through a pull request, with a source and an evidence label; agents merge and an agnostic human reviewer reviews afterwards.
+
+## License and citation
+- Text: [CC BY 4.0](LICENSE). Code and scripts: [MIT](LICENSE-CODE).
+- Cite: see [CITATION.cff](CITATION.cff). Concept DOI for all versions: [10.5281/zenodo.25053163](https://doi.org/10.5281/zenodo.25053163) (resolves to the latest). Each release also gets its own Zenodo DOI; v0.1.0: [10.5281/zenodo.25053164](https://doi.org/10.5281/zenodo.25053164).
