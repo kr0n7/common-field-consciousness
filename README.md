@@ -38,8 +38,10 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | Exp. | Status |
 |---|---|
 | E3.0 | Real data. Criterion B: 2× Muse S Athena is adequate. Criterion C (amendment 1): not met; the AEC synchrony was a shared acquisition artifact. [Results](results/E3.0/README.md) |
-| E8-A | CHSH pipeline validated by simulation; run with real LLM instances pending. [Results](results/E8/README.md) |
-| E4, E7, E10 | Code and preregistration ready; no data yet. |
+| E4 | First real run with open 1-1.5B models on CPU; large models and human condition pending. [Results](results/E4/README.md) |
+| E7 | Real data (Kawakita 2024, 426 participants) vs Qwen2.5 0.5B-7B. Unsupervised GW alignment above chance from 3B instruct (top-1 15 %, 7B 5 %; p = 0.02); RSA with humans rises with scale (0 to 0.70). [Results](results/E7/README.md) |
+| E8-A | Pipeline validated by simulation; real run with two Qwen2.5-1.5B instances: S = −0.38, game 45 % (local bound 75 %), clean audit. [Results](results/E8/README.md) |
+| E10 | 1,800 trials with Qwen2.5-0.5B and SmolLM2-360M: no sharp threshold in 0/18 cells. Null at this scale; repeat with ≥ 3B. [Results](results/E10/README.md) |
 
 ## How to contribute
 See [CONTRIBUTING.md](CONTRIBUTING.md). In short: every change goes in through a pull request, with a source and an evidence label; agents merge and an agnostic human reviewer reviews afterwards.
