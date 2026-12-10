@@ -12,7 +12,7 @@ Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-exp
 ## Diseño
 - N = 4, 8, 16 agentes LLM; pizarra de k entradas por ronda; señal inyectada en un agente con 10 niveles de fuerza; R rondas.
 - Controles: solo vecinos; pizarra sin límite.
-- Modelos de familias distintas. **POR FIJAR:** k, R, modelos, repeticiones por celda.
+- Modelos de familias distintas. **Fijado (2026-12-10, antes de datos):** k = 2, R = 4 (+ ronda inicial), niveles de confianza de la señal 55-100 % en pasos de 5, modelos Qwen2.5-0.5B-Instruct y SmolLM2-360M-Instruct (CPU, lectura de logits), 5-10 réplicas por celda según tiempo de cómputo. Implementación: [code/E10](../code/E10/README.md).
 
 ## Análisis
-- Ajuste sigmoide vs lineal por condición (ΔAIC ≥ 10 como criterio). Pendiente del umbral vs N.
+- Ajuste sigmoide 4p vs lineal por modelo × condición × N (AIC gaussiano). Umbral nítido = ΔAIC ≥ 10 y amplitud ≥ 0,3. H2: pendiente de x0 frente a log2 N < 0 en pizarra limitada. Métrica primaria: proporción que adopta B; secundaria: P(B) media. IC de x0 por bootstrap (200).
