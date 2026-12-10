@@ -88,6 +88,9 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Fase B (humanos):** parejas en lugares distintos, ajustes de QRNG locales revelados a la vez (ventana < tiempo de cualquier comunicación), respuestas ±1. Optimizar a priori las preguntas para maximizar S clásico (sin trampa: se fija con piloto aparte).
 - **Potencia:** SE(S) ≈ 2/√n por combinación; S = 2,1 vs 2 (unilateral, potencia 0,8) ⇒ ~2.500 ensayos por combinación, ~10.000 en total. Viable online.
 - **Valor:** convierte H1 en un número con límite teórico exacto. Cualquier correlación de "campo" que quepa en \|S\| ≤ 2 se explica por origen común.
+- **Estado E8-A (2026-12-10, simulación, repo `code/E8/` y `results/E8/`):** 13 modelos de verdad conocida × 1.000 réplicas de 10.000 ensayos. Locales (origen común, ruido, memoria, salida compartida) → S ≤ 2, falsos S>2 ≈ 5 % en la frontera (nominal). Control cuántico S = 2,83 y S = 2,1 detectados (potencia 0,90 a 2.500/combinación; 0,8 se alcanza con ~2.000). Fugas con señalización, RNG sesgado y postselección (marcada o silenciosa) → marcadas como INVÁLIDO ≥ 98 %. Fuga óptima tipo caja PR → marcada solo si supera 2√2.
+- **Lo que la estadística no puede ver** (fuga PR con S ≤ 2√2, superdeterminismo con ajustes en apariencia uniformes): dan "S>2 limpio". Requisitos de diseño para E8-B: ajustes generados localmente y revelados solo tras registrar la respuesta, sello temporal de ambos lados, nº de ensayos fijado de antemano y ensayos perdidos registrados (cuentan como derrota).
+- **Análisis fijado:** primario = juego CHSH (P(ganar) ≤ 3/4 local; p binomial exacta, válida con memoria entre ensayos); secundario = z de S contra 2 con IC bootstrap y BF10 (H1: S ~ U(2, 2√2)). Auditoría (α = 0,01, Bonferroni): no-señalización en marginales, uniformidad e independencia de ajustes, pérdidas, S > 2√2.
 
 ## E9. Sinergia e integración en díadas (H9, 0 €, reutiliza E3.0)
 - **Datos:** Enophones y EMBRACE (ver E3.0).

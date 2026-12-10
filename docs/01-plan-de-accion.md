@@ -31,7 +31,7 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 - [ ] Mantener [06 Índice vivo IA y labs](06-indice-vivo-ia-y-labs.md) (revisión mensual).
 
 ## Fase 3b. Hipótesis propias (H7-H13, desde 2026-12-10)
-- [ ] E8-A (CHSH con LLM): auditoría de pipeline, 0 €.
+- [ ] E8-A (CHSH con LLM): auditoría de pipeline, 0 €. Simulación hecha 2026-12-10: pipeline validado (repo `code/E8/`, `results/E8/`). Falta la corrida con instancias LLM reales (`llm_trials.py`, preguntas por fijar con piloto).
 - [ ] E7 (alineación de color por escala), E9 (sinergia en díadas públicas), E10 (ignición colectiva en agentes).
 - [ ] E11 dentro de E3; E8-B y E12 opcionales.
 

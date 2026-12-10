@@ -17,4 +17,10 @@ Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-exp
 - ~2.500 ensayos por combinación (~10.000 en total) para S = 2,1 vs 2, unilateral, potencia 0,8 (SE(S) ≈ 2/√n).
 
 ## Análisis
-- Primario: S con IC; prueba unilateral contra 2. Bayes factor. **POR FIJAR:** prior y ventana temporal exacta.
+Pipeline validado por simulación (E8-A): [code/E8/](../code/E8/), resultados en [results/E8/validacion.md](../results/E8/validacion.md).
+- Primario: juego CHSH, victoria si x·y = signo(a,b); bajo modelo local P(ganar) ≤ 3/4 por ensayo aun con memoria ⇒ p = P(Bin(n, 3/4) ≥ victorias), unilateral, α = 0,05. Ensayos perdidos cuentan como derrota.
+- Secundario: S con IC 95 % (bootstrap estratificado por combinación), z unilateral contra 2; BF10 con H0: S = 2 y H1: S ~ U(2, 2√2) (propuesta).
+- Auditoría (α = 0,01, Bonferroni por bloque); cualquier fallo invalida la sesión: no-señalización en marginales, uniformidad e independencia de ajustes, tasa de pérdidas > 5 % u heterogénea, ensayos registrados < plan, S > 2√2.
+- Muestreo: potencia 0,8 para S = 2,1 con ~2.000 ensayos por combinación; se mantienen 2.500 (potencia 0,90) por margen frente a pérdidas.
+- Requisitos de diseño (no detectables estadísticamente): ajustes generados localmente y revelados tras registrar la respuesta; sellos temporales en ambos lados; nº de ensayos fijado antes de empezar.
+- **POR FIJAR:** ventana temporal exacta y preguntas (piloto aparte).
