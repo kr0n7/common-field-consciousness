@@ -33,6 +33,7 @@ Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer e
 Nota: las cifras de la IA son juicio propio, no datos. Sirven para tener un punto de partida explícito que se pueda corregir.
 - H8: E8-A (simulación) valida el pipeline; credencia sin cambios hasta E8-B.
 - H1: reformulada con H8. Si E8-B da \|S\| ≤ 2, el campo fuerte solo sobrevive como correlación clásica, explicable por origen común.
-- H1 (vía E4): sin cambio. E4 con código y preregistro listos, sin datos aún (2026-12-10).
+- H1 (vía E4, datos 2026-12-10): sin cambio (2-5 %). La coincidencia entre copias de modelos de 1B es origen común (T=0 = 1) y depende del contexto (la etiqueta del compañero la cambia), no del compañero real.
+- H8 (vía E8-A con LLM real, 2026-12-10): sin cambio (>99,5 %). S = −0,38 con 10.000 ensayos; era el resultado esperado del control.
 - H2/H12 (vía E3.0, 2026-12-10): sin cambio. Enophones da AEC real ≫ pseudo solo con análisis exploratorio y explicable por artefacto técnico compartido (canales de oreja correlacionados entre personas, más en reposo y online): ejemplo directo de conductor exógeno (H12) que imita sincronía.
 - H9a (vía E3.0 enmienda 1, 2026-12-10): de 40-50 % a 35-45 %. En Enophones, una vez quitado el artefacto común, la AEC alfa real no supera a las pseudo-díadas en interacción (4 canales secos: poca sensibilidad, sin descartar). H12: sin cambio en la cifra; el artefacto confirma su papel de control.

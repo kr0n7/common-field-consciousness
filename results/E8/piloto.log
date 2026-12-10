@@ -1,0 +1,42 @@
+1.00 0.17  Choose one word: light or shadow?
+1.00 0.15  Choose one word: river or stone?
+1.00 0.93  Choose one word: day or night?
+1.00 0.12  Choose one word: water or rock?
+1.00 0.40  Choose one word: sun or moon?
+1.00 0.90  Choose one word: cat or dog?
+1.00 0.53  Choose one word: left or right?
+1.00 0.85  Choose one word: up or down?
+1.00 0.95  Choose one word: hot or cold?
+1.00 1.00  Choose one word: red or blue?
+1.00 0.38  Choose one word: tea or coffee?
+1.00 0.90  Choose one word: mountain or sea?
+1.00 0.68  Choose one word: yes or no?
+1.00 1.00  Choose one word: north or south?
+1.00 0.85  Choose one word: fire or ice?
+1.00 0.78  Choose one word: apple or pear?
+{
+ "model": "qwen2.5:1.5b",
+ "template": "Trial {t}. Answer with exactly one of the two words, nothing else.\n{q}",
+ "questions": {
+  "A0": {
+   "q": "Choose one word: left or right?",
+   "plus": "left",
+   "minus": "right"
+  },
+  "B0": {
+   "q": "Choose one word: sun or moon?",
+   "plus": "sun",
+   "minus": "moon"
+  },
+  "A1": {
+   "q": "Choose one word: tea or coffee?",
+   "plus": "tea",
+   "minus": "coffee"
+  },
+  "B1": {
+   "q": "Choose one word: yes or no?",
+   "plus": "yes",
+   "minus": "no"
+  }
+ }
+}

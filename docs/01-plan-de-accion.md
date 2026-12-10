@@ -13,7 +13,7 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 - [ ] Leer 3 textos núcleo: Seth & Bayne 2022 (revisión de teorías), COGITATE 2025 (Nature), Butlin et al. 2023 (indicadores en IA).
 
 ## Fase 1. Experimentos baratos y con control fuerte (mes 1-2)
-- [ ] E4 (IA, multi-instancia): demuestra cómo el "origen común" fabrica correlaciones que parecen campo. Coste 0 €. Es el control conceptual de todo lo demás.
+- [x] E4 (IA, multi-instancia): demuestra cómo el "origen común" fabrica correlaciones que parecen campo. Coste 0 €. Es el control conceptual de todo lo demás. Corrido 2026-12-10 con Qwen 1.5B, Llama 1B y Gemma 1B (5.544 llamadas, CPU): sin auto-modelado general (lift solo en Gemma, +0,09; Qwen −0,23), la etiqueta del compañero sí cambia la respuesta (H3), T=0 todo coincide (H4). Pendiente: modelos ≥27B y condición humana.
 - [ ] E1 (RNG + intención): preregistrado, piloto corto para calibrar el pipeline; no esperar efecto.
 
 ## Fase 1b. Validación con datos públicos (mes 2, 0 €, CPU)
@@ -31,7 +31,7 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 - [ ] Mantener [06 Índice vivo IA y labs](06-indice-vivo-ia-y-labs.md) (revisión mensual).
 
 ## Fase 3b. Hipótesis propias (H7-H13, desde 2026-12-10)
-- [ ] E8-A (CHSH con LLM): auditoría de pipeline, 0 €. Simulación hecha 2026-12-10: pipeline validado (repo `code/E8/`, `results/E8/`). Falta la corrida con instancias LLM reales (`llm_trials.py`, preguntas por fijar con piloto).
+- [x] E8-A (CHSH con LLM): auditoría de pipeline, 0 €. Simulación hecha 2026-12-10: pipeline validado (repo `code/E8/`, `results/E8/`). Corrida real 2026-12-10: dos instancias de Qwen 1.5B, 10.000 ensayos, S = −0,38, juego 45 % (límite 75 %), auditoría limpia.
 - [ ] E7 (alineación de color por escala), E9 (sinergia en díadas públicas), E10 (ignición colectiva en agentes).
 - [ ] E11 dentro de E3; E8-B y E12 opcionales.
 

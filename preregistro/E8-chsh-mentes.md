@@ -23,4 +23,5 @@ Pipeline validado por simulación (E8-A): [code/E8/](../code/E8/), resultados en
 - Auditoría (α = 0,01, Bonferroni por bloque); cualquier fallo invalida la sesión: no-señalización en marginales, uniformidad e independencia de ajustes, tasa de pérdidas > 5 % u heterogénea, ensayos registrados < plan, S > 2√2.
 - Muestreo: potencia 0,8 para S = 2,1 con ~2.000 ensayos por combinación; se mantienen 2.500 (potencia 0,90) por margen frente a pérdidas.
 - Requisitos de diseño (no detectables estadísticamente): ajustes generados localmente y revelados tras registrar la respuesta; sellos temporales en ambos lados; nº de ensayos fijado antes de empezar.
-- **POR FIJAR:** ventana temporal exacta y preguntas (piloto aparte).
+- Preguntas de fase A fijadas por piloto con regla cerrada (2026-12-10, [results/E8/preguntas_fijadas.json](../results/E8/preguntas_fijadas.json)); resultado fase A: [results/E8/resultado_llm.md](../results/E8/resultado_llm.md).
+- **POR FIJAR:** ventana temporal exacta de fase B y sus preguntas (piloto aparte).
