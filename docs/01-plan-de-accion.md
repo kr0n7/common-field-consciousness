@@ -1,0 +1,48 @@
+---
+tipo: plan
+proyecto: Consciencia - Campo común
+creado: 2026-12-08
+---
+# Plan de acción
+
+Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fenomenológico, decisiones). IA = interfaz AI (búsqueda, síntesis, estadística, diseño de protocolos, vigilancia de literatura).
+
+## Fase 0. Base (semana 1-2)
+- [ ] Revisar [02 Marco de trabajo](02-marco-de-trabajo.md) y fijar credencias iniciales en [07 Registro de credencias](07-registro-de-credencias.md) (antes de leer más, para medir el propio sesgo).
+- [ ] Crear cuenta en OSF (osf.io) para preregistros.
+- [ ] Leer 3 textos núcleo: Seth & Bayne 2022 (revisión de teorías), COGITATE 2025 (Nature), Butlin et al. 2023 (indicadores en IA).
+
+## Fase 1. Experimentos baratos y con control fuerte (mes 1-2)
+- [ ] E4 (IA, multi-instancia): demuestra cómo el "origen común" fabrica correlaciones que parecen campo. Coste 0 €. Es el control conceptual de todo lo demás.
+- [ ] E1 (RNG + intención): preregistrado, piloto corto para calibrar el pipeline; no esperar efecto.
+
+## Fase 1b. Validación con datos públicos (mes 2, 0 €, CPU)
+- [ ] E3.0-A: pipeline de sincronía con UBM en díadas fNIRS públicas, pares reales vs falsos.
+- [ ] E3.0-A2: repetir en Enophones (16 díadas, 4 electrodos secos, CC0): el sustituto más cercano a Muse.
+- [ ] E3.0-B: puerta de hardware (4 canales tipo Muse vs 60). Decide Muse S u OpenBCI.
+
+## Fase 2. Experimentos con hardware (mes 2-4)
+- [ ] E3 (sincronía interneuronal con 2 diademas EEG): solo si E1/E4 están cerrados y E3.0 da pipeline y hardware. Usa la capa UBM de [05 Experimentos](05-experimentos.md).
+- [ ] E6 (sueño y discontinuidad, opcional): sonda UBM con datos públicos; noches propias solo si el hardware elegido lo permite.
+- [ ] E2 (Ganzfeld casero): requiere ~250 sesiones para tener potencia; decidir si merece la pena tras la fase 1.
+
+## Fase 3. IA como laboratorio (continuo)
+- [ ] E5: replicar a pequeña escala el test de introspección por inyección de conceptos en un modelo de pesos abiertos.
+- [ ] Mantener [06 Índice vivo IA y labs](06-indice-vivo-ia-y-labs.md) (revisión mensual).
+
+## Fase 3b. Hipótesis propias (H7-H13, desde 2026-12-10)
+- [ ] E8-A (CHSH con LLM): auditoría de pipeline, 0 €.
+- [ ] E7 (alineación de color por escala), E9 (sinergia en díadas públicas), E10 (ignición colectiva en agentes).
+- [ ] E11 dentro de E3; E8-B y E12 opcionales.
+
+## Fase 4. Síntesis (trimestral)
+- [ ] Actualizar credencias con lo aprendido; escribir nota de síntesis por trimestre.
+
+## Siguientes pasos inmediatos
+1. Fijar credencias iniciales (10 min).
+2. Elegir primer experimento: recomiendo E4 (gratis, rápido, enseña la trampa principal).
+3. Hardware para E3: lo decide E3.0-B con un criterio fijado de antemano, no la preferencia.
+4. Hardware por defecto si E3.0-B pasa: 2× Muse S Athena (~900 €) + OpenMuse (lectura cruda, LSL multi-dispositivo). Antes de E3: prueba de sincronía temporal entre diademas.
+5. E5 necesita modelo ≥27B (Gemma3-27B-IT recomendado): GPU alquilada ≥48 GB o cuantización 4-bit. En ≤7B el resultado es nulo de forma consistente.
+6. Vigilar (revisión mensual): resultados Ganzfeld multisitio (6 labs, datos cerrados dic 2026), COGITATE fase 2, INTREPID, GCP 2 de IONS.
+7. Dependencias de E3.0: Python 3.12, `pip install universal-brain`, ~2 GB de datos; corre en CPU o Colab. Pesos CC BY-NC: solo uso no comercial.

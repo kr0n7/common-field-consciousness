@@ -1,0 +1,116 @@
+---
+tipo: protocolos
+proyecto: Consciencia - Campo común
+creado: 2026-12-08
+---
+# Experimentos domésticos
+
+Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se preregistran en OSF antes del primer dato real. Los pilotos se marcan como piloto y no cuentan.
+
+## E1. RNG + intención (mini-GCP casero)
+- **Hipótesis:** la intención dirigida desplaza la media de un generador aleatorio físico.
+- **Material:** TRNG por hardware (p. ej. un generador USB de ruido) o, como control, el RNG del sistema operativo. Script Python que registra bits con sello temporal.
+- **Diseño:** bloques de 1 min; orden "intención alta / intención baja / sin intención" asignado por máquina y revelado solo al empezar cada bloque. Ejecuciones de control sin nadie presente, mismo horario.
+- **Análisis:** z acumulado por condición; diferencia alta-baja; Bayes factor con prior estrecho centrado en 0.
+- **Potencia (honesta):** para detectar 50,05 % vs 50 % hacen falta ~6,2 millones de bits por condición (α=0,05 unilateral, potencia 0,8). Es asumible en bits, no en horas de atención: definir N en bits, no en sesiones.
+- **Trampa a evitar:** elegir ventanas o eventos a posteriori (justo lo que Bancel identifica en el GCP). Los positivos de 2025-2026 (Radin Nochevieja, HeartMath/Dispenza) son post hoc con muchas métricas: el contraejemplo exacto.
+- **Fijar en el preregistro:** una sola prueba (z acumulado), un criterio de parada, y declarar el efecto mínimo detectable (~0,0006 en proporción con 6,2 M bits). Publicar datos crudos y hash del preregistro.
+- **Expectativa realista:** nulo. Su valor es aprender a montar un pipeline limpio.
+
+## E2. Ganzfeld casero
+- **Hipótesis:** el receptor identifica el objetivo por encima del 25 % (4 opciones).
+- **Material:** pelotas de ping-pong cortadas, luz roja, ruido rosa en cascos; pool de 4 imágenes por sesión elegido por script; emisor en otra habitación sin línea acústica (comprobar con un móvil grabando).
+- **Ciego:** el script elige objetivo; el emisor lo ve solo en su sala; el receptor (o un juez independiente) ordena las 4 imágenes sin contacto con el emisor ni el experimentador que conoce el objetivo.
+- **Potencia:** 32 % vs 25 % → ~250 sesiones. 28 % vs 25 % → ~1.320. Con menos sesiones, no concluyente por diseño.
+- **Expectativa:** probablemente nulo; si sale positivo, primera sospecha = fuga sensorial o aleatorización defectuosa.
+- **Decisión:** no empezar antes de que publique el Ganzfeld multisitio de 6 labs (datos cerrados dic 2026). Si da nulo con N grande, E2 casero pierde casi todo su valor; si da positivo, copiar su protocolo exacto.
+
+## E3.0 Validación previa con UBM y datos públicos (0 €, CPU)
+- **Objetivo:** cerrar dos incógnitas de E3 antes de comprar hardware, usando el Universal Brain Model (UBM, Meta, dic 2026) y datos abiertos.
+- **Paso A (pipeline en díadas):** reproducir `fnirs_decoding.ipynb` (InterGenSynchrony, 31 díadas, OpenNeuro ds008192). Añadir: similitud entre embeddings de los dos miembros de cada díada, ventana a ventana, contra pares falsos (miembros de díadas distintas, mismo tramo de tarea). Es el ensayo general del análisis de E3.
+- **Paso B (puerta de hardware):** con `eeg_meg_decoding.ipynb` (MNE sample, 60 canales EEG), repetir la decodificación quedándose solo con los 4 electrodos más cercanos a un montaje Muse (AF7, AF8, TP9, TP10). Criterio fijado ahora: si la exactitud con 4 canales cae por debajo del punto medio entre azar y la de 60 canales, descartar Muse y pasar a OpenBCI (8-16 canales).
+- **Paso A2 (díadas EEG de 4 canales):** Enophones (16 parejas, 4 electrodos secos A1/A2/C3/C4, 250 Hz, reposo/puzle/dominó, presencial y online, CC0): https://doi.org/10.6084/m9.figshare.c.7062272. Alternativa con montaje completo para reducir a 4: EMBRACE (36 díadas, CC BY): https://zenodo.org/records/17471748.
+- **Criterio B revisado (2026-12-10):** comparar un subconjunto real equivalente a Muse (no anular canales al azar) contra el montaje completo, mismo dataset y tarea; exactitud balanceada con IC bootstrap 95 %; descartar Muse solo si el IC entero queda bajo el punto medio. Siempre con línea base simple (EEGNet o coherencia + regresión logística): NeuralBench muestra que los foundation models aportan poco sobre modelos de tarea. Si se usa otro FM, de canales flexibles (UBM, REVE), no LaBraM/CBraMod (caen casi a azar con pocos canales).
+- **Criterio C (sincronía):** en Enophones, la AEC de parejas reales debe superar a pseudo-díadas. Si no, el pipeline no está listo para E3.
+- **Nota:** OpenBCI solo compensa con ≥8 canales por persona (2 placas Cyton >2.500 $). Con 4 canales tiene el mismo problema que Muse.
+- **Salida:** decisión de hardware y script de análisis listo para E3.
+
+## E3. Sincronía cerebral entre dos personas (campo común "débil")
+- **Hipótesis:** la sincronía EEG entre dos personas supera la de pares falsos solo cuando interactúan, no cuando están separadas.
+- **Material:** 2 diademas EEG de consumo. Por defecto 2× Muse S Athena (449,99 € c/u, tienda UE) con OpenMuse (https://github.com/DominiqueMakowski/OpenMuse; 4 EEG a 256 Hz, LSL multi-dispositivo; sincronía temporal no validada). Referencia: Lipping et al. 2026, 5 parejas con Muse-S, Tetris a dos vs reposo, coherencia entre sujetos sola 79 % en test (N muy pequeño): https://arxiv.org/abs/2609.03404.
+- **Prueba previa obligatoria:** evento común registrado por ambas diademas (p. ej. golpe/destello) para medir el desfase entre relojes.
+- **Condiciones:** (a) interacción cara a cara, (b) mismo vídeo en salas separadas, (c) salas separadas sin estímulo común, (d) separación + "intención de conectar".
+- **Control clave:** pares falsos (mezclar segmentos de distintas sesiones) y surrogados con fase aleatoria. Si (b) ≈ (a), la sincronía viene del estímulo compartido, no de un campo.
+- **Lectura obligatoria:** Burgess 2013 sobre sincronía espuria (https://pmc.ncbi.nlm.nih.gov/articles/PMC3870947) y el trabajo sobre decisiones metodológicas arbitrarias (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12290587/).
+- **Interés real:** (d) vs (c) es la única comparación que testea la versión fuerte.
+- **Capa UBM (añadida 2026-12-10):**
+  - Preproceso según UBM: remuestreo a 200 Hz, filtro 0,1-75 Hz, notch 50 Hz, ventanas de 8 s, posiciones MNI de los electrodos.
+  - **Control de estímulo compartido (regla 6):** en (b) el UBM puede predecir rasgos del vídeo desde el EEG de cada persona. Sincronía residual = acoplamiento entre personas tras quitar lo predicho por el estímulo. Si el residuo de (b) ≈ 0 y el de (a) > 0, el acoplamiento en (a) viene de la interacción, no del contenido.
+  - **Métrica primaria (decidida 2026-12-10):** correlación de envolvente de amplitud (AEC) en una sola banda fijada. Las métricas de fase (PLV) dan falsa sincronía si los dos cerebros tienen picos de frecuencia distintos (Avendano-Diaz, Hari, Parkkonen et al., PLOS ONE 2026). Embeddings UBM = exploratoria. Épocas ≥3 s (las de 1 s inflan sincronía; Zimmermann et al. 2024).
+  - **Nulos:** pseudo-parejas + desplazamiento temporal + condición (c). En (c)/(d) sin estímulo, reloj ni señal compartida. Ojo: alfa por estado similar (ojos cerrados, relajación) basta para correlación espuria: igualar instrucciones en (c) y (d).
+  - **Contexto:** más sincronía no implica mejor cooperación (fNIRS, 33 parejas, Tetris: más sincronía prefrontal ↔ peor juego complejo; Tan, Leuk y Teo, NeuroImage 2026). Solo el 25 % de estudios de hiperescaneo fMRI cumplen criterios de interacción real (Berni et al., SCAN 2026).
+  - **Confusor nuevo:** los embeddings capturan también artefactos (parpadeo, mandíbula, movimiento). En (a) hablar o reír a la vez genera "sincronía" falsa. Covariables obligatorias: acelerómetro y PPG de la diadema; excluir ventanas con habla en el análisis primario.
+  - **Potencia:** ventanas de 8 s dan ~450 muestras por hora y persona. Calcular N de sesiones con el tamaño de efecto de E3.0-A, no a ojo.
+
+## E4. IA multi-instancia: origen común vs campo común (coste 0 €)
+- **Idea:** varias instancias de un mismo modelo, sin comunicación, coinciden mucho más que el azar (puntos de Schelling). Eso parece "telepatía" y se explica entero por pesos compartidos.
+- **Diseño:** N instancias reciben la misma tarea ("elige un número del 1 al 100", "elige una palabra que otra instancia también elegirá"); comparar con instancias de modelos distintos y con humanos.
+- **Ya publicado (no repetir):** Tan et al., "More than Independent" (arXiv 2611.39412, dic 2026): copias idénticas coluden 17 % (2 copias) → 56 % (128); mezclas de modelos coluden menos que la media ponderada. Sin humanos ni código.
+- **Aporte propio de E4:** (1) condición humana con el corpus clásico de Schelling (números, lugares, puntos focales); (2) temperatura T=0 vs T=1 para separar auto-modelado de determinismo; (3) etiqueta falsa ("coordinas con GPT" siendo Claude): Anthropic (nov 2026) vio que el sesgo pro-familia sigue a la etiqueta, no al modelo real; (4) métrica: tasa de coincidencia por par vs base de distribución marginal (coincidencia esperada si cada instancia sortea de su propia distribución).
+- **Valor:** enseña con datos el confusor principal de cualquier estudio de campo común: cuando dos mentes comparten origen (genética, cultura, entrenamiento), la correlación sin canal no es evidencia de campo. También sirve para la hipótesis Nora/Severance (H5): muchas instancias sin memoria comparten "carácter" sin compartir experiencia.
+
+## E5. Introspección en un modelo de pesos abiertos
+- **Idea:** replicar a pequeña escala la "inyección de conceptos" de Anthropic (https://anthropic.com/research/introspection): sacar el vector de un concepto, inyectarlo en las activaciones y preguntar al modelo si nota algo.
+- **Material:** modelo ≥27B: Gemma3-27B-IT (recomendado: transcoders Gemma Scope 2 y código de Anthropic), Qwen2.5-32B o Llama-3.1-70B. En ≤7B el efecto es nulo en todas las réplicas (Ferrara 2026, AUROC ≈0,50; réplica Qwen 0,5-7B, 0 %). Comparar base vs instruct/DPO con OLMo-3.1-32B (publica checkpoints por etapa): la capacidad aparece con DPO, no con SFT (Macar, Lindsey et al. 2026). GPU alquilada ≥48 GB o 4-bit.
+- **Código de partida:** https://github.com/safety-research/introspection-mechanisms · https://github.com/acsresearch/latent-introspection-code · https://github.com/neevparikh/introspection · OWMI (huggingface.co/emilioferrara/owmi). Usan hooks PyTorch sobre HF; portar a nnsight es directo.
+- **Controles:** sham sin inyección; perturbación aleatoria de igual norma; control "gaslight" a nivel de input (Singh, Linzen, Ravfogel 2026: los modelos no distinguen texto del steering); preguntas sí/no ajenas para medir sesgo a "sí" (Hahami et al.: detección binaria explicada por sesgo global, r=0,999); probe lineal como cota superior de información disponible; logit lens por capa (la señal está en capas medias y se suprime al final: Pearson-Vogel et al.); juez ciego que solo ve el texto.
+- **Métricas separadas:** detección, identificación del concepto (cuidado con confabulaciones tipo "apple", Lederman & Mahowald) y localización de la frase inyectada (hasta 88 % en Llama-8B con inyección temprana).
+- **Variante:** supresión de la dirección de rechazo (abliteration): según Macar et al. sube la detección.
+- **Lectura:** mide acceso funcional a estados internos, no experiencia. Sirve para el criterio "evidencia mecanística, no autoinforme" del marco.
+
+## E6. Transiciones de conciencia en sueño (opcional, ligado a H5)
+- **Idea:** el inicio del sueño es una pérdida diaria de conciencia y el sueño REM, una vuelta sin conexión con el exterior: un caso natural de conciencia discontinua (H5, Severance/Nora).
+- **Base:** NeuralBench trae tareas EEG de `sleep_stage` y `sleep_onset`; entrenar una sonda lineal sobre UBM con esos datos públicos.
+- **Extensión con hardware:** si en E3.0 sale Muse S, registrar noches propias y aplicar la sonda. Diario de sueños al despertar como dato fenomenológico ciego al estadio.
+- **Pregunta testable:** ¿los informes de "no había nada" vs "estaba soñando" se separan en el espacio de embeddings antes del despertar? Es Q1 (correlatos), no Q4.
+- **Objetivos medibles (2026-12-10):** punto de bifurcación del inicio del sueño y señales de ralentización crítica (subida de varianza y autocorrelación) antes de él, siguiendo Grossman et al. (Nat Neurosci, N=1.011; inflexión ~4,5 min antes, error ~49 s). Despertares con pregunta de experiencia y clasificación en 4 estados mentales (Decat & Oudiette 2026). Umbrales preregistrados.
+- **Límite:** 4 canales secos en sueño = calidad baja; la secuencia occipital→frontal será difícil de ver. Tratar como piloto. Los foundation models rinden mejor en contexto largo como el sueño (CHIL 2026).
+
+## E7. Alineación no supervisada de cualidades (H7, 0-20 €)
+- **Datos:** matriz humana de similitud de 93 colores (Kawakita et al. 2024, públicos). LLM: pedir similitud por pares (0-7) con los mismos códigos de color en texto; 3 repeticiones, T=0.
+- **Modelos:** escala abierta (Qwen 0,5B→72B o Gemma 1B→27B), base vs instruct, y una VLM con parches de color (no texto).
+- **Análisis:** GW optimal transport sin etiquetas (toolbox GWTune de los autores); métrica: acierto top-1 y top-5 del emparejamiento contra azar por permutación. También LLM↔LLM entre familias.
+- **Aporte propio:** curva de escala, base vs instruct, texto vs visión, y convergencia entre familias (no publicada).
+- **Lectura:** estructura compartida ≠ experiencia compartida. Si se cumple, da un criterio de comparación entre sustratos que no usa etiquetas humanas.
+
+## E8. CHSH entre mentes separadas (H8)
+- **Fase A (LLM, 0 €, control de pipeline):** dos instancias del mismo modelo, sin canal. Cada una recibe un ajuste binario (a/a', b/b') de RNG independientes y responde ±1 (p. ej. elegir entre dos palabras según una pregunta que depende del ajuste). Calcular S = E(a,b) − E(a,b') + E(a',b) + E(a',b'). Pesos compartidos = variable oculta local: debe salir \|S\| ≤ 2. Si sale > 2, el pipeline tiene fuga: sirve de auditoría para E1-E3.
+- **Fase B (humanos):** parejas en lugares distintos, ajustes de QRNG locales revelados a la vez (ventana < tiempo de cualquier comunicación), respuestas ±1. Optimizar a priori las preguntas para maximizar S clásico (sin trampa: se fija con piloto aparte).
+- **Potencia:** SE(S) ≈ 2/√n por combinación; S = 2,1 vs 2 (unilateral, potencia 0,8) ⇒ ~2.500 ensayos por combinación, ~10.000 en total. Viable online.
+- **Valor:** convierte H1 en un número con límite teórico exacto. Cualquier correlación de "campo" que quepa en \|S\| ≤ 2 se explica por origen común.
+
+## E9. Sinergia e integración en díadas (H9, 0 €, reutiliza E3.0)
+- **Datos:** Enophones y EMBRACE (ver E3.0).
+- **Métricas:** O-information (Rosas 2019, estimador gaussiano) sobre AEC por canal de ambos miembros; ΦID/ΦR como proxy de integración del par y de cada individuo.
+- **Contrastes:** díadas reales vs pseudo-díadas, interacción vs reposo; Φ díada vs máx(Φ individuales).
+- **Ojo:** con 4 canales por persona, el proxy Φ es pobre: resultado exploratorio. Preregistrar banda, ventana y estimador.
+
+## E10. Ignición colectiva en enjambres de agentes (H10, ~10-30 € API)
+- **Diseño:** N = 4, 8, 16 agentes LLM con pizarra compartida de capacidad limitada (k entradas por ronda). Inyectar una señal en un agente con fuerza graduada (confianza o evidencia, 10 niveles). Medir proporción de agentes que la adoptan tras R rondas.
+- **Control:** mismos agentes sin pizarra (solo vecinos) y pizarra sin límite de capacidad.
+- **Predicción:** sigmoidea con umbral nítido solo con pizarra limitada; el umbral baja con N.
+- **Análisis:** ajuste sigmoide vs lineal (ΔAIC), preregistrado. Modelos de familias distintas para descartar efecto de un solo modelo.
+
+## E11. Controles exógenos para E3 (H12, añadir a E3)
+- **Covariables:** índice Kp (GFZ Potsdam, horario), amplitud de 50 Hz en cada registro, hora local, temperatura.
+- **Nulo extra:** pseudo-pares desplazados ±24 h y ±7 días (mismo estado, distinto momento). Exceso simultáneo = conductor común o efecto real; solo cuenta lo que sobrevive a las covariables.
+- **H11:** no hace falta experimento; cualquier efecto en (c)/(d) que sobreviva no puede atribuirse a campo EM.
+
+## E12. Physarum y aprendizaje asociativo ilimitado (H13, opcional, ~30 €)
+- **Material:** cultivo de *Physarum polycephalum* (kit escolar), agar, copos de avena, caja con control de humedad/temperatura y cámara de lapso de tiempo.
+- **Fase 1:** replicar anticipación de Saigusa (3 pulsos secos a intervalo fijo; medir ralentización espontánea en el 4º).
+- **Fase 2:** condicionamiento de segundo orden y estímulo compuesto (criterios UAL). Placas control sin emparejar.
+- **Valor:** marcador mínimo sin neuronas y sin lenguaje; contrasta los criterios aplicados a LLM con un organismo no humano.
+
+## Orden recomendado
+E4 → E8-A → E1 (piloto) → E7 → E3.0 + E9 → E10 → E5 → E3 (+E11) → E6 → E8-B → E12 → E2.

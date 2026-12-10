@@ -1,0 +1,34 @@
+---
+tipo: registro
+proyecto: Consciencia - Campo común
+creado: 2026-12-08
+---
+# Registro de credencias
+
+Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer el resto, en una columna propia o un fichero aparte. Columna IA = propuesta inicial de la interfaz AI, justificada en [03 Resumen inicial](03-resumen-inicial.md).
+
+| Hipótesis | Humano (inicio) | IA (inicio) | Fecha | Cambio y motivo |
+|---|---|---|---|---|
+| H1 Campo común fuerte (correlación entre mentes sin canal) | | 2-5 % | 2026-12-08 | |
+| H2 Campo común débil (acoplamiento por canales conocidos) | | >95 % | 2026-12-08 | |
+| H3 La conciencia es fundamental (panpsiquismo/idealismo) | | 15-30 % (no testable) | 2026-12-08 | |
+| H4 Algún LLM actual tiene alguna forma de experiencia | | 5-20 % | 2026-12-08 | |
+| H5 Puede existir conciencia "discreta" sin continuidad temporal | | 40-60 % (conceptualmente coherente; sin método de prueba) | 2026-12-08 | |
+| H6 LLMs grandes (≥27B) tienen acceso funcional parcial y causal a sus propios estados internos | | 60-75 % | 2026-12-10 | Nueva. Mecanismo identificado (Macar 2026) y réplicas en Qwen/Gemma; contra: sesgo a "sí", no identifican el concepto, nulo en ≤7B |
+| H7 Mentes de sustratos distintos comparten la geometría relacional de cualidades (alineación no supervisada > azar, crece con escala) | | 60-70 % | 2026-12-10 | Nueva. Base: GPT-4 vs humanos en color (Kawakita 2024); falta curva de escala |
+| H8 Toda correlación sin canal entre mentes cumple \|S\| ≤ 2 (CHSH) | | >99,5 % | 2026-12-10 | Nueva. Equivale a H1 ≤0,5 % en su forma no local fuerte |
+| H9a Sinergia entre cerebros en interacción > pseudo-díadas | | 40-50 % | 2026-12-10 | Nueva |
+| H9b Integración de la díada supera la individual (sujeto de grupo IIT) | | <2 % | 2026-12-10 | Nueva |
+| H10 Enjambres de agentes LLM con pizarra limitada muestran ignición colectiva | | 45-55 % | 2026-12-10 | Nueva. No implica experiencia |
+| H11 Acoplamiento EM directo entre cerebros | | <0,1 % | 2026-12-10 | Nueva. Descartada por cálculo de órdenes de magnitud |
+| H12 Conductores exógenos producen sincronía detectable entre cerebros separados en EEG doméstico | | 5-15 % | 2026-12-10 | Nueva. Valor principal: control |
+| H13 Physarum cumple criterios UAL | | 5-10 % (anticipación replica: ~50 %) | 2026-12-10 | Nueva |
+
+## Revisión 2026-12-10
+- H1: sin cambio (2-5 %). Ningún positivo nuevo preregistrado; los de 2025-2026 son post hoc. Revisar al publicarse el Ganzfeld multisitio.
+- H2: sin cambio. Añade matiz: más sincronía ≠ mejor interacción.
+- H4: sin cambio (5-20 %). Introspección funcional real pero estrecha; posiciones escépticas reforzadas (Seth BBS, Klein & Barron, Lerchner).
+- H5: sin cambio (40-60 %). El sueño como bifurcación abrupta da un modelo empírico de discontinuidad (E6); Hoel argumenta contra la versión sin aprendizaje continuo.
+
+Nota: las cifras de la IA son juicio propio, no datos. Sirven para tener un punto de partida explícito que se pueda corregir.
+- H1: reformulada con H8. Si E8-B da \|S\| ≤ 2, el campo fuerte solo sobrevive como correlación clásica, explicable por origen común.

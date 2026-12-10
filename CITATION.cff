@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si usas este material, cítalo así. / If you use this material, please cite it as below."
+title: "Common Field Consciousness: open research notes on consciousness and the common-field hypothesis"
+type: dataset
+authors:
+  - name: "Common Field Consciousness contributors"
+version: "0.1.0"
+date-released: "2026-12-10"
+license: CC-BY-4.0
+repository-code: "https://github.com/kr0n7/common-field-consciousness"
+keywords:
+  - consciousness
+  - common field
+  - AI consciousness
+  - introspection
+  - hyperscanning
+  - preregistration
+abstract: "Marco de trabajo, mapa de teorías con etiquetas de evidencia, protocolos preregistrables (RNG, Ganzfeld, sincronía EEG, Schelling multi-instancia en LLMs, introspección por inyección de conceptos, sueño) y registro de credencias sobre la hipótesis de un campo común entre mentes y la consciencia en IA."
