@@ -1,0 +1,94 @@
+{
+  "ear_abs_r_real_mediana": 0.38947511514632027,
+  "ear_abs_r_pseudo_mediana": 0.036019824655199,
+  "ear_real_excluidas_interaccion": 14,
+  "bruto_interaccion_alpha": {
+    "evaluable": true,
+    "n_real": 32,
+    "n_pseudo": 224,
+    "real_mean_z": 0.4792584037787417,
+    "pseudo_mean_z": 5.665429994147355e-05,
+    "diff_z": 0.47920174947880023,
+    "p_pseudo": 9.999000099990002e-05,
+    "diff_vs_shift": 0.47975759020351605,
+    "p_shift": 9.999000099990002e-05
+  },
+  "a_parcial_interaccion": {
+    "evaluable": true,
+    "n_real": 32,
+    "n_pseudo": 224,
+    "real_mean_z": -0.0031316353213436112,
+    "pseudo_mean_z": 0.0006759882669048974,
+    "diff_z": -0.0038076235882485085,
+    "p_pseudo": 0.9226077392260774,
+    "diff_vs_shift": -0.00115671503562463,
+    "p_shift": 0.5772422757724227
+  },
+  "b_parcial_interaccion_excl": {
+    "evaluable": true,
+    "n_real": 18,
+    "n_pseudo": 224,
+    "real_mean_z": -0.004664669382915014,
+    "pseudo_mean_z": 0.0006759882669048974,
+    "diff_z": -0.005340657649819911,
+    "p_pseudo": 0.9299070092990701,
+    "diff_vs_shift": -0.00654632461446265,
+    "p_shift": 0.8086191380861913
+  },
+  "c_parcial_interaccion_cov50": {
+    "evaluable": true,
+    "n_real": 32,
+    "n_pseudo": 224,
+    "real_mean_z": -0.0027298616873485636,
+    "pseudo_mean_z": 0.00038998024104979493,
+    "diff_z": -0.0031198419283983586,
+    "p_pseudo": 0.8836116388361164,
+    "diff_vs_shift": -0.00115671503562463,
+    "p_shift": 0.5777422257774223
+  },
+  "parcial_reposo": {
+    "evaluable": true,
+    "n_real": 32,
+    "n_pseudo": 224,
+    "real_mean_z": 0.03959732211519912,
+    "pseudo_mean_z": 0.0043818047759286195,
+    "diff_z": 0.0352155173392705,
+    "p_pseudo": 9.999000099990002e-05,
+    "diff_vs_shift": 0.041656197795619715,
+    "p_shift": 0.0096990300969903
+  },
+  "especificidad_parcial": {
+    "n": 16,
+    "interaccion_menos_reposo_z": -0.039023140927519004,
+    "p": 0.9907009299070093
+  },
+  "especificidad_bruto": {
+    "n": 16,
+    "interaccion_menos_reposo_z": -0.4153433340551135,
+    "p": 0.9995000499950005
+  },
+  "parcial_interaccion_presencial": {
+    "evaluable": true,
+    "n_real": 16,
+    "n_pseudo": 112,
+    "real_mean_z": -0.009812095049642396,
+    "pseudo_mean_z": -0.000675282849428969,
+    "diff_z": -0.009136812200213427,
+    "p_pseudo": 0.9868013198680132,
+    "diff_vs_shift": -0.005897689535468892,
+    "p_shift": 0.7522247775222478
+  },
+  "parcial_interaccion_online": {
+    "evaluable": true,
+    "n_real": 16,
+    "n_pseudo": 112,
+    "real_mean_z": 0.0035488244069551717,
+    "pseudo_mean_z": 0.0020272593832387636,
+    "diff_z": 0.001521565023716408,
+    "p_pseudo": 0.3280671932806719,
+    "diff_vs_shift": 0.003584259464219631,
+    "p_shift": 0.288971102889711
+  },
+  "criterio_C_enmendado": "NO CUMPLE",
+  "especifico_de_interaccion": false
+}

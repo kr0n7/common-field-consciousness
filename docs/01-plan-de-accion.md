@@ -18,7 +18,7 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 
 ## Fase 1b. Validación con datos públicos (mes 2, 0 €, CPU)
 - [ ] E3.0-A: pipeline de sincronía con UBM en díadas fNIRS públicas, pares reales vs falsos.
-- [x] E3.0-A2: Enophones corrido (2026-12-10). Criterio C no evaluable con el umbral preregistrado; el exploratorio muestra artefacto compartido. Falta control de artefacto común antes de E3.
+- [x] E3.0-A2: Enophones corrido (2026-12-10). Criterio C preregistrado no evaluable. Con la enmienda 1 (control de artefacto común validado) NO CUMPLE: no hay sincronía alfa más allá del artefacto. E3 usará la AEC parcial y dispositivos independientes.
 - [x] E3.0-B: puerta de hardware cerrada (2026-12-10): muse4 VALE → 2× Muse S Athena.
 
 ## Fase 2. Experimentos con hardware (mes 2-4)
