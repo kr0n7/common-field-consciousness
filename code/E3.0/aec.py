@@ -24,6 +24,11 @@ Análisis fijado antes de ver datos (ver README):
   real - pseudo > 0 con p < 0,05 en el nulo 1 Y en el nulo 2, y sigue > 0 tras el
   control de 50 Hz.
 Secundario: presencial vs online; interacción vs reposo; banda theta 4-7 y beta 13-30.
+
+EXPLORATORIO (añadido tras ver datos, 2026-12-10; NO preregistrado): con el umbral fijo
+de 150 µV no pasa ninguna época (señal cruda de electrodos secos, mediana pico a pico
+~900 µV). `--ref ears` re-referencia C3/C4 a la media A1/A2 y `--ptp robust` rechaza
+épocas con pico a pico > mediana + 3·MAD de cada registro.
 """
 from __future__ import annotations
 
@@ -52,15 +57,30 @@ def bandpass(x, sr, lo, hi):
     return filtfilt(b, [1.0], x, axis=-1, padlen=min(3 * ntap, x.shape[-1] - 1))
 
 
+REF = "none"
+PTP_MODE = "fixed"
+
+
 def pick(rec: eno.Rec):
     idx = [rec.ch_names.index(c) for c in CH]
-    return rec.data[idx]
+    x = rec.data[idx]
+    if REF == "ears":
+        x = x - rec.data[[rec.ch_names.index("A1"), rec.ch_names.index("A2")]].mean(axis=0)
+    return x
 
 
 def prep(rec: eno.Rec):
     x = pick(rec)
     x = x - x.mean(axis=1, keepdims=True)
     out = {"broad": bandpass(x, rec.srate, 1, 40)}
+    ep = int(EPOCH_S * rec.srate)
+    pt = np.array([np.ptp(out["broad"][:, e * ep:(e + 1) * ep], axis=1).max()
+                   for e in range(out["broad"].shape[1] // ep)])
+    if PTP_MODE == "robust" and len(pt):
+        med = np.median(pt)
+        out["thr"] = float(med + 3 * 1.4826 * np.median(np.abs(pt - med)))
+    else:
+        out["thr"] = PTP_UV
     for b, (lo, hi) in BANDS.items():
         if hi < rec.srate / 2:
             out[b] = np.abs(hilbert(bandpass(x, rec.srate, lo, hi), axis=-1))
@@ -90,7 +110,7 @@ def aec_pair(p1, p2, s1, s2, n, sr, shift=0):
         bsl = slice(j0, j0 + ep)
         if j0 + ep > s2 + nep * ep:
             continue
-        if np.ptp(p1["broad"][:, a], axis=1).max() > PTP_UV or np.ptp(p2["broad"][:, bsl], axis=1).max() > PTP_UV:
+        if np.ptp(p1["broad"][:, a], axis=1).max() > p1["thr"] or np.ptp(p2["broad"][:, bsl], axis=1).max() > p2["thr"]:
             continue
         for b in BANDS:
             if b not in p1:
@@ -106,7 +126,11 @@ def main():
     ap.add_argument("--out", default="results/E3.0")
     ap.add_argument("--nperm", type=int, default=10000)
     ap.add_argument("--seed", type=int, default=20261210)
+    ap.add_argument("--ref", choices=["none", "ears"], default="none")
+    ap.add_argument("--ptp", choices=["fixed", "robust"], default="fixed")
     a = ap.parse_args()
+    global REF, PTP_MODE
+    REF, PTP_MODE = a.ref, a.ptp
     rng = np.random.default_rng(a.seed)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -149,7 +173,7 @@ def main():
         w.writeheader()
         w.writerows(rows)
 
-    summ = {"n_registros": len(recs), "epoch_s": EPOCH_S, "canales": CH, "seed": a.seed,
+    summ = {"ref": a.ref, "ptp": a.ptp, "n_registros": len(recs), "epoch_s": EPOCH_S, "canales": CH, "seed": a.seed,
             "alineacion_real": sorted({r["align"] for r in rows if r["kind"] == "real"})}
 
     def test(sel_tasks, band, modality=None, covar=False, max_dt=None):

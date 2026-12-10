@@ -34,7 +34,11 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Criterio C (sincronía):** en Enophones, la AEC de parejas reales debe superar a pseudo-díadas. Si no, el pipeline no está listo para E3.
 - **Nota:** OpenBCI solo compensa con ≥8 canales por persona (2 placas Cyton >2.500 $). Con 4 canales tiene el mismo problema que Muse.
 - **Salida:** decisión de hardware y script de análisis listo para E3.
-- **Estado (2026-12-10):** código en `code/E3.0/` del repo (criterio B con línea base + UBM tiny fijado, criterio C con AEC alfa y controles H12 de 50 Hz y hora; prueba sintética pasa). Reglas de decisión y hardware fijadas en el preregistro. **Sin datos:** el hilo corrió en el entorno Default (sin figshare ni Hugging Face). Ejecutar `bash code/E3.0/run.sh` en un hilo del entorno con esos hosts.
+- **Estado (2026-12-10, datos reales):** resultados en `results/E3.0/` del repo.
+  - **B:** línea base full 0,63, muse4 0,47 (IC 0,41-0,53), openbci8 0,66; punto medio 0,44. UBM tiny: full 0,35, muse4 0,35, openbci8 0,39. muse4 VALE y openbci8 VALE → **2× Muse S Athena**. UBM tiny muy por debajo de la línea base: en E3 usar línea base como método principal.
+  - **C preregistrado: NO EVALUABLE** (el umbral fijo de 150 µV rechaza el 100 % de épocas; electrodos secos, mediana ≈ 900 µV pico a pico).
+  - **C exploratorio** (umbral robusto mediana + 3·MAD): reales ≫ pseudo (interacción z 0,40; reposo 0,71; online 0,49), pero es **artefacto técnico compartido**: canales de oreja de personas distintas correlacionan hasta |r| 0,82, efecto mayor en reposo y online. Pipeline no listo para E3.
+  - **Pendiente antes de E3:** control de artefacto común (correlación entre referencias de ambos miembros como covariable/exclusión; dispositivos sin receptor, host ni alimentación compartidos; prueba con una diadema sobre maniquí/solución salina). Paso A (fNIRS) sin correr.
 
 ## E3. Sincronía cerebral entre dos personas (campo común "débil")
 - **Hipótesis:** la sincronía EEG entre dos personas supera la de pares falsos solo cuando interactúan, no cuando están separadas.
