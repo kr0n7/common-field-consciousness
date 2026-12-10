@@ -1,0 +1,61 @@
+{
+  "n_registros": 128,
+  "epoch_s": 4.0,
+  "canales": [
+    "C3",
+    "C4"
+  ],
+  "seed": 20261210,
+  "alineacion_real": [
+    "unix"
+  ],
+  "primario_interaccion_alpha": {
+    "evaluable": false,
+    "n_real": 0,
+    "n_pseudo": 0
+  },
+  "control50_interaccion_alpha_resid": {
+    "evaluable": false,
+    "n_real": 0,
+    "n_pseudo": 0
+  },
+  "line50_interaccion": {
+    "evaluable": false,
+    "n_real": 0,
+    "n_pseudo": 0
+  },
+  "hora_pseudo_lt2h_alpha": {
+    "evaluable": false,
+    "n_real": 0,
+    "n_pseudo": 0
+  },
+  "hora_spearman_pseudo": {
+    "evaluable": false
+  },
+  "sec_presencial_alpha": {
+    "evaluable": false,
+    "n_real": 0,
+    "n_pseudo": 0
+  },
+  "sec_online_alpha": {
+    "evaluable": false,
+    "n_real": 0,
+    "n_pseudo": 0
+  },
+  "sec_reposo_alpha": {
+    "evaluable": false,
+    "n_real": 0,
+    "n_pseudo": 0
+  },
+  "sec_interaccion_theta": {
+    "evaluable": false,
+    "n_real": 0,
+    "n_pseudo": 0
+  },
+  "sec_interaccion_beta": {
+    "evaluable": false,
+    "n_real": 0,
+    "n_pseudo": 0
+  },
+  "criterio_C": "NO EVALUABLE"
+}

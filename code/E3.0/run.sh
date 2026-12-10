@@ -4,9 +4,10 @@
 set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
 DATA=${1:-$HOME/e3_0_datos}   # fuera del repo: datos descargados = no confiables
-mkdir -p "$DATA/enophones" "$ROOT/results/E3.0"
+mkdir -p "$DATA/enophones" "$DATA/mne" "$ROOT/results/E3.0"
 pip install -q "universal-brain==0.1.1" mne scikit-learn h5py
 export MNE_DATA="$DATA/mne"
+export HF_HUB_DISABLE_XET=1   # usa la CDN LFS de HF, no cas-server.xethub
 cd "$DATA/enophones"
 [ -f EEG.mat ] || curl -fL --retry 4 -o EEG.mat https://ndownloader.figshare.com/files/44382758
 [ -f Channels.csv ] || curl -fL --retry 4 -o Channels.csv https://ndownloader.figshare.com/files/44436653

@@ -1,0 +1,5 @@
+amp=0 µV  AEC bruta z=-0.011  AEC parcial z=-0.006
+amp=50 µV  AEC bruta z=0.011  AEC parcial z=0.058
+amp=200 µV  AEC bruta z=0.183  AEC parcial z=0.291
+amp=800 µV  AEC bruta z=0.845  AEC parcial z=0.949
+CONTROL POSITIVO OK

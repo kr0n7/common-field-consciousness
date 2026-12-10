@@ -2,7 +2,7 @@
 
 Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md). Código: [code/E4/](../code/E4/).
 
-- **Estado:** borrador listo para registrar (2026-12-10). Código probado; sin datos.
+- **Estado:** borrador listo para registrar (2026-12-10). Réplica abierta exploratoria hecha antes del registro (qwen2.5:1.5b, llama3.2:1b, gemma3:1b; 20/2 réplicas por celda): [results/E4/resultado_ollama_cpu.md](../results/E4/resultado_ollama_cpu.md). La corrida confirmatoria es la de modelos grandes.
 
 ## Hipótesis
 - H1: con objetivo de coordinación, la coincidencia entre copias del mismo modelo supera la base marginal (misma pregunta sin objetivo de coordinación).

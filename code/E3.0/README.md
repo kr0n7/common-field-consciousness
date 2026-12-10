@@ -17,4 +17,6 @@ Protocolo: [docs/05-experimentos.md](../../docs/05-experimentos.md) · Preregist
 `bash code/E3.0/run.sh` (CPU, ~2 GB de descargas). Necesita red a `ndownloader.figshare.com`, `huggingface.co` (+ CDN) y `osf.io`. Resultados en `results/E3.0/`.
 
 ## Estado
-2026-12-10: código y prueba sintética listos. **Sin datos reales:** la sesión corrió en un entorno sin acceso a figshare ni Hugging Face.
+2026-12-10: corrido con datos reales, ver [results/E3.0](../../results/E3.0/README.md). Criterio B: muse4 y openbci8 VALE → Muse S Athena. Criterio C preregistrado: NO EVALUABLE (umbral 150 µV rechaza todo); exploratorio con umbral robusto da efecto, atribuible a artefacto técnico compartido. Pipeline no listo para E3.
+
+Notas de red: MNE sample (OSF) se sirve desde un host de Oracle Cloud que hubo que permitir; los pesos UBM necesitan `HF_HUB_DISABLE_XET=1` si `cas-server.xethub.hf.co` no está permitido. `aec.py` acepta `--ref ears` y `--ptp robust` (exploratorio).
