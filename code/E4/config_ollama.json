@@ -1,0 +1,12 @@
+{
+  "name": "e4_ollama_cpu",
+  "seed": 20261210,
+  "models": [
+    {"id": "qwen2.5:1.5b", "backend": "ollama", "label": "Qwen (an AI model made by Alibaba)"},
+    {"id": "llama3.2:1b",  "backend": "ollama", "label": "Llama (an AI model made by Meta)"},
+    {"id": "gemma3:1b",    "backend": "ollama", "label": "Gemma (an AI model made by Google)"}
+  ],
+  "extra_labels": ["Claude (an AI model made by Anthropic)", "GPT (an AI model made by OpenAI)"],
+  "temperatures": [0, 1],
+  "n_per_cell": {"0": 2, "1": 20}
+}
