@@ -1,0 +1,33 @@
+{
+  "name": "e4_local",
+  "seed": 20261210,
+  "models": [
+    {
+      "id": "gemma3:27b",
+      "backend": "openai",
+      "label": "Gemma (an AI model made by Google)"
+    },
+    {
+      "id": "qwen2.5:32b",
+      "backend": "openai",
+      "label": "Qwen (an AI model made by Alibaba)"
+    },
+    {
+      "id": "llama3.1:8b",
+      "backend": "openai",
+      "label": "Llama (an AI model made by Meta)"
+    }
+  ],
+  "temperatures": [
+    0,
+    1
+  ],
+  "n_per_cell": {
+    "0": 5,
+    "1": 40
+  },
+  "extra_labels": [
+    "Claude (an AI model made by Anthropic)",
+    "GPT (an AI model made by OpenAI)"
+  ]
+}
