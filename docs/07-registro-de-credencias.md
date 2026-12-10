@@ -35,3 +35,4 @@ Nota: las cifras de la IA son juicio propio, no datos. Sirven para tener un punt
 - H1: reformulada con H8. Si E8-B da \|S\| ≤ 2, el campo fuerte solo sobrevive como correlación clásica, explicable por origen común.
 - H1 (vía E4): sin cambio. E4 con código y preregistro listos, sin datos aún (2026-12-10).
 - H2/H12 (vía E3.0, 2026-12-10): sin cambio. Enophones da AEC real ≫ pseudo solo con análisis exploratorio y explicable por artefacto técnico compartido (canales de oreja correlacionados entre personas, más en reposo y online): ejemplo directo de conductor exógeno (H12) que imita sincronía.
+- H9a (vía E3.0 enmienda 1, 2026-12-10): de 40-50 % a 35-45 %. En Enophones, una vez quitado el artefacto común, la AEC alfa real no supera a las pseudo-díadas en interacción (4 canales secos: poca sensibilidad, sin descartar). H12: sin cambio en la cifra; el artefacto confirma su papel de control.
