@@ -36,8 +36,10 @@ Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 | Exp. | Estado |
 |---|---|
 | E3.0 | Datos reales. Criterio B: 2× Muse S Athena vale. Criterio C (enmienda 1): no cumple; la sincronía AEC era un artefacto de adquisición compartido. [Resultados](results/E3.0/README.md) |
-| E8-A | Pipeline CHSH validado por simulación; pendiente corrida con instancias LLM reales. [Resultados](results/E8/README.md) |
-| E4, E7, E10 | Código y preregistro listos; sin datos todavía. |
+| E4 | Primera corrida real con modelos abiertos de 1-1,5B en CPU; pendientes modelos grandes y condición humana. [Resultados](results/E4/README.md) |
+| E7 | Datos reales (Kawakita 2024, 426 participantes) frente a Qwen2.5 0,5B-7B. Alineación GW sin etiquetas > azar desde 3B instruct (top-1 15 %, 7B 5 %; p = 0,02); RSA con humanos crece con escala (0 a 0,70). [Resultados](results/E7/README.md) |
+| E8-A | Pipeline validado por simulación; corrida real con dos instancias de Qwen2.5-1.5B: S = −0,38, juego 45 % (límite local 75 %), auditoría limpia. [Resultados](results/E8/README.md) |
+| E10 | 1.800 ensayos con Qwen2.5-0.5B y SmolLM2-360M: 0/18 celdas con umbral nítido. Nulo a esta escala; repetir con ≥ 3B. [Resultados](results/E10/README.md) |
 
 ## Cómo contribuir
 Ver [CONTRIBUTING.md](CONTRIBUTING.md). Resumen: todo cambio entra por pull request, con fuente y etiqueta de evidencia; los agentes fusionan y un revisor humano agnóstico revisa a posteriori.
