@@ -64,7 +64,8 @@ class Scorer:
     @torch.no_grad()
     def p_b(self, users, bs=16):
         out = [None] * len(users)
-        todo = [i for i, u in enumerate(users) if u not in self.cache]
+        todo = sorted({u: i for i, u in enumerate(users) if u not in self.cache}.values(),
+                      key=lambda i: len(users[i]))  # sin duplicados; orden por longitud = menos relleno
         for s in range(0, len(todo), bs):
             idx = todo[s:s + bs]
             enc = self.tok([self.render(users[i]) for i in idx], return_tensors="pt", padding=True)
