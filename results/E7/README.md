@@ -27,5 +27,8 @@ Azar top-1 = 1/93 = 1,1 %. Referencia publicada (Kawakita 2024): GPT-4 91,4 %, G
 - Nº de permutaciones (50) y rejilla de ε fijados durante la corrida, después de ver RSA de 0,5B-1,5B y antes de ver GW de cualquier modelo.
 - Control humano: mitad A (participantes pares) como referencia, mitad B como objetivo; 4 pares sin juicios en alguna mitad rellenados con la media global.
 
+## Enmienda 1
+Controles de lenguaje y visión, RSA parcial y GW con 1000 permutaciones: [enmienda1/README.md](enmienda1/README.md).
+
 ## Ficheros
 `results.csv`, `scaling.txt`, `matrices/*.npy` (simétrica y `_asym`).

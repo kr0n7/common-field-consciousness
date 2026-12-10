@@ -27,3 +27,10 @@ python run_analysis.py humano.npy colores.txt *.npy --perm 100 --out ../../resul
 ## Diferencias con el original
 - Kawakita 2024 usó GPT-3.5/GPT-4 con muestreo (T=0,7, 5 ensayos). Aquí: modelos abiertos y valor esperado de logits (sin varianza de muestreo). Desviación declarada en el preregistro.
 - Referencia publicada: GPT-4 top-1 = 91,4 %, GPT-3.5 = 11,8 %, CIELAB = 4,3 %, azar = 1,08 %.
+
+## Enmienda 1 (controles)
+```bash
+python controls.py data/colores.txt ../../results/E7/controls   # GloVe, word2vec, DINOv2, CLIP, ResNet, aleatoria
+python controls_analysis.py                                        # RSA parcial + GW 1000 (reanudable)
+python explor_rsa.py                                               # exploratorio
+```
