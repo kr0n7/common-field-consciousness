@@ -40,7 +40,7 @@ class Scorer:
         self.tok.padding_side = "left"
         if self.tok.pad_token is None:
             self.tok.pad_token = self.tok.eos_token
-        self.model = AutoModelForCausalLM.from_pretrained(name, torch_dtype=torch.float32)
+        self.model = AutoModelForCausalLM.from_pretrained(name, dtype=getattr(torch, os.environ.get("E10_DTYPE", "bfloat16")))
         self.model.eval()
         self.ids = {}
         for L in "AB":

@@ -31,7 +31,7 @@ def main():
     for name, D in targets.items():
         T, g, eps = gw_align(H, D)
         t1, t5 = topk(T, 1), topk(T, 5)
-        with ProcessPoolExecutor() as ex:
+        with ProcessPoolExecutor(int(os.environ.get("E7_WORKERS", os.cpu_count()))) as ex:
             null = list(ex.map(_null_one, [(H, shuffle_null(D, rng)) for _ in range(a.perm)]))
         p = (1 + sum(x >= t1 for x in null)) / (1 + a.perm)
         rows.append(dict(model=name, top1=t1, top5=t5, rsa=round(rsa(H, D), 4), gw=float(g), eps=float(eps), null_mean=float(np.mean(null)), p_perm=p))
