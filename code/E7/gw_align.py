@@ -15,7 +15,7 @@ def _norm(D):
     return D / D.max()
 
 
-def gw_align(D1, D2, eps_grid=None, n_init=10, seed=0):
+def gw_align(D1, D2, eps_grid=None, n_init=6, seed=0):
     """Devuelve (plan óptimo, distancia GW, eps elegido)."""
     D1, D2 = _norm(D1), _norm(D2)
     n = len(D1)
