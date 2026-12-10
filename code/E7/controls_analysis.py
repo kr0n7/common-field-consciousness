@@ -64,9 +64,11 @@ def _null_one(args):
     return topk(gw_align(H, shuffle_null(D, np.random.default_rng(seed)), n_init=2)[0], 1)
 
 
-def gw_sequential(H, D, t1, nmax, h, seed, workers):
-    """Besag-Clifford: para al llegar a h excedencias; si no, (1+h)/(1+nmax)."""
-    exc, k, null = 0, 0, []
+def gw_sequential(H, D, t1, nmax, h, seed, workers, ckpt=None):
+    """Besag-Clifford: para al llegar a h excedencias; si no, (1+h)/(1+nmax).
+    ckpt: fichero .npy con los valores nulos ya calculados (reanudable tras reinicios)."""
+    null = list(np.load(ckpt)) if ckpt and os.path.exists(ckpt) else []
+    exc, k = sum(x >= t1 for x in null), len(null)
     with ProcessPoolExecutor(workers) as ex:
         while k < nmax and exc < h:
             b = min(workers * 4, nmax - k)
@@ -75,6 +77,8 @@ def gw_sequential(H, D, t1, nmax, h, seed, workers):
                 if exc >= h:
                     break
                 k += 1; null.append(x); exc += x >= t1
+            if ckpt:
+                np.save(ckpt, np.array(null))
     p = exc / k if exc >= h else (1 + exc) / (1 + k)
     return p, k, exc, float(np.mean(null))
 
@@ -84,7 +88,7 @@ def main():
     ap.add_argument('--out', default=os.path.join(RES, 'enmienda1'))
     ap.add_argument('--perm', type=int, default=1000); ap.add_argument('--h', type=int, default=20)
     ap.add_argument('--mantel', type=int, default=10000); ap.add_argument('--boot', type=int, default=1000)
-    ap.add_argument('--skip-gw', action='store_true'); ap.add_argument('--only', default='')
+    ap.add_argument('--skip-gw', action='store_true'); ap.add_argument('--skip-rsa', action='store_true'); ap.add_argument('--only', default='')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     H = np.load(os.path.join(HERE, 'data', 'humano.npy'))
@@ -100,7 +104,7 @@ def main():
 
     # 1) RSA y RSA parcial
     rows = []
-    for name, D in M.items():
+    for name, D in ({} if a.skip_rsa else M).items():
         sets = {'': [], '|LAB': [LAB]}
         if name.startswith('qwen') or name.startswith('vis__'):
             sets.update({'|LAB+GloVe': [LAB, G], '|LAB+w2v': [LAB, W]})
@@ -113,12 +117,13 @@ def main():
                              ci_lo=round(lo, 4), ci_hi=round(hi, 4)))
             print(rows[-1], flush=True)
         rows.append(dict(model=name, control='RSA con CIELAB', rsa=round(rsa(LAB, D), 4), p_mantel='', ci_lo='', ci_hi=''))
-    with open(os.path.join(a.out, 'rsa_parcial.csv'), 'w', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=rows[0].keys()); w.writeheader(); w.writerows(rows)
+    if rows:
+        with open(os.path.join(a.out, 'rsa_parcial.csv'), 'w', newline='') as f:
+            w = csv.DictWriter(f, fieldnames=rows[0].keys()); w.writeheader(); w.writerows(rows)
 
     # R3: CLIP - DINOv2 en RSA parcial | LAB, bootstrap pareado
-    with open(os.path.join(a.out, 'r3_clip_vs_dino.txt'), 'w') as f:
-        for d in ('vis__dinov2s', 'vis__dinov2b'):
+    with open(os.path.join(a.out, 'r3_clip_vs_dino.txt'), 'a' if a.skip_rsa else 'w') as f:
+        for d in (() if a.skip_rsa else ('vis__dinov2s', 'vis__dinov2b')):
             diffs = []
             for _ in range(a.boot):
                 idx = rng.integers(0, len(H), len(H))
@@ -130,18 +135,21 @@ def main():
     if a.skip_gw:
         return
     # 2) GW con nulo secuencial
-    gw_rows = []
+    gw_path = os.path.join(a.out, 'gw_1000.csv')
+    gw_rows = list(csv.DictReader(open(gw_path))) if os.path.exists(gw_path) else []
+    done = {r['model'] for r in gw_rows}
     workers = int(os.environ.get('E7_WORKERS', os.cpu_count()))
-    names = [n for n in M if not a.only or n in a.only.split(',')]
-    for s, name in enumerate(names):
+    names = [n for n in (a.only.split(',') if a.only else M) if n not in done]
+    for name in names:
+        s = list(M).index(name)
         D = M[name]
         T, g, eps = gw_align(H, D)
         t1, t5 = topk(T, 1), topk(T, 5)
-        p, k, exc, nm = gw_sequential(H, D, t1, a.perm, a.h, s + 1, workers)
+        p, k, exc, nm = gw_sequential(H, D, t1, a.perm, a.h, s + 1, workers, os.path.join(a.out, 'null_' + name + '.npy'))
         gw_rows.append(dict(model=name, top1=round(t1, 4), top5=round(t5, 4), gw=float(g), eps=float(eps),
                             n_perm=k, excedencias=exc, null_mean=round(nm, 4), p_perm=round(p, 5)))
         print(gw_rows[-1], flush=True)
-        with open(os.path.join(a.out, 'gw_1000.csv'), 'w', newline='') as f:
+        with open(gw_path, 'w', newline='') as f:
             w = csv.DictWriter(f, fieldnames=gw_rows[0].keys()); w.writeheader(); w.writerows(gw_rows)
 
 
