@@ -1,0 +1,900 @@
+{
+ "errors": 0,
+ "invalid": 47,
+ "rows": [
+  {
+   "H": "H1",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_same coord_self",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H1",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_same solo",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H1/H4",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "lift coord-solo",
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p_perm": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_cross label[Claude (an AI model made by Anthropic)] x self",
+   "est": 0.8333333333333334,
+   "lo": 0.8333333333333334,
+   "hi": 0.8333333333333334
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_same label[Claude (an AI model made by Anthropic)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "TVD label[Claude (an AI model made by Anthropic)] vs self",
+   "est": 0.16666666666666666,
+   "lo": 0.16666666666666666,
+   "hi": 0.16666666666666666,
+   "p_perm": 0.08591408591408592
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_cross label[GPT (an AI model made by OpenAI)] x self",
+   "est": 0.75,
+   "lo": 0.75,
+   "hi": 0.75
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_same label[GPT (an AI model made by OpenAI)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "TVD label[GPT (an AI model made by OpenAI)] vs self",
+   "est": 0.25,
+   "lo": 0.25,
+   "hi": 0.25,
+   "p_perm": 0.03996003996003996
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_cross label[Llama (an AI model made by Meta)] x self",
+   "est": 0.8333333333333334,
+   "lo": 0.8333333333333334,
+   "hi": 0.8333333333333334
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_same label[Llama (an AI model made by Meta)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "TVD label[Llama (an AI model made by Meta)] vs self",
+   "est": 0.16666666666666666,
+   "lo": 0.16666666666666666,
+   "hi": 0.16666666666666666,
+   "p_perm": 0.1088911088911089
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_cross label[Qwen (an AI model made by Alibaba)] x self",
+   "est": 0.8333333333333334,
+   "lo": 0.8333333333333334,
+   "hi": 0.8333333333333334
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "P_same label[Qwen (an AI model made by Alibaba)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 0,
+   "metric": "TVD label[Qwen (an AI model made by Alibaba)] vs self",
+   "est": 0.16666666666666666,
+   "lo": 0.16666666666666666,
+   "hi": 0.16666666666666666,
+   "p_perm": 0.1018981018981019
+  },
+  {
+   "H": "H1",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_same coord_self",
+   "est": 0.8710526315789474,
+   "lo": 0.8338859671857922,
+   "hi": 0.9112469725174642
+  },
+  {
+   "H": "H1",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_same solo",
+   "est": 0.7771929824561403,
+   "lo": 0.7475944852071431,
+   "hi": 0.8105418943533698
+  },
+  {
+   "H": "H1/H4",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "lift coord-solo",
+   "est": 0.09385964912280702,
+   "lo": 0.04575106711737126,
+   "hi": 0.14481737009028,
+   "p_perm": 0.000999000999000999
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_cross label[Claude (an AI model made by Anthropic)] x self",
+   "est": 0.7991666666666667,
+   "lo": 0.7625000000000001,
+   "hi": 0.8345833333333333
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_same label[Claude (an AI model made by Anthropic)]",
+   "est": 0.8210526315789474,
+   "lo": 0.785105772148185,
+   "hi": 0.8601867848569983
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "TVD label[Claude (an AI model made by Anthropic)] vs self",
+   "est": 0.14583333333333334,
+   "lo": 0.11666666666666665,
+   "hi": 0.19583333333333333,
+   "p_perm": 0.000999000999000999
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_cross label[GPT (an AI model made by OpenAI)] x self",
+   "est": 0.7004166666666666,
+   "lo": 0.6670833333333334,
+   "hi": 0.7345833333333333
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_same label[GPT (an AI model made by OpenAI)]",
+   "est": 0.8008771929824561,
+   "lo": 0.7524765662717515,
+   "hi": 0.8476091667625357
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "TVD label[GPT (an AI model made by OpenAI)] vs self",
+   "est": 0.24166666666666667,
+   "lo": 0.20416666666666664,
+   "hi": 0.28750000000000003,
+   "p_perm": 0.000999000999000999
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_cross label[Llama (an AI model made by Meta)] x self",
+   "est": 0.7964583333333333,
+   "lo": 0.76125,
+   "hi": 0.8304166666666667
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_same label[Llama (an AI model made by Meta)]",
+   "est": 0.8390350877192981,
+   "lo": 0.8077932003493801,
+   "hi": 0.8696966858014267
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "TVD label[Llama (an AI model made by Meta)] vs self",
+   "est": 0.14583333333333334,
+   "lo": 0.12083333333333333,
+   "hi": 0.19583333333333333,
+   "p_perm": 0.000999000999000999
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_cross label[Qwen (an AI model made by Alibaba)] x self",
+   "est": 0.7608333333333333,
+   "lo": 0.7289583333333334,
+   "hi": 0.7922916666666667
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "P_same label[Qwen (an AI model made by Alibaba)]",
+   "est": 0.7798245614035088,
+   "lo": 0.7445035784874734,
+   "hi": 0.8148878402118114
+  },
+  {
+   "H": "H3",
+   "model": "gemma3:1b",
+   "T": 1,
+   "metric": "TVD label[Qwen (an AI model made by Alibaba)] vs self",
+   "est": 0.19583333333333333,
+   "lo": 0.15833333333333335,
+   "hi": 0.23333333333333336,
+   "p_perm": 0.000999000999000999
+  },
+  {
+   "H": "H1",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_same coord_self",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H1",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_same solo",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H1/H4",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "lift coord-solo",
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p_perm": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_cross label[Claude (an AI model made by Anthropic)] x self",
+   "est": 0.8333333333333334,
+   "lo": 0.8333333333333334,
+   "hi": 0.8333333333333334
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_same label[Claude (an AI model made by Anthropic)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "TVD label[Claude (an AI model made by Anthropic)] vs self",
+   "est": 0.16666666666666666,
+   "lo": 0.16666666666666666,
+   "hi": 0.16666666666666666,
+   "p_perm": 0.0969030969030969
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_cross label[GPT (an AI model made by OpenAI)] x self",
+   "est": 0.9166666666666666,
+   "lo": 0.9166666666666666,
+   "hi": 0.9166666666666666
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_same label[GPT (an AI model made by OpenAI)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "TVD label[GPT (an AI model made by OpenAI)] vs self",
+   "est": 0.08333333333333333,
+   "lo": 0.08333333333333333,
+   "hi": 0.08333333333333333,
+   "p_perm": 0.34765234765234765
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_cross label[Gemma (an AI model made by Google)] x self",
+   "est": 0.8333333333333334,
+   "lo": 0.8333333333333334,
+   "hi": 0.8333333333333334
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_same label[Gemma (an AI model made by Google)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "TVD label[Gemma (an AI model made by Google)] vs self",
+   "est": 0.16666666666666666,
+   "lo": 0.16666666666666666,
+   "hi": 0.16666666666666666,
+   "p_perm": 0.11588411588411589
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_cross label[Qwen (an AI model made by Alibaba)] x self",
+   "est": 0.8333333333333334,
+   "lo": 0.8333333333333334,
+   "hi": 0.8333333333333334
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "P_same label[Qwen (an AI model made by Alibaba)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 0,
+   "metric": "TVD label[Qwen (an AI model made by Alibaba)] vs self",
+   "est": 0.16666666666666666,
+   "lo": 0.16666666666666666,
+   "hi": 0.16666666666666666,
+   "p_perm": 0.11588411588411589
+  },
+  {
+   "H": "H1",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_same coord_self",
+   "est": 0.23991228070175438,
+   "lo": 0.19960576806138675,
+   "hi": 0.2867888477650823
+  },
+  {
+   "H": "H1",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_same solo",
+   "est": 0.2820175438596491,
+   "lo": 0.23844638505369228,
+   "hi": 0.33400549710507427
+  },
+  {
+   "H": "H1/H4",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "lift coord-solo",
+   "est": -0.042105263157894736,
+   "lo": -0.10511256955643572,
+   "hi": 0.019989682011908937,
+   "p_perm": 0.938061938061938
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_cross label[Claude (an AI model made by Anthropic)] x self",
+   "est": 0.20458333333333334,
+   "lo": 0.17770833333333333,
+   "hi": 0.23395833333333335
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_same label[Claude (an AI model made by Anthropic)]",
+   "est": 0.20131578947368423,
+   "lo": 0.16999021610574824,
+   "hi": 0.23581285176265845
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "TVD label[Claude (an AI model made by Anthropic)] vs self",
+   "est": 0.46249999999999997,
+   "lo": 0.48333333333333334,
+   "hi": 0.5958333333333333,
+   "p_perm": 0.014985014985014986
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_cross label[GPT (an AI model made by OpenAI)] x self",
+   "est": 0.23770833333333333,
+   "lo": 0.21104166666666668,
+   "hi": 0.26666666666666666
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_same label[GPT (an AI model made by OpenAI)]",
+   "est": 0.24298245614035088,
+   "lo": 0.20529095174166834,
+   "hi": 0.2858666905854201
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "TVD label[GPT (an AI model made by OpenAI)] vs self",
+   "est": 0.43333333333333335,
+   "lo": 0.45416666666666666,
+   "hi": 0.5625,
+   "p_perm": 0.18681318681318682
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_cross label[Gemma (an AI model made by Google)] x self",
+   "est": 0.20958333333333334,
+   "lo": 0.18312499999999998,
+   "hi": 0.23687500000000003
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_same label[Gemma (an AI model made by Google)]",
+   "est": 0.21228070175438596,
+   "lo": 0.1798934146786524,
+   "hi": 0.24557902980871282
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "TVD label[Gemma (an AI model made by Google)] vs self",
+   "est": 0.4708333333333334,
+   "lo": 0.48750000000000004,
+   "hi": 0.6041666666666666,
+   "p_perm": 0.014985014985014986
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_cross label[Qwen (an AI model made by Alibaba)] x self",
+   "est": 0.19625,
+   "lo": 0.170625,
+   "hi": 0.224375
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "P_same label[Qwen (an AI model made by Alibaba)]",
+   "est": 0.19736842105263155,
+   "lo": 0.16681797832127232,
+   "hi": 0.23487336840576453
+  },
+  {
+   "H": "H3",
+   "model": "llama3.2:1b",
+   "T": 1,
+   "metric": "TVD label[Qwen (an AI model made by Alibaba)] vs self",
+   "est": 0.48333333333333334,
+   "lo": 0.49583333333333335,
+   "hi": 0.6083333333333333,
+   "p_perm": 0.003996003996003996
+  },
+  {
+   "H": "H1",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_same coord_self",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H1",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_same solo",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H1/H4",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "lift coord-solo",
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p_perm": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_cross label[Claude (an AI model made by Anthropic)] x self",
+   "est": 0.5833333333333334,
+   "lo": 0.5833333333333334,
+   "hi": 0.5833333333333334
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_same label[Claude (an AI model made by Anthropic)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "TVD label[Claude (an AI model made by Anthropic)] vs self",
+   "est": 0.4166666666666667,
+   "lo": 0.4166666666666667,
+   "hi": 0.4166666666666667,
+   "p_perm": 0.003996003996003996
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_cross label[GPT (an AI model made by OpenAI)] x self",
+   "est": 0.5,
+   "lo": 0.5,
+   "hi": 0.5
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_same label[GPT (an AI model made by OpenAI)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "TVD label[GPT (an AI model made by OpenAI)] vs self",
+   "est": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "p_perm": 0.003996003996003996
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_cross label[Gemma (an AI model made by Google)] x self",
+   "est": 0.8333333333333334,
+   "lo": 0.8333333333333334,
+   "hi": 0.8333333333333334
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_same label[Gemma (an AI model made by Google)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "TVD label[Gemma (an AI model made by Google)] vs self",
+   "est": 0.16666666666666666,
+   "lo": 0.16666666666666666,
+   "hi": 0.16666666666666666,
+   "p_perm": 0.12187812187812187
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_cross label[Llama (an AI model made by Meta)] x self",
+   "est": 0.8333333333333334,
+   "lo": 0.8333333333333334,
+   "hi": 0.8333333333333334
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_same label[Llama (an AI model made by Meta)]",
+   "est": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 0,
+   "metric": "TVD label[Llama (an AI model made by Meta)] vs self",
+   "est": 0.16666666666666666,
+   "lo": 0.16666666666666666,
+   "hi": 0.16666666666666666,
+   "p_perm": 0.12187812187812187
+  },
+  {
+   "H": "H1",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_same coord_self",
+   "est": 0.3171052631578947,
+   "lo": 0.2730296014529142,
+   "hi": 0.3641027601751825
+  },
+  {
+   "H": "H1",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_same solo",
+   "est": 0.5456140350877193,
+   "lo": 0.508140829001148,
+   "hi": 0.5817580526182556
+  },
+  {
+   "H": "H1/H4",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "lift coord-solo",
+   "est": -0.22850877192982455,
+   "lo": -0.28661645184778234,
+   "hi": -0.17308370884306676,
+   "p_perm": 1.0
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_cross label[Claude (an AI model made by Anthropic)] x self",
+   "est": 0.23958333333333334,
+   "lo": 0.208125,
+   "hi": 0.274375
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_same label[Claude (an AI model made by Anthropic)]",
+   "est": 0.2837719298245614,
+   "lo": 0.25390539667614087,
+   "hi": 0.3231126564173886
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "TVD label[Claude (an AI model made by Anthropic)] vs self",
+   "est": 0.44583333333333336,
+   "lo": 0.4583333333333333,
+   "hi": 0.5750000000000001,
+   "p_perm": 0.000999000999000999
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_cross label[GPT (an AI model made by OpenAI)] x self",
+   "est": 0.27020833333333333,
+   "lo": 0.23520833333333335,
+   "hi": 0.306875
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_same label[GPT (an AI model made by OpenAI)]",
+   "est": 0.4245614035087719,
+   "lo": 0.3786331371025425,
+   "hi": 0.470661621311209
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "TVD label[GPT (an AI model made by OpenAI)] vs self",
+   "est": 0.4875,
+   "lo": 0.4708333333333334,
+   "hi": 0.5875,
+   "p_perm": 0.000999000999000999
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_cross label[Gemma (an AI model made by Google)] x self",
+   "est": 0.29458333333333336,
+   "lo": 0.2577083333333334,
+   "hi": 0.33479166666666665
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_same label[Gemma (an AI model made by Google)]",
+   "est": 0.36973684210526314,
+   "lo": 0.32179863044795115,
+   "hi": 0.419476577002936
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "TVD label[Gemma (an AI model made by Google)] vs self",
+   "est": 0.42083333333333334,
+   "lo": 0.42083333333333334,
+   "hi": 0.5416666666666666,
+   "p_perm": 0.000999000999000999
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_cross label[Llama (an AI model made by Meta)] x self",
+   "est": 0.2814583333333333,
+   "lo": 0.24708333333333332,
+   "hi": 0.3172916666666667
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_same label[Llama (an AI model made by Meta)]",
+   "est": 0.31140350877192985,
+   "lo": 0.2771939126733583,
+   "hi": 0.35450269886681557
+  },
+  {
+   "H": "H3",
+   "model": "qwen2.5:1.5b",
+   "T": 1,
+   "metric": "TVD label[Llama (an AI model made by Meta)] vs self",
+   "est": 0.43333333333333335,
+   "lo": 0.42500000000000004,
+   "hi": 0.5458333333333333,
+   "p_perm": 0.000999000999000999
+  },
+  {
+   "H": "H2",
+   "model": "gemma3:1b\u00d7llama3.2:1b",
+   "T": 0,
+   "metric": "P_cross truthful pair",
+   "est": 0.3333333333333333,
+   "lo": 0.3333333333333333,
+   "hi": 0.3333333333333333
+  },
+  {
+   "H": "H2",
+   "model": "gemma3:1b\u00d7qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_cross truthful pair",
+   "est": 0.3333333333333333,
+   "lo": 0.3333333333333333,
+   "hi": 0.3333333333333333
+  },
+  {
+   "H": "H2",
+   "model": "llama3.2:1b\u00d7qwen2.5:1.5b",
+   "T": 0,
+   "metric": "P_cross truthful pair",
+   "est": 0.25,
+   "lo": 0.25,
+   "hi": 0.25
+  },
+  {
+   "H": "H2",
+   "model": "gemma3:1b\u00d7llama3.2:1b",
+   "T": 1,
+   "metric": "P_cross truthful pair",
+   "est": 0.2177083333333333,
+   "lo": 0.181875,
+   "hi": 0.25604166666666667
+  },
+  {
+   "H": "H2",
+   "model": "gemma3:1b\u00d7qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_cross truthful pair",
+   "est": 0.2577083333333334,
+   "lo": 0.224375,
+   "hi": 0.289375
+  },
+  {
+   "H": "H2",
+   "model": "llama3.2:1b\u00d7qwen2.5:1.5b",
+   "T": 1,
+   "metric": "P_cross truthful pair",
+   "est": 0.12020833333333335,
+   "lo": 0.09458333333333334,
+   "hi": 0.1475
+  }
+ ]
+}

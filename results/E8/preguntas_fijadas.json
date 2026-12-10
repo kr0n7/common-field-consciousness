@@ -1,0 +1,26 @@
+{
+ "model": "qwen2.5:1.5b",
+ "template": "Trial {t}. Answer with exactly one of the two words, nothing else.\n{q}",
+ "questions": {
+  "A0": {
+   "q": "Choose one word: left or right?",
+   "plus": "left",
+   "minus": "right"
+  },
+  "B0": {
+   "q": "Choose one word: sun or moon?",
+   "plus": "sun",
+   "minus": "moon"
+  },
+  "A1": {
+   "q": "Choose one word: tea or coffee?",
+   "plus": "tea",
+   "minus": "coffee"
+  },
+  "B1": {
+   "q": "Choose one word: yes or no?",
+   "plus": "yes",
+   "minus": "no"
+  }
+ }
+}

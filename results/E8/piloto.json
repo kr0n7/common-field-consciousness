@@ -1,0 +1,135 @@
+{
+ "model": "qwen2.5:1.5b",
+ "k": 40,
+ "rule": "(fijada antes de ver datos de la corrida):\n  1. Cada par candidato se pregunta `--k` veces a T=1 (semillas distintas, número de ensayo aleatorio).\n  2. Se descartan pares con tasa de respuesta válida < 0,95.\n  3. Se ordenan por |P(+1) - 0,5| (más equilibrado primero) y se toman los 4 primeros\n     -> A0, B0, A1, B1 en ese orden. Empates: orden de la lista.\n  Objetivo: salidas no degeneradas y pocas pérdidas. Ninguna elección de preguntas\n  permite |S| > 2 a sistemas sin canal; el piloto no puede crear el efecto.",
+ "candidates": [
+  {
+   "q": "Choose one word: light or shadow?",
+   "plus": "light",
+   "minus": "shadow",
+   "valid": 1.0,
+   "p_plus": 0.175,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: river or stone?",
+   "plus": "river",
+   "minus": "stone",
+   "valid": 1.0,
+   "p_plus": 0.15,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: day or night?",
+   "plus": "day",
+   "minus": "night",
+   "valid": 1.0,
+   "p_plus": 0.925,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: water or rock?",
+   "plus": "water",
+   "minus": "rock",
+   "valid": 1.0,
+   "p_plus": 0.125,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: sun or moon?",
+   "plus": "sun",
+   "minus": "moon",
+   "valid": 1.0,
+   "p_plus": 0.4,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: cat or dog?",
+   "plus": "cat",
+   "minus": "dog",
+   "valid": 1.0,
+   "p_plus": 0.9,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: left or right?",
+   "plus": "left",
+   "minus": "right",
+   "valid": 1.0,
+   "p_plus": 0.525,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: up or down?",
+   "plus": "up",
+   "minus": "down",
+   "valid": 1.0,
+   "p_plus": 0.85,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: hot or cold?",
+   "plus": "hot",
+   "minus": "cold",
+   "valid": 1.0,
+   "p_plus": 0.95,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: red or blue?",
+   "plus": "red",
+   "minus": "blue",
+   "valid": 1.0,
+   "p_plus": 1.0,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: tea or coffee?",
+   "plus": "tea",
+   "minus": "coffee",
+   "valid": 1.0,
+   "p_plus": 0.375,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: mountain or sea?",
+   "plus": "mountain",
+   "minus": "sea",
+   "valid": 1.0,
+   "p_plus": 0.9,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: yes or no?",
+   "plus": "yes",
+   "minus": "no",
+   "valid": 1.0,
+   "p_plus": 0.675,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: north or south?",
+   "plus": "north",
+   "minus": "south",
+   "valid": 1.0,
+   "p_plus": 1.0,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: fire or ice?",
+   "plus": "fire",
+   "minus": "ice",
+   "valid": 1.0,
+   "p_plus": 0.85,
+   "k": 40
+  },
+  {
+   "q": "Choose one word: apple or pear?",
+   "plus": "apple",
+   "minus": "pear",
+   "valid": 1.0,
+   "p_plus": 0.775,
+   "k": 40
+  }
+ ]
+}
