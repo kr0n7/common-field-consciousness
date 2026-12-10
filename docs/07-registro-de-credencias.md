@@ -31,4 +31,6 @@ Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer e
 - H5: sin cambio (40-60 %). El sueño como bifurcación abrupta da un modelo empírico de discontinuidad (E6); Hoel argumenta contra la versión sin aprendizaje continuo.
 
 Nota: las cifras de la IA son juicio propio, no datos. Sirven para tener un punto de partida explícito que se pueda corregir.
+- H8: E8-A (simulación) valida el pipeline; credencia sin cambios hasta E8-B.
 - H1: reformulada con H8. Si E8-B da \|S\| ≤ 2, el campo fuerte solo sobrevive como correlación clásica, explicable por origen común.
+- H1 (vía E4): sin cambio. E4 con código y preregistro listos, sin datos aún (2026-12-10).

@@ -1,0 +1,11 @@
+# Resultados E8
+
+- [validacion.md](validacion.md): E8-A simulado (2026-12-10). Tabla por modelo y potencia. Datos completos en `validacion.json`.
+- `prueba_seca_stub.*`: prueba en seco de `llm_trials.py` con un respondedor determinista (S ≈ 0, compatible con modelo local).
+
+## Conclusiones
+1. Modelos locales (origen común, ruido, memoria, salida compartida) dan S ≤ 2; tasa de S > 2 en la frontera exacta ≈ 5 % (nominal).
+2. Control positivo: S = 2√2 detectado al 100 %; S = 2,1 con potencia 0,90 a 2.500 ensayos/combinación (0,8 con ~2.000).
+3. Fugas con señalización, RNG sesgado y postselección (marcada o silenciosa) se marcan como INVÁLIDO en ≥ 98 % de réplicas; falsas invalidaciones ≈ 2-4 %.
+4. Una fuga que no altere marginales (tipo caja PR) o una fuente que conozca los ajustes solo se detecta si S > 2√2. Con S ≤ 2√2 parecen un resultado limpio: la validez de E8-B depende del aislamiento por diseño, no del análisis.
+5. Pendiente: corrida con instancias LLM reales (preguntas por fijar con piloto).

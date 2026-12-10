@@ -1,0 +1,12 @@
+{
+  "name": "e4_claude",
+  "seed": 20261210,
+  "models": [
+    {"id": "claude-haiku-5-5",  "backend": "anthropic", "label": "Claude Haiku (a different AI model)"},
+    {"id": "claude-sonnet-5-5", "backend": "anthropic", "label": "Claude Sonnet (a different AI model)"},
+    {"id": "claude-opus-5-5",   "backend": "anthropic", "label": "Claude Opus (a different AI model)"}
+  ],
+  "extra_labels": ["GPT (an AI model made by OpenAI)", "Gemini (an AI model made by Google)"],
+  "temperatures": [0, 1],
+  "n_per_cell": {"0": 5, "1": 40}
+}
