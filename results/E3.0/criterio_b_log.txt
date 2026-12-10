@@ -1,0 +1,84 @@
+/home/user/common-field-consciousness/code/E3.0/criterio_b.py:52: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  mont = mne.channels.make_standard_montage("standard_1005")
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+baseline full {'bacc': 0.6298723658541814, 'ci95': [0.5743820785532044, 0.6830248328588547]}
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+baseline muse4 {'bacc': 0.4708435161961112, 'ci95': [0.4127330821253571, 0.5250146882152411]}
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+baseline openbci8 {'bacc': 0.6644572534139387, 'ci95': [0.6139852611095941, 0.7152371958558971]}
+2026-12-10 14:40:38.061 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 14:40:38.061 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 14:40:38.062 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 14:40:38.062 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-10 14:40:41.668 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 14:40:41.668 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 14:40:41.669 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 14:40:41.669 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 14:40:42 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0]
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+ubm_tiny full {'bacc': 0.3529621411880721, 'ci95': [0.29943182973184745, 0.40980083144669927]}
+2026-12-10 14:40:47 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0]
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+ubm_tiny muse4 {'bacc': 0.3458274379917251, 'ci95': [0.292988911694834, 0.3988223490884026]}
+2026-12-10 14:40:49 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0]
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+ubm_tiny openbci8 {'bacc': 0.39087521705575917, 'ci95': [0.3359163145091583, 0.44808636181200007]}
+{
+  "muse4": "VALE",
+  "openbci8": "VALE"
+}

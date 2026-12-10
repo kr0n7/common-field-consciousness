@@ -18,8 +18,8 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 
 ## Fase 1b. Validación con datos públicos (mes 2, 0 €, CPU)
 - [ ] E3.0-A: pipeline de sincronía con UBM en díadas fNIRS públicas, pares reales vs falsos.
-- [ ] E3.0-A2: repetir en Enophones (16 díadas, 4 electrodos secos, CC0): el sustituto más cercano a Muse.
-- [ ] E3.0-B: puerta de hardware (4 canales tipo Muse vs 60). Decide Muse S u OpenBCI.
+- [x] E3.0-A2: Enophones corrido (2026-12-10). Criterio C no evaluable con el umbral preregistrado; el exploratorio muestra artefacto compartido. Falta control de artefacto común antes de E3.
+- [x] E3.0-B: puerta de hardware cerrada (2026-12-10): muse4 VALE → 2× Muse S Athena.
 
 ## Fase 2. Experimentos con hardware (mes 2-4)
 - [ ] E3 (sincronía interneuronal con 2 diademas EEG): solo si E1/E4 están cerrados y E3.0 da pipeline y hardware. Usa la capa UBM de [05 Experimentos](05-experimentos.md).
