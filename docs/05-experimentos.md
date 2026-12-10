@@ -34,6 +34,7 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Criterio C (sincronía):** en Enophones, la AEC de parejas reales debe superar a pseudo-díadas. Si no, el pipeline no está listo para E3.
 - **Nota:** OpenBCI solo compensa con ≥8 canales por persona (2 placas Cyton >2.500 $). Con 4 canales tiene el mismo problema que Muse.
 - **Salida:** decisión de hardware y script de análisis listo para E3.
+- **Estado (2026-12-10):** código en `code/E3.0/` del repo (criterio B con línea base + UBM tiny fijado, criterio C con AEC alfa y controles H12 de 50 Hz y hora; prueba sintética pasa). Reglas de decisión y hardware fijadas en el preregistro. **Sin datos:** el hilo corrió en el entorno Default (sin figshare ni Hugging Face). Ejecutar `bash code/E3.0/run.sh` en un hilo del entorno con esos hosts.
 
 ## E3. Sincronía cerebral entre dos personas (campo común "débil")
 - **Hipótesis:** la sincronía EEG entre dos personas supera la de pares falsos solo cuando interactúan, no cuando están separadas.
@@ -83,6 +84,7 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Análisis:** GW optimal transport sin etiquetas (toolbox GWTune de los autores); métrica: acierto top-1 y top-5 del emparejamiento contra azar por permutación. También LLM↔LLM entre familias.
 - **Aporte propio:** curva de escala, base vs instruct, texto vs visión, y convergencia entre familias (no publicada).
 - **Lectura:** estructura compartida ≠ experiencia compartida. Si se cumple, da un criterio de comparación entre sustratos que no usa etiquetas humanas.
+- **Estado (2026-12-10):** pipeline publicado en el repo (`code/E7`, PR #5): GW + RSA + nulo + curva de escala, validado con sintéticos. Falta ejecutar con datos: necesita un hilo en el entorno con red a OSF (9xwr2) y Hugging Face. Modelos previstos: Qwen2.5 0,5B→7B base e instruct (CPU, valor esperado de logits).
 
 ## E8. CHSH entre mentes separadas (H8)
 - **Fase A (LLM, 0 €, control de pipeline):** dos instancias del mismo modelo, sin canal. Cada una recibe un ajuste binario (a/a', b/b') de RNG independientes y responde ±1 (p. ej. elegir entre dos palabras según una pregunta que depende del ajuste). Calcular S = E(a,b) − E(a,b') + E(a',b) + E(a',b'). Pesos compartidos = variable oculta local: debe salir \|S\| ≤ 2. Si sale > 2, el pipeline tiene fuga: sirve de auditoría para E1-E3.
