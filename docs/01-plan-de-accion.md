@@ -32,7 +32,9 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 
 ## Fase 3b. Hipótesis propias (H7-H13, desde 2026-12-10)
 - [x] E8-A (CHSH con LLM): auditoría de pipeline, 0 €. Simulación hecha 2026-12-10: pipeline validado (repo `code/E8/`, `results/E8/`). Corrida real 2026-12-10: dos instancias de Qwen 1.5B, 10.000 ensayos, S = −0,38, juego 45 % (límite 75 %), auditoría limpia.
-- [ ] E7 (alineación de color por escala), E9 (sinergia en díadas públicas), E10 (ignición colectiva en agentes).
+- [x] E7 (alineación de color por escala): hecho 2026-12-10 con Qwen2.5 0,5B-7B; alineación > azar desde 3B instruct, RSA crece con escala.
+- [x] E10 (ignición colectiva en agentes): hecho 2026-12-10 con modelos de 0,36-0,5B; nulo (0/18 celdas con umbral). Pendiente repetir con ≥ 3B.
+- [ ] E9 (sinergia en díadas públicas).
 - [ ] E11 dentro de E3; E8-B y E12 opcionales.
 
 ## Fase 4. Síntesis (trimestral)

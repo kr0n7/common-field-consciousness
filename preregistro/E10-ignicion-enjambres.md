@@ -2,7 +2,7 @@
 
 Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md). Campos prefijados desde el protocolo; lo marcado **POR FIJAR** se decide antes de registrar.
 
-- **Estado:** borrador
+- **Estado:** ejecutado 2026-12-10 (resultados en [results/E10](../results/E10/README.md))
 
 ## Hipótesis
 - H1: con pizarra de capacidad limitada, la adopción de una señal frente a su fuerza sigue una sigmoide con umbral nítido (ΔAIC sigmoide vs lineal).

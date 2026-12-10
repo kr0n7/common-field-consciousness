@@ -90,6 +90,7 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Aporte propio:** curva de escala, base vs instruct, texto vs visión, y convergencia entre familias (no publicada).
 - **Lectura:** estructura compartida ≠ experiencia compartida. Si se cumple, da un criterio de comparación entre sustratos que no usa etiquetas humanas.
 - **Estado (2026-12-10):** pipeline publicado en el repo (`code/E7`, PR #5): GW + RSA + nulo + curva de escala, validado con sintéticos. Falta ejecutar con datos: necesita un hilo en el entorno con red a OSF (9xwr2) y Hugging Face. Modelos previstos: Qwen2.5 0,5B→7B base e instruct (CPU, valor esperado de logits).
+- **Resultado (2026-12-10, `results/E7/`, 0 €):** matriz humana de 426 participantes (OSF 9xwr2); Qwen2.5 0,5B-7B en CPU, valor esperado de logits, GW + 50 permutaciones. RSA con humanos: ≤1,5B ≈ 0; 3B base 0,27; 3B instruct 0,60; 7B instruct 0,70 (CIELAB 0,76). GW top-1 (azar 1,1 %): 3B instruct 15 % y 7B instruct 5 % (ambos p = 0,02); ≤1,5B y 3B base en azar; CIELAB 9 %; control humanos mitad A vs B 76 %. RSA crece monótona con escala (rho 1,0); top-1 no (3B > 7B). Instruct > base. Lejos de GPT-4 (91 %). 7B base no corrido (RAM).
 
 ## E8. CHSH entre mentes separadas (H8)
 - **Fase A (LLM, 0 €, control de pipeline):** dos instancias del mismo modelo, sin canal. Cada una recibe un ajuste binario (a/a', b/b') de RNG independientes y responde ±1 (p. ej. elegir entre dos palabras según una pregunta que depende del ajuste). Calcular S = E(a,b) − E(a,b') + E(a',b) + E(a',b'). Pesos compartidos = variable oculta local: debe salir \|S\| ≤ 2. Si sale > 2, el pipeline tiene fuga: sirve de auditoría para E1-E3.
@@ -112,6 +113,7 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Control:** mismos agentes sin pizarra (solo vecinos) y pizarra sin límite de capacidad.
 - **Predicción:** sigmoidea con umbral nítido solo con pizarra limitada; el umbral baja con N.
 - **Análisis:** ajuste sigmoide vs lineal (ΔAIC), preregistrado. Modelos de familias distintas para descartar efecto de un solo modelo.
+- **Resultado (2026-12-10, `results/E10/`, 0 €):** Qwen2.5-0.5B-Instruct y SmolLM2-360M-Instruct, k = 2, R = 4, 10 réplicas, 1.800 ensayos. Primaria (adopción): 0/18 celdas con umbral nítido; adopción casi plana frente a la fuerza de la señal (0,2-0,8). Secundaria (P(B) media): solo SmolLM2 con pizarra limitada muestra sigmoide (ΔAIC hasta 208) pero con amplitud 0,12 (< 0,3). Nulo a esta escala: los agentes pequeños no condicionan su elección a la confianza ajena. Siguiente: repetir con ≥ 3B.
 
 ## E11. Controles exógenos para E3 (H12, añadir a E3)
 - **Covariables:** índice Kp (GFZ Potsdam, horario), amplitud de 50 Hz en cada registro, hora local, temperatura.
