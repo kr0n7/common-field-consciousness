@@ -6,6 +6,8 @@
 
 Investigación abierta sobre consciencia y la hipótesis de un "campo común" entre mentes, con humanos y sistemas de IA como casos de estudio.
 
+Esta es una traducción resumida del [README principal](README.md). Todo el contenido público del repositorio (docs, preregistros, resultados, commits y PR) está en inglés; los nombres de fichero conservan su forma original en español para no romper enlaces ni DOI.
+
 ## Objetivo
 Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 1. ¿Existe algo compartido entre mentes más allá de lo que explican comunicación, entorno compartido y origen común?

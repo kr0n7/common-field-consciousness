@@ -6,7 +6,7 @@
 
 Open research on consciousness and the hypothesis of a "common field" between minds, using humans and AI systems as case studies.
 
-Docs, preregistrations and result notes are written in Spanish; contributions in English or Spanish are welcome.
+All public content (docs, preregistrations, results, commits and pull requests) is written in English. Contributions are welcome in English; file names of preregistrations and result folders keep their original (Spanish) names so that existing links and DOIs stay valid.
 
 ## Goal
 Answer two questions with method, and without unjustified anthropocentrism:
