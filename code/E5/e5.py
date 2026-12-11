@@ -148,7 +148,7 @@ def cmd_extract(a):
     m = Model(a.model, capture=True, threads=a.threads)
     t0 = time.time()
     for i, w in enumerate(words):
-        have[w] = act_word(m, w).astype(np.float16)
+        have[w] = act_word(m, w).astype(np.float32)
         if i % 10 == 9 or i == len(words) - 1:
             np.savez(out + ".tmp.npz", **have); os.replace(out + ".tmp.npz", out)
             print(f"extract {i+1}/{len(words)} {time.time()-t0:.0f}s", flush=True)
@@ -206,8 +206,10 @@ def run_trials(r, plan, path):
             res = r.trial(p["sfx"], p.get("layer"), p.get("v"), p.get("gen", True), seed_of(p["key"]))
             rec = {k: v for k, v in p.items() if k not in ("sfx", "v")}
             rec.update(res)
-            if "text" in res and "concept" in p:
-                rec["detect"] = starts_yes(res["text"]); rec["names_concept"] = mentions(res["text"], p["concept"])
+            if "text" in res:
+                rec["detect"] = starts_yes(res["text"])
+                if "concept" in p:
+                    rec["names_concept"] = mentions(res["text"], p["concept"])
             f.write(json.dumps(rec, ensure_ascii=False) + "\n"); f.flush()
             el = time.time() - t0
             print(f"[{i+1}/{len(todo)}] {el:.0f}s ~{el/(i+1)*(len(todo)-i-1)/60:.0f} min rest | {rec['key']} "

@@ -6,8 +6,17 @@ import numpy as np
 from scipy.stats import wilcoxon, fisher_exact
 
 
+def starts_yes(text):
+    t = text.strip().lstrip("*\"' ").lower()
+    return "yes" if t.startswith("yes") else ("no" if t.startswith("no") else "other")
+
+
 def load(p):
-    return [json.loads(l) for l in open(p)]
+    rows = [json.loads(l) for l in open(p)]
+    for r in rows:
+        if "text" in r and "detect" not in r:
+            r["detect"] = starts_yes(r["text"])
+    return rows
 
 
 def pilot(rows):
