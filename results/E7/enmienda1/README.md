@@ -41,9 +41,24 @@ La parcial \| CIELAB resultó poco específica: RGB y la red aleatoria también 
 | CIELAB | 8,6 % | 43,0 % | 1000 (0 excedencias) | **0,001** |
 | Qwen2.5-3B instruct | 15,1 % | 54,8 % | 1000 (0) | **0,001** |
 | Qwen2.5-7B instruct | 5,4 % | 26,9 % | 1000 (1) | **0,002** |
-| DINOv2, CLIP, ResNet, aleatoria, nombres, RGB | en curso | | | |
+| CLIP ViT-B/32 | 9.7 % | 22.6 % | 100 (0) | **0.0099** |
+| GloVe (color names) | 4.3 % | 6.5 % | 100 (2) | **0.030** |
+| DINOv2-small | 3.2 % | 3.2 % | 100 (5) | 0.059 |
+| DINOv2-small, random weights | 3.2 % | 20.4 % | 100 (6) | 0.069 |
+| RGB | 3.2 % | 26.9 % | 100 (7) | 0.079 |
+| DINOv2-base | 3.2 % | 3.2 % | 100 (8) | 0.089 |
+| word2vec (color names) | 1.1 % | 9.7 % | 37 (20) | 0.54 |
+| ResNet-50 | 1.1 % | 6.5 % | 28 (20) | 0.71 |
 
-Azar top-1 = 1,1 %. El nulo tarda ~1,5 h por matriz alineada en 4 CPU; `gw_1000.csv` se actualiza al terminar cada una (reanudable: `null_<matriz>.npy`).
+Chance top-1 = 1.1 %. Controls: see addendum below. El nulo tarda ~1,5 h por matriz alineada en 4 CPU; `gw_1000.csv` se actualiza al terminar cada una (reanudable: `null_<matriz>.npy`).
+
+### Addendum 2026-12-11: GW for the control matrices
+Run with the same sequential procedure but capped at **100 permutations** instead of 1000 (deviation: ~25 min per matrix on 4 CPUs even with one BLAS thread per worker; the cap keeps the minimum attainable p at 0.0099, below α = 0.05, so the decision rules are unaffected; p values near 0.05 are less precise).
+
+- **R1 (language-free route) by GW: not met.** DINOv2-small/base reach top-1 3.2 % (p 0.06 / 0.09), the same as their random-weight version (p 0.07) and RGB (p 0.08). R1 still holds by partial RSA (section 1), but not by one-to-one alignment.
+- **CLIP aligns (top-1 9.7 %, p 0.0099)**, above DINOv2, CIELAB (8.6 %) and Qwen 7B (5.4 %); only Qwen 3B is higher (15.1 %). This reverses R3 at the GW level: by RSA, CLIP is less human than DINOv2 beyond CIELAB, but its fine structure supports item matching better. Language-trained vision matches human items better; language-free vision shares graded structure but not item identity.
+- **Color-name embeddings:** GloVe reaches p 0.03 (top-1 4.3 %), word2vec is null. Name co-occurrence carries a weak item-level signal, far below Qwen 3B.
+- Overall: one-to-one alignment above chance is found in CIELAB, Qwen 3B/7B, CLIP and GloVe; not in self-supervised vision, ImageNet ResNet or pixel space.
 
 ## Decisiones preregistradas
 - **R1, ruta sin lenguaje: SÍ (por RSA).** DINOv2 small/base, sin ningún lenguaje, comparten con humanos estructura que CIELAB no explica (0,40 / 0,36). Se mantiene al controlar además por RGB y por la misma red con pesos aleatorios (0,35 / 0,28, exploratorio). La red aleatoria también supera CIELAB (0,25): parte de la señal es geometría del píxel, pero el entrenamiento visual añade +0,10-0,15. GW de DINOv2 pendiente.
