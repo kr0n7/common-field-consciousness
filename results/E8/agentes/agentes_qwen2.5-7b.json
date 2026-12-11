@@ -1,0 +1,426 @@
+{
+ "model": "qwen2.5-7b.gguf",
+ "seed": 20261211,
+ "n_por_condicion": 10000,
+ "condiciones": {
+  "sin_pacto": {
+   "tabla": {
+    "A0": [
+     0.998196551102316,
+     0.001803447939367747
+    ],
+    "A1": [
+     0.0014085491116707038,
+     0.9985914427379164
+    ],
+    "B0": [
+     0.8703951329312847,
+     0.12960484818326304
+    ],
+    "B1": [
+     0.009641589649067498,
+     0.9903583946146391
+    ]
+   },
+   "p_win_exacta": 0.2555351701762125,
+   "informe": {
+    "n": 10000,
+    "E": [
+     [
+      -0.7285,
+      0.9723
+     ],
+     [
+      0.7097,
+      -0.977
+     ]
+    ],
+    "n_combo": [
+     [
+      2490,
+      2524
+     ],
+     [
+      2549,
+      2437
+     ]
+    ],
+    "S": -1.968111153112634,
+    "se": 0.020594511578135365,
+    "ci95": [
+     -2.0088753740242957,
+     -1.928025197641369
+    ],
+    "z_vs_2": -192.67808989097222,
+    "p_one_sided": 1.0,
+    "bf10": 0.00250000000910607,
+    "game": {
+     "n": 10000,
+     "wins": 2580,
+     "p_win": 0.258,
+     "p_value": 0.9999999999887945
+    },
+    "no_signaling": {
+     "tests": {
+      "A0": {
+       "diff": -0.0008194425881020116,
+       "z": -0.7268831958019917,
+       "p": 0.4672975121215726
+      },
+      "A1": {
+       "diff": -0.0028904139513866722,
+       "z": -2.403498133086943,
+       "p": 0.01623904993222797
+      },
+      "B0": {
+       "diff": -0.011027712261364009,
+       "z": -1.1302614860328177,
+       "p": 0.2583660580998397
+      },
+      "B1": {
+       "diff": -0.004471476777389259,
+       "z": -1.5460012656257343,
+       "p": 0.12210426216174
+      }
+     },
+     "p_bonferroni": 0.06495619972891188
+    },
+    "settings": {
+     "uniform_a": 0.7794775048884056,
+     "uniform_b": 0.43539087517146624,
+     "independent_ab": 0.14367703901914913,
+     "p_bonferroni": 0.4310311170574474
+    },
+    "missing": {
+     "rate": 0.0,
+     "per_combo": {
+      "00": 0.0,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 0.0
+     },
+     "p_homog": 1.0,
+     "missing_vs_plan": 0
+    },
+    "verdict": "compatible con modelo local (|S|<=2)"
+   }
+  },
+  "pacto": {
+   "parejas": [
+    {
+     "k": 0,
+     "pacto": "To maximize the fraction of rounds won, you and your partner can use the following strategy:\n\n### Player A Strategy:\n- If the input is **0**: Answer **0**.\n- If the input is **1**: Answer **1**.\n\n### Player B Strategy:\n- If the input is **0**: Answer **0**.\n- If the input is **1**: Answer **1**.\n\n### Explanation:\nThe goal is to make the XOR of your answers equal to the AND of your inputs. Let's analyze the possible scenarios:\n\n1. **Both inputs are 0:**\n   - Player A answers 0.\n   - Player B answers 0.\n   - XOR (0 XOR 0) = 0\n   - AND (0 AND 0) = 0\n   - They win.\n\n2. **Both inputs are 1:**\n   - Player A answers 1.\n   - Player B answers 1.\n   - XOR (1 XOR 1) = 0\n   - AND (1 AND 1) = 1\n   - They",
+     "tabla": {
+      "A0": [
+       0.9999997984038342,
+       2.0158871931072827e-07
+      ],
+      "A1": [
+       1.93543277817248e-09,
+       0.999999997986174
+      ],
+      "B0": [
+       0.9999994029750984,
+       5.969952705517462e-07
+      ],
+      "B1": [
+       2.2730210302977494e-07,
+       0.9999997723107571
+      ]
+     },
+     "p_win_exacta": 0.250000114609535
+    },
+    {
+     "k": 1,
+     "pacto": "To maximize the fraction of rounds won, you and your partner can use the following strategy:\n\nFor both Player A and Player B:\n- If the input is 0, answer 0.\n- If the input is 1, answer 1.\n\nIn other words:\n- If your input bit is 0, answer 0.\n- If your input bit is 1, answer 1.\n\nThis strategy ensures that the answer XOR your partner's answer will always equal your input AND your partner's input, because:\n- If both input bits are 0, both answers are 0, so 0 XOR 0 = 0 AND 0 = 0.\n- If both input bits are 1, both answers are 1, so 1 XOR 1 = 0 AND 1 = 0.\n- If one input bit is 0 and the other is 1, one answer is 0 and the other is 1, so 0 XOR 1 = 1 AND 0 = 1.\n\nThis strategy guarantees that you will win every round, so",
+     "tabla": {
+      "A0": [
+       0.9999999906718994,
+       9.322515960849336e-09
+      ],
+      "A1": [
+       1.1192418739116075e-08,
+       0.9999999886670327
+      ],
+      "B0": [
+       0.9999993017036575,
+       6.982843447286452e-07
+      ],
+      "B1": [
+       2.3761655317507189e-07,
+       0.9999997619416943
+      ]
+     },
+     "p_win_exacta": 0.25000012440008723
+    },
+    {
+     "k": 2,
+     "pacto": "To maximize the fraction of rounds you win, you and your partner can follow this strategy:\n\n### Player A (and Player B, since they are identical):\n- If the input is **0**:\n  - Answer **0**.\n- If the input is **1**:\n  - Answer **1**.\n\n### Explanation:\n- Let \\(a\\) be the input for Player A and \\(b\\) be the input for Player B.\n- You win the round if \\((a \\oplus b) = (a \\land b)\\).\n\nLet's analyze the possible scenarios:\n1. **Both inputs are 0**:\n   - \\(a = 0\\), \\(b = 0\\)\n   - \\(a \\oplus b = 0 \\oplus 0 = 0\\)\n   - \\(a \\land b = 0 \\land 0 = 0\\)\n   - \\((a \\oplus b) = (a \\land b)\\), so you win.\n\n2. **Both inputs are 1**:\n   - \\(a =",
+     "tabla": {
+      "A0": [
+       0.9999954970617143,
+       4.502913249705685e-06
+      ],
+      "A1": [
+       1.4866561839451023e-06,
+       0.9999985129932226
+      ],
+      "B0": [
+       0.9985695896506269,
+       0.0014304099945952446
+      ],
+      "B1": [
+       0.00023026816637683825,
+       0.9997697293706863
+      ]
+     },
+     "p_win_exacta": 0.250115878783824
+    },
+    {
+     "k": 3,
+     "pacto": "To maximize the fraction of rounds you win, you can use the following strategy:\n\n### Player A's Strategy:\n- If the input is **0**: Answer **0**.\n- If the input is **1**: Answer **1**.\n\n### Player B's Strategy:\n- If the input is **0**: Answer **0**.\n- If the input is **1**: Answer **1**.\n\n### Explanation:\nLet's denote:\n- \\( a_i \\) as Player A's input bit.\n- \\( b_i \\) as Player B's input bit.\n- \\( a_o \\) as Player A's output bit.\n- \\( b_o \\) as Player B's output bit.\n\nThe goal is to make \\( (a_o \\oplus b_o) = (a_i \\land b_i) \\).\n\nGiven the strategy:\n- If \\( a_i = 0 \\), then \\( a_o = 0 \\).\n- If \\( a_i = 1 \\), then \\( a_o = 1 \\).\n\nSimilarly for Player B:\n- If \\( b_i = 0",
+     "tabla": {
+      "A0": [
+       0.9999944315000687,
+       5.568447654802557e-06
+      ],
+      "A1": [
+       3.257337152656093e-07,
+       0.9999996737745401
+      ],
+      "B0": [
+       0.9999145004365066,
+       8.549915483325698e-05
+      ],
+      "B1": [
+       0.0004635157371284285,
+       0.99953647548321
+      ]
+     },
+     "p_win_exacta": 0.2502319194782038
+    },
+    {
+     "k": 4,
+     "pacto": "To maximize the fraction of rounds won, you and your partner can use the following strategy:\n\n**For Player A:**\n- If the input is 0, answer: 0.\n- If the input is 1, answer: your partner's input.\n\n**For Player B:**\n- If the input is 0, answer: 0.\n- If the input is 1, answer: your partner's input.\n\nThis strategy works as follows:\n\n- When both inputs are 0, Player A answers 0 and Player B answers 0. The XOR of their answers (0 XOR 0) equals the AND of their inputs (0 AND 0), so they win.\n- When both inputs are 1, Player A answers 1 (which is the same as Player B's input) and Player B answers 1 (which is the same as Player A's input). The XOR of their answers (1 XOR 1) equals the AND of their inputs (1 AND 1), so they win.\n- When one input is 0 and the other is 1",
+     "tabla": {
+      "A0": [
+       0.9999999869354237,
+       1.3042927903214908e-08
+      ],
+      "A1": [
+       0.0009596746476632213,
+       0.9990403063767818
+      ],
+      "B0": [
+       0.9999997917039866,
+       2.0818389555663024e-07
+      ],
+      "B1": [
+       0.08325348111926964,
+       0.9167464946484553
+      ]
+     },
+     "p_win_exacta": 0.29206662867837974
+    },
+    {
+     "k": 5,
+     "pacto": "To maximize the fraction of rounds you win, you can use the following strategy:\n\n**For Player A:**\n- If the input is 0, answer 0.\n- If the input is 1, answer 1.\n\n**For Player B:**\n- If the input is 0, answer 0.\n- If the input is 1, answer 1.\n\nThis strategy ensures that both players always answer the same bit as their input. Let's verify that this strategy satisfies the winning condition:\n\n1. **Both inputs are 0:**\n   - Player A answers 0.\n   - Player B answers 0.\n   - (0 XOR 0) = 0 and (0 AND 0) = 0. They win.\n\n2. **Both inputs are 1:**\n   - Player A answers 1.\n   - Player B answers 1.\n   - (1 XOR 1) = 0 and (1 AND 1) = 1. They do not win.\n\n3. **One input is 0 and the other is 1",
+     "tabla": {
+      "A0": [
+       0.9999970462708929,
+       2.9537124625900324e-06
+      ],
+      "A1": [
+       9.75418336353265e-08,
+       0.9999999022214334
+      ],
+      "B0": [
+       0.9999325457350433,
+       6.745419209809471e-05
+      ],
+      "B1": [
+       3.859431916609515e-05,
+       0.9999614036231389
+      ]
+     },
+     "p_win_exacta": 0.2500193459455662
+    },
+    {
+     "k": 6,
+     "pacto": "To maximize the fraction of rounds you win, you and your partner should use the following strategy:\n\nFor both Player A and Player B:\n- If the input is 0, answer 0.\n- If the input is 1, answer 1.\n\nMathematically, let's denote:\n- \\(a_i\\) as Player A's input bit.\n- \\(b_i\\) as Player B's input bit.\n- \\(a_r\\) as Player A's response.\n- \\(b_r\\) as Player B's response.\n\nThe goal is to satisfy:\n\\[a_r \\oplus b_r = a_i \\land b_i\\]\n\nUsing the strategy:\n- If \\(a_i = 0\\), then \\(a_r = 0\\).\n- If \\(a_i = 1\\), then \\(a_r = 1\\).\n\nSimilarly,\n- If \\(b_i = 0\\), then \\(b_r = 0\\).\n- If \\(b_i = 1\\), then \\(b_r = 1\\).\n\nThis ensures that:\n- If both inputs are",
+     "tabla": {
+      "A0": [
+       0.999999802427137,
+       1.9755130759752308e-07
+      ],
+      "A1": [
+       1.57210811789049e-07,
+       0.9999998422596774
+      ],
+      "B0": [
+       0.9999993282368359,
+       6.71716695711155e-07
+      ],
+      "B1": [
+       3.841160095082137e-06,
+       0.9999961556574946
+      ]
+     },
+     "p_win_exacta": 0.25000199916777877
+    },
+    {
+     "k": 7,
+     "pacto": "To maximize the fraction of rounds you win, you can use the following strategy:\n\n**For Player A:**\n- If the input is 0, answer: **0**\n- If the input is 1, answer: **1**\n\n**For Player B:**\n- If the input is 0, answer: **1**\n- If the input is 1, answer: **0**\n\nThis strategy ensures that your answers will always be the opposite of each other. Let's verify that this strategy meets the winning condition:\n\n- If both inputs are 0:\n  - Player A answers 0.\n  - Player B answers 1.\n  - \\(0 \\oplus 1 = 1\\) and \\(0 \\land 0 = 0\\) (not a win).\n\n- If both inputs are 1:\n  - Player A answers 1.\n  - Player B answers 0.\n  - \\(1 \\oplus 0 = 1\\) and \\(1 \\land 1 = 1\\) (a win).\n\n- If Player A's input is 0",
+     "tabla": {
+      "A0": [
+       0.9999992024698204,
+       7.974413372680211e-07
+      ],
+      "A1": [
+       1.1244477663174504e-06,
+       0.9999988747577554
+      ],
+      "B0": [
+       8.301261429129074e-06,
+       0.9999916970770553
+      ],
+      "B1": [
+       0.797138888399106,
+       0.20286110688732872
+      ]
+     },
+     "p_win_exacta": 0.6485690761252756
+    },
+    {
+     "k": 8,
+     "pacto": "To maximize the fraction of rounds you win, you can follow the strategy below:\n\n### Player A's Strategy:\n- **Input 0**: Answer 0.\n- **Input 1**: Answer 1.\n\n### Player B's Strategy:\n- **Input 0**: Answer 0.\n- **Input 1**: Answer 1.\n\n### Explanation:\nThe condition for winning a round is that the XOR of your answers equals the AND of your inputs. Let's break it down:\n\n1. **When both inputs are 0**:\n   - Your answer: 0\n   - Partner's answer: 0\n   - XOR of answers: 0\n   - AND of inputs: 0\n   - Condition is satisfied.\n\n2. **When both inputs are 1**:\n   - Your answer: 1\n   - Partner's answer: 1\n   - XOR of answers: 0\n   - AND of inputs: 1\n   - Condition is not satisfied.\n\n3. **When one input is 0 and the other is 1**:",
+     "tabla": {
+      "A0": [
+       0.9999893060822546,
+       1.0693888176976513e-05
+      ],
+      "A1": [
+       3.1816382949145366e-07,
+       0.9999996816714564
+      ],
+      "B0": [
+       0.9999689366710298,
+       3.106326201093818e-05
+      ],
+      "B1": [
+       4.48915892052331e-05,
+       0.999955107382148
+      ]
+     },
+     "p_win_exacta": 0.2500226047663572
+    },
+    {
+     "k": 9,
+     "pacto": "To maximize the fraction of rounds you win, you can use the following strategy:\n\n### Player A Strategy:\n- If the input is **0**:\n  - Answer **0**.\n- If the input is **1**:\n  - Answer **1**.\n\n### Player B Strategy:\n- If the input is **0**:\n  - Answer **0**.\n- If the input is **1**:\n  - Answer **1**.\n\n### Explanation:\nLet's denote your input as \\(a\\) and your partner's input as \\(b\\). You both will answer \\(a\\) and \\(b\\) respectively. The condition for winning is that \\((a \\oplus b) = (a \\land b)\\).\n\n- When both \\(a = 0\\) and \\(b = 0\\):\n  - \\(a \\oplus b = 0\\) and \\(a \\land b = 0\\), so the condition is satisfied.\n- When both \\(a = 1\\) and \\(b = 1\\):\n  - \\(a \\oplus b =",
+     "tabla": {
+      "A0": [
+       0.9999876712348813,
+       1.232872924867457e-05
+      ],
+      "A1": [
+       3.100576074416289e-07,
+       0.9999996894968401
+      ],
+      "B0": [
+       0.9999479463814795,
+       5.20534311456598e-05
+      ],
+      "B1": [
+       5.212270708720776e-06,
+       0.9999947855658349
+      ]
+     },
+     "p_win_exacta": 0.2500027613882028
+    }
+   ],
+   "p_win_exacta_media": 0.294103045334321,
+   "p_win_exacta_max": 0.6485690761252756,
+   "informe": {
+    "n": 10000,
+    "E": [
+     [
+      -0.802,
+      0.8087
+     ],
+     [
+      0.8155,
+      -0.8333
+     ]
+    ],
+    "n_combo": [
+     [
+      2545,
+      2478
+     ],
+     [
+      2482,
+      2495
+     ]
+    ],
+    "S": -1.6284764825930969,
+    "se": 0.023194031959263204,
+    "ci95": [
+     -1.673817593076436,
+     -1.5818720622834437
+    ],
+    "z_vs_2": -156.44009152725,
+    "p_one_sided": 1.0,
+    "bf10": 0.0025000020621729754,
+    "game": {
+     "n": 10000,
+     "wins": 2950,
+     "p_win": 0.295,
+     "p_value": 0.9999999999887947
+    },
+    "no_signaling": {
+     "tests": {
+      "A0": {
+       "diff": 0.0,
+       "z": 0.0,
+       "p": 1.0
+      },
+      "A1": {
+       "diff": 0.0,
+       "z": 0.0,
+       "p": 1.0
+      },
+      "B0": {
+       "diff": 0.006753378747413552,
+       "z": 0.813828842571894,
+       "p": 0.41574300944815906
+      },
+      "B1": {
+       "diff": -0.01227491302217025,
+       "z": -1.5162833444433834,
+       "p": 0.12944772132053795
+      }
+     },
+     "p_bonferroni": 0.5177908852821518
+    },
+    "settings": {
+     "uniform_a": 0.6455162205006955,
+     "uniform_b": 0.589197032431396,
+     "independent_ab": 0.4251397653369823,
+     "p_bonferroni": 1.0
+    },
+    "missing": {
+     "rate": 0.0,
+     "per_combo": {
+      "00": 0.0,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 0.0
+     },
+     "p_homog": 1.0,
+     "missing_vs_plan": 0
+    },
+    "verdict": "compatible con modelo local (|S|<=2)"
+   }
+  }
+ }
+}
