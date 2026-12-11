@@ -31,15 +31,15 @@
  <p><a id="dl" download>Descargar fichero de ensayos</a></p>
 </div>
 <script>
-// Preguntas: POR FIJAR con piloto humano aparte (regla en preregistro/E8-chsh-mentes.md).
-// Ajuste 0 = a/b, 1 = a'/b'. Respuesta +1 = primera palabra, -1 = segunda.
+// Questions: TO BE FIXED with a separate human pilot (rule in preregistro/E8-chsh-mentes.md). The participant-facing text is in Spanish on purpose.
+// Setting 0 = a/b, 1 = a'/b'. Answer +1 = first word, -1 = second.
 const QUESTIONS = {
   A: [["¿Luz o sombra?", "luz", "sombra"], ["¿Río o piedra?", "río", "piedra"]],
   B: [["¿Día o noche?", "día", "noche"], ["¿Agua o roca?", "agua", "roca"]]
 };
 const enc = new TextEncoder();
 async function sha256(s){const h=await crypto.subtle.digest("SHA-256",enc.encode(s));return [...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,"0")).join("")}
-function localBit(){const u=new Uint8Array(1);crypto.getRandomValues(u);return u[0]&1}  // CSPRNG local del dispositivo
+function localBit(){const u=new Uint8Array(1);crypto.getRandomValues(u);return u[0]&1}  // local device CSPRNG
 let S={};
 document.getElementById("start").onclick=async()=>{
   S={pair:pair.value.trim(),side:side.value,n:parseInt(n.value),t:0,rows:[],prev:await sha256("E8B|"+pair.value.trim()+"|"+side.value)};
@@ -47,7 +47,7 @@ document.getElementById("start").onclick=async()=>{
 };
 function next(){
   if(S.t>=S.n) return finish();
-  S.setting=localBit(); S.shown=performance.now();     // el ajuste se genera aquí, al empezar el ensayo
+  S.setting=localBit(); S.shown=performance.now();     // the setting is generated here, at the start of the trial
   const [qq,p,m]=QUESTIONS[S.side][S.setting];
   t.textContent=S.t+1; q.textContent=qq; bp.textContent=p; bm.textContent=m;
 }

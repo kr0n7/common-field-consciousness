@@ -1,20 +1,20 @@
-"""E3.0 criterio B: ¿bastan 4 canales tipo Muse? (MNE sample, 60 EEG, 4 clases).
+"""E3.0 criterion B: are 4 Muse-like channels enough? (MNE sample, 60 EEG, 4 classes).
 
-Fijado antes de ver datos (ver README):
-- Datos: MNE sample (sample_audvis_raw.fif), solo EEG, canales malos fuera.
-  Clases: auditivo izq/der, visual izq/der (azar = 0,25). Ventana 0-1 s tras el estímulo.
-- Subconjuntos reales por posición (no al azar): el electrodo del gorro más cercano a
-  cada posición estándar 10-05 (esfera ajustada por mínimos cuadrados, radio 1):
-  muse4 = AF7, AF8, TP9, TP10; openbci8 = Fp1, Fp2, C3, C4, P7, P8, O1, O2; full = todos.
-- Métodos: (1) línea base simple: paso bajo 20 Hz, remuestreo a 25 Hz, vector
-  canales x tiempo, estandarizado, regresión logística (C=1). (2) UBM tiny (pesos
-  fijados por revisión) congelado: media de tokens, estandarizado, regresión logística.
-- Validación: StratifiedKFold 5 (semilla fija); exactitud balanceada sobre todas las
-  predicciones fuera de pliegue; IC 95 % bootstrap (2.000 remuestreos de ensayos).
-- Decisión por método: punto medio = (0,25 + exactitud full)/2. Muse "falla" con un
-  método si el límite superior de su IC queda bajo el punto medio. Muse se DESCARTA
-  solo si falla con los dos métodos (basta un pipeline razonable que funcione).
-  Mismo criterio para openbci8 (informativo).
+Fixed before seeing data (see README):
+- Data: MNE sample (sample_audvis_raw.fif), EEG only, bad channels removed.
+  Classes: auditory left/right, visual left/right (chance = 0.25). Window 0-1 s after the stimulus.
+- Real position-based subsets (not random): the cap electrode closest to
+  each standard 10-05 position (sphere fitted by least squares, radius 1):
+  muse4 = AF7, AF8, TP9, TP10; openbci8 = Fp1, Fp2, C3, C4, P7, P8, O1, O2; full = all.
+- Methods: (1) simple baseline: 20 Hz low-pass, resample to 25 Hz, vector
+  channels x time, standardised, logistic regression (C=1). (2) frozen UBM tiny (weights
+  pinned by revision): token mean, standardised, logistic regression.
+- Validation: StratifiedKFold 5 (fixed seed); balanced accuracy over all
+  out-of-fold predictions; 95 % bootstrap CI (2,000 resamples of trials).
+- Decision per method: midpoint = (0.25 + full accuracy)/2. Muse "fails" with a
+  method if the upper bound of its CI lies below the midpoint. Muse is DISCARDED
+  only if it fails with both methods (one reasonable pipeline that works is enough).
+  Same criterion for openbci8 (informative).
 """
 from __future__ import annotations
 
@@ -40,7 +40,7 @@ SEED = 20261210
 
 
 def sphere(p):
-    """Proyecta a la esfera unidad tras ajustar el centro por mínimos cuadrados."""
+    """Projects onto the unit sphere after fitting the centre by least squares."""
     A = np.c_[2 * p, np.ones(len(p))]
     c = np.linalg.lstsq(A, (p ** 2).sum(axis=1), rcond=None)[0][:3]
     p = p - c

@@ -1,10 +1,10 @@
-"""E7 enmienda 1: matrices de control para separar estructura común de herencia del lenguaje.
+"""E7 amendment 1: control matrices to separate common structure from inheritance from language.
 
-Uso: python controls.py data/colores.txt ../../results/E7/controls
-Genera <nombre>.npy (disimilitud 93x93) y nombres_xkcd.tsv (hex -> nombre asignado).
-- ling__glove / ling__word2vec: hex -> nombre XKCD más cercano en CIELAB -> media de vectores de palabra; 1 - coseno.
-- vis__dinov2s / vis__dinov2b (sin lenguaje), vis__resnet50 (etiquetas ImageNet),
-  vis__clip (lenguaje), vis__dinov2s_random (pesos aleatorios): parche uniforme 224x224; 1 - coseno.
+Usage: python controls.py data/colores.txt ../../results/E7/controls
+Generates <name>.npy (93x93 dissimilarity) and nombres_xkcd.tsv (hex -> assigned name).
+- ling__glove / ling__word2vec: hex -> nearest XKCD name in CIELAB -> mean of word vectors; 1 - cosine.
+- vis__dinov2s / vis__dinov2b (no language), vis__resnet50 (ImageNet labels),
+  vis__clip (language), vis__dinov2s_random (random weights): uniform 224x224 patch; 1 - cosine.
 """
 import os, sys, numpy as np, torch
 from colorspace import hex2rgb, rgb2lab

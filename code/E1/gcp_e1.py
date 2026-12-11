@@ -1,6 +1,6 @@
-"""E1 enmienda 1: análisis confirmatorio GCP 1 (preregistro/E1-enmienda1-gcp.md).
+"""E1 amendment 1: confirmatory GCP 1 analysis (preregistro/E1-enmienda1-gcp.md).
 
-Uso: python gcp_e1.py --data DIR --out DIR   (descarga lo que falte)
+Usage: python gcp_e1.py --data DIR --out DIR   (downloads whatever is missing)
 """
 import argparse, calendar, datetime as dt, gzip, hashlib, io, json, os, sys, urllib.request
 import numpy as np
@@ -80,7 +80,7 @@ _cache = {}
 
 
 def load_day(day, data):
-    """Devuelve (t0, z[86400, n]) con NaN en huevo-segundos inválidos o huevos podridos."""
+    """Returns (t0, z[86400, n]) with NaN in invalid egg-seconds or rotten eggs."""
     if day in _cache:
         return _cache[day]
     p = fetch(day, data)
@@ -99,7 +99,7 @@ def load_day(day, data):
     keep = (secs >= 0) & (secs < 86400)
     x[secs[keep]] = df.iloc[:, 3:].to_numpy(dtype=float)[keep]
     x[(x < 0) | (x > 200)] = np.nan
-    # huevos podridos por día entero
+    # rotten eggs over the whole day
     nv = np.sum(~np.isnan(x), 0)
     with np.errstate(invalid="ignore"):
         m = np.nanmean(x, 0)
@@ -116,7 +116,7 @@ def load_day(day, data):
 
 
 def zs_seconds(win, data, min_eggs=MIN_EGGS):
-    """Stouffer Z por segundo para los segundos válidos de la ventana."""
+    """Stouffer Z per second for the valid seconds of the window."""
     zs, need = [], 0
     for a, b in win:
         need += b - a
@@ -182,7 +182,7 @@ def main():
     p_emp = float((np.sum(draws >= zobs) + 1) / (NDRAW + 1))
     mu0, sd0 = float(draws.mean()), float(draws.std(ddof=1))
     zcal = (zobs - mu0) / sd0
-    # control positivo: inyectar δ = 0,33 por evento en las combinaciones nulas
+    # positive control: inject δ = 0.33 per event into the null combinations
     rng2 = np.random.default_rng(SEED + 1)
     inj = np.zeros(NDRAW)
     for r in use:

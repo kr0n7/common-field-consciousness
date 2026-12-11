@@ -1,8 +1,8 @@
-"""Análisis E7: humanos vs cada modelo (y modelo vs modelo).
+"""E7 analysis: humans vs each model (and model vs model).
 
-Uso: python run_analysis.py humano.npy colores.txt modelos/*.npy --perm 100 --out ../../results/E7
-Cada .npy de modelo se llama <familia>__<tamaño_en_B>__<base|instruct>.npy
-Salida: results.csv (top-1, top-5, RSA, p por permutación) y scaling.txt (pendiente vs log10 parámetros).
+Usage: python run_analysis.py humano.npy colores.txt modelos/*.npy --perm 100 --out ../../results/E7
+Each model .npy is named <family>__<size_in_B>__<base|instruct>.npy
+Output: results.csv (top-1, top-5, RSA, permutation p) and scaling.txt (slope vs log10 parameters).
 """
 import argparse, os, csv, warnings, numpy as np
 from gw_align import gw_align, topk, shuffle_null, rsa

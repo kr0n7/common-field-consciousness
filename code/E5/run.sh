@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# E5 completo y reanudable: extracción -> piloto -> elección (L, alfa) por regla fija -> principal.
-# Uso: bash code/E5/run.sh   (relanzar tras un corte: retoma donde quedó)
-# Requisitos: pip install llama-cpp-python numpy scipy; ~13 GB de RAM.
+# Full, resumable E5: extraction -> pilot -> choice of (L, alpha) by fixed rule -> main.
+# Usage: bash code/E5/run.sh   (relaunch after an interruption: resumes where it stopped)
+# Requirements: pip install llama-cpp-python numpy scipy; ~13 GB of RAM.
 set -euo pipefail
 cd "$(dirname "$0")"
 R=../../results/E5; mkdir -p "$R" "${E5_WORK:-$HOME/e5}"

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 export HF_HUB_DISABLE_XET=1 E7_THREADS=2
 C="$(dirname "$0")/llm_ratings.py"
-# Uso: bash run_models.sh [dir_salida] [colores.txt]
+# Usage: bash run_models.sh [output_dir] [colores.txt]
 C=$(realpath "$C"); COL=$(realpath "${2:-$(dirname "$0")/data/colores.txt}")
 mkdir -p "${1:-models}"; cd "${1:-models}"
 run(){ [ -f "$2.npy" ] || python3 $C $1 "$COL" $2.npy ${@:3} > $2.log 2>&1; }

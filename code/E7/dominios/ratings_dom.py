@@ -1,9 +1,9 @@
-"""Disimilitud 0-7 por pares desde un LLM abierto, para cualquier dominio de E7 (enmienda 2).
+"""Pairwise 0-7 dissimilarity from an open LLM, for any E7 domain (amendment 2).
 
-Mismo método que ../llm_ratings.py (valor esperado sobre los dígitos 0-7, caché KV del prefijo),
-con plantilla de prompt por dominio. Uso:
-  python ratings_dom.py MODELO DOMINIO salida.npy [--chat] [--one-order]
-DOMINIO ∈ objetos, olores, consonantes, morse (lee data/<dom>_items.json).
+Same method as ../llm_ratings.py (expected value over the digits 0-7, prefix KV cache),
+with a prompt template per domain. Usage:
+  python ratings_dom.py MODEL DOMAIN output.npy [--chat] [--one-order]
+DOMAIN ∈ objetos, olores, consonantes, morse (reads data/<dom>_items.json).
 """
 import os, sys, json
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))

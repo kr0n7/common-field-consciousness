@@ -1,10 +1,10 @@
-"""Prueba del pipeline con datos sintéticos de verdad conocida (no son resultados).
+"""Pipeline test with synthetic data of known ground truth (these are not results).
 
-Crea un EEG.mat con la estructura descrita en el artículo (1x2, Dyad, Task, P01/P02)
-y acoplamiento de envolvente alfa solo en las díadas reales de tareas de interacción.
-Comprueba: lector, alineación UNIX, criterio C = CUMPLE con acoplamiento y
-NO CUMPLE sin él; y selección de subconjuntos del criterio B.
-Uso: python3 code/E3.0/test_sintetico.py
+Creates an EEG.mat with the structure described in the paper (1x2, Dyad, Task, P01/P02)
+and alpha envelope coupling only in the real dyads of interaction tasks.
+Checks: reader, UNIX alignment, criterion C = MET with coupling and
+NOT MET without it; and subset selection for criterion B.
+Usage: python3 code/E3.0/test_sintetico.py
 """
 import json
 import subprocess
@@ -43,7 +43,7 @@ def make(path, couple, seed=0):
                 n = SR * (60 if t <= 2 else 120)
                 shared = slow_env(n, rng)
                 task = {}
-                lag = 0.37 if r == 0 else 1.2  # desfase de inicio entre miembros
+                lag = 0.37 if r == 0 else 1.2  # start offset between members
                 for s, sub in enumerate(["P01", "P02"]):
                     own = slow_env(n, rng)
                     env = (0.6 * shared + 0.4 * own) if (couple and t >= 3) else own
@@ -89,7 +89,7 @@ def main():
     raw = mne.io.RawArray(np.zeros((64, 10)), info, verbose=False)
     s = nearest_subsets(raw)
     print("muse4 ->", s["muse4"]["channels"], "openbci8 ->", s["openbci8"]["channels"])
-    # biosemi64 tiene geometría propia (su O1 queda más bajo): solo se exigen los inequívocos
+    # biosemi64 has its own geometry (its O1 sits lower): only the unambiguous ones are required
     assert s["openbci8"]["channels"][:6] == ["Fp1", "Fp2", "C3", "C4", "P7", "P8"]
     assert s["muse4"]["channels"][:2] == ["AF7", "AF8"]
     print("OK")

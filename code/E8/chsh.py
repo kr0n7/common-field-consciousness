@@ -1,11 +1,11 @@
-"""Análisis CHSH para E8 (H8). Solo numpy + stdlib.
+"""CHSH analysis for E8 (H8). numpy + stdlib only.
 
-Formato de datos: una fila por ensayo con columnas
-    a, b  : ajuste de cada lado (0 = a / b, 1 = a' / b')
-    x, y  : respuesta de cada lado (+1 / -1; 0 = ensayo perdido)
-Convención: S = E(a,b) - E(a,b') + E(a',b) + E(a',b')  (término negativo en a=0, b=1).
+Data format: one row per trial with columns
+    a, b  : setting of each side (0 = a / b, 1 = a' / b')
+    x, y  : answer of each side (+1 / -1; 0 = lost trial)
+Convention: S = E(a,b) - E(a,b') + E(a',b) + E(a',b')  (negative term at a=0, b=1).
 
-Uso CLI:  python chsh.py ensayos.csv [--n-plan N] [--seed S]
+CLI usage:  python chsh.py ensayos.csv [--n-plan N] [--seed S]
 """
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ import numpy as np
 
 SIGN = np.array([[1, -1], [1, 1]])  # SIGN[a, b]
 TSIRELSON = 2 * math.sqrt(2)
-P_WIN_LOCAL = 0.75  # máximo clásico del juego CHSH con ajustes uniformes
+P_WIN_LOCAL = 0.75  # classical maximum of the CHSH game with uniform settings
 
 
 def norm_sf(z: float) -> float:
@@ -31,7 +31,7 @@ def chi2_df1_sf(x: float) -> float:
 
 
 def binom_sf(k: int, n: int, p: float) -> float:
-    """P(Bin(n,p) >= k), en log-espacio (válido para n ~ 1e5)."""
+    """P(Bin(n,p) >= k), in log space (valid for n ~ 1e5)."""
     if k <= 0:
         return 1.0
     if k > n:
@@ -45,7 +45,7 @@ def binom_sf(k: int, n: int, p: float) -> float:
 
 
 def correlators(a, b, x, y):
-    """E[a,b], n[a,b] sobre ensayos válidos (x,y != 0)."""
+    """E[a,b], n[a,b] over valid trials (x,y != 0)."""
     ok = (x != 0) & (y != 0)
     E = np.zeros((2, 2))
     n = np.zeros((2, 2), dtype=int)
@@ -62,13 +62,13 @@ def s_value(E):
 
 
 def s_se(E, n):
-    # +1/n evita SE = 0 con correlaciones deterministas (|E| = 1)
+    # +1/n avoids SE = 0 with deterministic correlations (|E| = 1)
     return float(math.sqrt(sum((1 - E[i, j] ** 2 + 1 / max(n[i, j], 1)) / max(n[i, j], 1)
                                for i in (0, 1) for j in (0, 1))))
 
 
 def bootstrap_ci(a, b, x, y, reps=2000, alpha=0.05, rng=None):
-    """IC percentil estratificado por combinación de ajustes."""
+    """Percentile CI stratified by setting combination."""
     rng = rng or np.random.default_rng(0)
     ok = (x != 0) & (y != 0)
     prods = [(x * y)[ok & (a == i) & (b == j)] for i in (0, 1) for j in (0, 1)]
@@ -77,7 +77,7 @@ def bootstrap_ci(a, b, x, y, reps=2000, alpha=0.05, rng=None):
     for p, s in zip(prods, signs):
         if len(p) == 0:
             continue
-        # p toma valores ±1: remuestrear = binomial sobre la cuenta de +1
+        # p takes values ±1: resampling = binomial over the count of +1
         k = rng.binomial(len(p), (p == 1).mean(), size=reps)
         S += s * (2 * k / len(p) - 1)
     lo, hi = np.quantile(S, [alpha / 2, 1 - alpha / 2])
@@ -85,8 +85,8 @@ def bootstrap_ci(a, b, x, y, reps=2000, alpha=0.05, rng=None):
 
 
 def bayes_factor(S, se, s_max=TSIRELSON, grid=400):
-    """BF10 propuesto (prior POR FIJAR en el preregistro):
-    H0: S = 2 (frontera local, peor caso); H1: S ~ U(2, s_max). Verosimilitud normal."""
+    """Proposed BF10 (prior TO BE FIXED in the preregistration):
+    H0: S = 2 (local boundary, worst case); H1: S ~ U(2, s_max). Normal likelihood."""
     s = np.linspace(2, s_max, grid)
     ll1 = -0.5 * ((S - s) / se) ** 2
     m = ll1.max()
@@ -95,10 +95,10 @@ def bayes_factor(S, se, s_max=TSIRELSON, grid=400):
 
 
 def chsh_game_test(a, b, x, y):
-    """Juego CHSH: gana si x*y == SIGN[a,b]. Bajo modelo local con ajustes
-    uniformes e independientes P(ganar) <= 3/4 en cada ensayo, aun con memoria
-    entre ensayos (supermartingala) => p = P(Bin(n,3/4) >= victorias).
-    Ensayos perdidos cuentan como derrota (conservador)."""
+    """CHSH game: win if x*y == SIGN[a,b]. Under a local model with uniform and
+    independent settings P(win) <= 3/4 on every trial, even with memory
+    between trials (supermartingale) => p = P(Bin(n,3/4) >= wins).
+    Lost trials count as losses (conservative)."""
     win = (x * y == SIGN[a, b]) & (x != 0) & (y != 0)
     n, k = len(a), int(win.sum())
     return {"n": n, "wins": k, "p_win": k / n if n else 0.0,
@@ -106,7 +106,7 @@ def chsh_game_test(a, b, x, y):
 
 
 def no_signaling(a, b, x, y):
-    """Marginales locales independientes del ajuste remoto (z de dos proporciones)."""
+    """Local marginals independent of the remote setting (two-proportion z)."""
     ok = (x != 0) & (y != 0)
     out = {}
     for side, own, other, r in (("A", a, b, x), ("B", b, a, y)):
@@ -125,7 +125,7 @@ def no_signaling(a, b, x, y):
 
 
 def settings_check(a, b):
-    """Uniformidad de cada RNG e independencia a⊥b (chi² df=1)."""
+    """Uniformity of each RNG and independence a⊥b (chi² df=1)."""
     n = len(a)
     res = {}
     for name, s in (("a", a), ("b", b)):
@@ -143,7 +143,7 @@ def missing_check(a, b, x, y, n_plan=None):
     per = {f"{i}{j}": float(lost[(a == i) & (b == j)].mean()) for i in (0, 1) for j in (0, 1)}
     t = np.array([[(lost & (a == i) & (b == j)).sum(), (~lost & (a == i) & (b == j)).sum()]
                   for i in (0, 1) for j in (0, 1)], float)
-    # chi² homogeneidad 4x2 (df=3) vía Wilson-Hilferty -> normal
+    # chi² homogeneity 4x2 (df=3) via Wilson-Hilferty -> normal
     if lost.any():
         e = t.sum(1, keepdims=True) * t.sum(0, keepdims=True) / t.sum()
         c = float(((t - e) ** 2 / np.where(e > 0, e, 1)).sum())
@@ -187,9 +187,9 @@ def analyse(a, b, x, y, n_plan=None, alpha=0.05, alpha_audit=0.01, seed=0, boot=
     ns = no_signaling(a, b, x, y)
     st = settings_check(a, b)
     ms = missing_check(a, b, x, y, n_plan)
-    # Veredicto: auditoría primero; S>2 solo cuenta si el pipeline está limpio.
+    # Verdict: audit first; S>2 only counts if the pipeline is clean.
     flags = []
-    # Auditoría con alpha 0,01 (Bonferroni dentro de cada bloque): ~3 % de falsas invalidaciones.
+    # Audit with alpha 0.01 (Bonferroni within each block): ~3 % false invalidations.
     if ns["p_bonferroni"] < alpha_audit:
         flags.append("SEÑALIZACIÓN")
     if st["p_bonferroni"] < alpha_audit:
@@ -197,7 +197,7 @@ def analyse(a, b, x, y, n_plan=None, alpha=0.05, alpha_audit=0.01, seed=0, boot=
     if ms["rate"] > 0.05 or ms["p_homog"] < alpha_audit or ms["missing_vs_plan"] > 0:
         flags.append("PÉRDIDAS")
     if S - 1.96 * se > TSIRELSON:
-        flags.append("SUPRACUÁNTICO")  # ningún sistema físico sin canal supera 2√2
+        flags.append("SUPRACUÁNTICO")  # no physical system without a channel exceeds 2√2
     violation = game["p_value"] < alpha and norm_sf(z) < alpha
     if flags:
         verdict = "FUGA/INVÁLIDO: " + ",".join(flags) + (" (S>2 no interpretable)" if violation else "")
