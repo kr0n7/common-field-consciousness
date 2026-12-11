@@ -1,0 +1,10 @@
+{
+ "Qwen/Qwen2.5-3B-Instruct": {
+  "slope_x0_per_log2N": 4.99772253832117,
+  "n_cells": 2
+ },
+ "unsloth/gemma-3-4b-it": {
+  "slope_x0_per_log2N": 0.356993139705466,
+  "n_cells": 2
+ }
+}

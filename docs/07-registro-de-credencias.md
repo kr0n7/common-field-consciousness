@@ -19,7 +19,7 @@ Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer e
 | H8 Toda correlación sin canal entre mentes cumple \|S\| ≤ 2 (CHSH) | | >99,5 % | 2026-12-10 | Nueva. Equivale a H1 ≤0,5 % en su forma no local fuerte |
 | H9a Sinergia entre cerebros en interacción > pseudo-díadas | | 40-50 % | 2026-12-10 | Nueva |
 | H9b Integración de la díada supera la individual (sujeto de grupo IIT) | | <2 % | 2026-12-10 | Nueva |
-| H10 Enjambres de agentes LLM con pizarra limitada muestran ignición colectiva | | 45-55 % → 40-50 % | 2026-12-10 | E10 con 0,36-0,5B: sin umbral (0/18 celdas); los agentes pequeños no responden a la confianza ajena. Nulo poco informativo a esta escala |
+| H10 Enjambres de agentes LLM con pizarra limitada muestran ignición colectiva | | 45-55 % → 40-50 % | 2026-12-10 | E10 con 0,36-0,5B: sin umbral (0/18 celdas); los agentes pequeños no responden a la confianza ajena. Nulo poco informativo a esta escala. 2026-12-11 extensión 3-4B: 1/3 familias cumple H10a (Qwen), umbral mecánico (competición por la pizarra) y sube con N; H10b contradicha. Se mantiene 40-50 % |
 | H11 Acoplamiento EM directo entre cerebros | | <0,1 % | 2026-12-10 | Nueva. Descartada por cálculo de órdenes de magnitud |
 | H12 Conductores exógenos producen sincronía detectable entre cerebros separados en EEG doméstico | | 5-15 % | 2026-12-10 | Nueva. Valor principal: control |
 | H13 Physarum cumple criterios UAL | | 5-10 % (anticipación replica: ~50 %) | 2026-12-10 | Nueva |

@@ -1,0 +1,6 @@
+{
+ "Qwen/Qwen2.5-3B-Instruct": {
+  "slope_x0_per_log2N": 5.374109098615662,
+  "n_cells": 2
+ }
+}

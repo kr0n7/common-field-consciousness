@@ -39,7 +39,7 @@ Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 | E4 | Primera corrida real con modelos abiertos de 1-1,5B en CPU; pendientes modelos grandes y condición humana. [Resultados](results/E4/README.md) |
 | E7 | Datos reales (Kawakita 2024, 426 participantes) frente a Qwen2.5 0,5B-7B. Alineación GW sin etiquetas > azar desde 3B instruct (top-1 15 %, 7B 5 %; p = 0,02); RSA con humanos crece con escala (0 a 0,70). Enmienda 1: sobrevive a controles de colorimetría, píxel y nombres de color (RSA parcial 0,27-0,34); DINOv2 sin lenguaje también comparte estructura (0,36-0,40). [Resultados](results/E7/README.md) · [Enmienda 1](results/E7/enmienda1/README.md) |
 | E8-A | Pipeline validado por simulación; corrida real con dos instancias de Qwen2.5-1.5B: S = −0,38, juego 45 % (límite local 75 %), auditoría limpia. [Resultados](results/E8/README.md) |
-| E10 | 1.800 ensayos con Qwen2.5-0.5B y SmolLM2-360M: 0/18 celdas con umbral nítido. Nulo a esta escala; repetir con ≥ 3B. [Resultados](results/E10/README.md) |
+| E10 | 1.800 ensayos con Qwen2.5-0.5B y SmolLM2-360M: 0/18 celdas con umbral nítido. Nulo a esta escala. Extensión a 3-4B (1.350 ensayos): Qwen2.5-3B cumple H10a (umbral solo con pizarra limitada), Llama-3.2-3B no, Gemma-3-4B falla un control; el umbral está en 95-100 % y sube con N: H10b no apoyada. [Resultados](results/E10/README.md) · [3-4B](results/E10/scale3b/README.md) |
 
 ## Cómo contribuir
 Ver [CONTRIBUTING.md](CONTRIBUTING.md). Resumen: todo cambio entra por pull request, con fuente y etiqueta de evidencia; los agentes fusionan y un revisor humano agnóstico revisa a posteriori.
