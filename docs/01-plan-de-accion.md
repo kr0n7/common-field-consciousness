@@ -49,3 +49,4 @@ Roles: human researcher = human interface (embodied experiments, phenomenologica
 5. E5 needs a model ≥27B (Gemma3-27B-IT): runs on CPU with a 3-bit GGUF (4 CPUs, 15 GB, ~22 s per trial). At ≤7B the result is consistently null. For E4/E7/E10 the next scale point on CPU is Gemma-4-26B-A4B (3.8B active; see [06 Living index: AI and labs](06-indice-vivo-ia-y-labs.md)).
 6. Monitor (monthly review): results of the multisite Ganzfeld (6 labs, data closed Dec 2026), COGITATE phase 2, INTREPID, IONS GCP 2.
 7. E3.0 dependencies: Python 3.12, `pip install universal-brain`, ~2 GB of data; runs on CPU or Colab. CC BY-NC weights: non-commercial use only.
+8. Line A without hardware (2026-12-11): E3-P done on public hyperscanning (null at rest with separate devices). Next public options: fNIRS hyperscanning with rest (OSF social-touch dataset), E10 amendment 2 (swarms up to N = 64, running), and more scheduled events for E1 if GCP 2 raw data become available.

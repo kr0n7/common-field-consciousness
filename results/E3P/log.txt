@@ -1,0 +1,96 @@
+D1 pre pair-01: bad []/[0, 1, 6]; valid 29/27 of 29
+D1 pre pair-02: bad []/[]; valid 29/29 of 29
+D1 pre pair-03: bad []/[]; valid 25/27 of 29
+D1 pre pair-04: bad []/[]; valid 26/26 of 29
+D1 pre pair-05: bad []/[]; valid 29/27 of 29
+D1 pre pair-06: bad []/[]; valid 29/29 of 29
+D1 pre pair-07: bad []/[0, 1]; valid 24/27 of 29
+D1 pre pair-08: bad [0]/[]; valid 29/28 of 29
+D1 pre pair-09: bad []/[]; valid 21/29 of 29
+D1 pre pair-10: bad []/[]; valid 28/29 of 29
+D1 post pair-01: bad []/[]; valid 22/30 of 30
+D1 post pair-02: bad []/[]; valid 29/29 of 29
+D1 post pair-03: bad [9]/[]; valid 24/29 of 29
+D1 post pair-04: bad []/[]; valid 21/29 of 29
+D1 post pair-05: bad []/[]; valid 29/29 of 29
+D1 post pair-06: bad []/[]; valid 29/29 of 29
+D1 post pair-07: bad []/[0]; valid 26/29 of 29
+D1 post pair-08: bad []/[]; valid 29/29 of 29
+D1 post pair-09: bad []/[]; valid 29/28 of 29
+D1 post pair-10: bad []/[]; valid 29/28 of 29
+D2 pdrest G01S01: bad []; valid 44 of 45
+D2 pdrest G01S02: bad []; valid 45 of 45
+D2 pdrest G01S03: bad []; valid 40 of 45
+D2 pdrest G02S01: bad [1, 6]; valid 30 of 45
+D2 pdrest G02S02: bad [0, 1, 2, 6]; valid 43 of 45
+D2 pdrest G02S03: bad []; valid 44 of 45
+D2 pdrest G03S01: bad []; valid 42 of 45
+D2 pdrest G03S02: bad []; valid 39 of 45
+D2 pdrest G03S03: bad [0, 1, 2]; valid 45 of 45
+D2 pdrest G04S01: bad []; valid 45 of 45
+D2 pdrest G04S02: bad []; valid 36 of 45
+D2 pdrest G04S03: bad []; valid 40 of 45
+D2 pdrest G05S01: bad []; valid 38 of 45
+D2 pdrest G05S02: bad []; valid 44 of 45
+D2 pdrest G05S03: bad []; valid 45 of 45
+D2 pdrest G06S01: bad []; valid 45 of 45
+D2 pdrest G06S02: bad [0, 1]; valid 36 of 45
+D2 pdrest G06S03: bad []; valid 45 of 45
+D2 pdrest G07S01: bad []; valid 45 of 45
+D2 pdrest G07S02: bad [1]; valid 45 of 45
+D2 pdrest G07S03: bad []; valid 45 of 45
+D2 pdrest G08S01: bad []; valid 43 of 45
+D2 pdrest G08S02: bad []; valid 40 of 45
+D2 pdrest G08S03: bad [0, 1]; valid 44 of 45
+D2 pdrest G09S01: bad []; valid 45 of 45
+D2 pdrest G09S02: bad [0]; valid 34 of 45
+D2 pdrest G09S03: bad [0, 1, 2]; valid 45 of 45
+D2 pdrest G10S01: bad []; valid 45 of 45
+D2 pdrest G10S02: bad []; valid 45 of 45
+D2 pdrest G10S03: bad []; valid 44 of 45
+D2 pdrest G11S01: bad []; valid 45 of 45
+D2 pdrest G11S02: bad [2]; valid 45 of 45
+D2 pdrest G11S03: bad []; valid 45 of 45
+D2 pddecision G01S01: bad []; valid 37 of 40
+D2 pddecision G01S02: bad []; valid 40 of 40
+D2 pddecision G01S03: bad [0, 1, 2]; valid 38 of 40
+D2 pddecision G02S01: bad []; valid 26 of 40
+D2 pddecision G02S02: bad [2, 6]; valid 35 of 40
+D2 pddecision G02S03: bad []; valid 38 of 40
+D2 pddecision G03S01: bad [1]; valid 40 of 40
+D2 pddecision G03S02: bad []; valid 40 of 40
+D2 pddecision G03S03: bad [0, 1, 2]; valid 39 of 40
+D2 pddecision G04S01: bad [1]; valid 40 of 40
+D2 pddecision G04S02: bad []; valid 28 of 40
+D2 pddecision G04S03: bad []; valid 36 of 40
+D2 pddecision G05S01: bad [0, 1]; valid 40 of 40
+D2 pddecision G05S02: bad [0, 1, 2]; valid 39 of 40
+D2 pddecision G05S03: bad []; valid 39 of 40
+D2 pddecision G06S01: bad []; valid 40 of 40
+D2 pddecision G06S02: bad [0]; valid 34 of 40
+D2 pddecision G06S03: bad []; valid 34 of 40
+D2 pddecision G07S01: bad [0, 1]; valid 40 of 40
+D2 pddecision G07S02: bad []; valid 39 of 40
+D2 pddecision G07S03: bad []; valid 36 of 40
+D2 pddecision G08S01: bad [6]; valid 34 of 40
+D2 pddecision G08S02: bad []; valid 37 of 40
+D2 pddecision G08S03: bad []; valid 38 of 40
+D2 pddecision G09S01: bad []; valid 38 of 40
+D2 pddecision G09S02: bad [0, 1]; valid 33 of 40
+D2 pddecision G09S03: bad [0, 1, 2]; valid 40 of 40
+D2 pddecision G10S01: bad []; valid 40 of 40
+D2 pddecision G10S02: bad []; valid 40 of 40
+D2 pddecision G10S03: bad []; valid 40 of 40
+D2 pddecision G11S01: bad []; valid 40 of 40
+D2 pddecision G11S02: bad [0, 1, 2, 6]; valid 38 of 40
+D2 pddecision G11S03: bad []; valid 36 of 40
+D1 task pair-01: bad []/[]
+D1 task pair-02: bad []/[]
+D1 task pair-03: bad []/[1]
+D1 task pair-04: bad []/[6]
+D1 task pair-05: bad []/[0, 1]
+D1 task pair-06: bad []/[7]
+D1 task pair-07: bad []/[0]
+D1 task pair-08: bad []/[]
+D1 task pair-09: bad []/[]
+D1 task pair-10: bad []/[0]

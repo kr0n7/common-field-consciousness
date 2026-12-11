@@ -7,6 +7,7 @@ El agente 0 es la fuente inyectada: publica siempre "B" con confianza fija
   limited   pizarra de capacidad k: solo entran los k mensajes de mayor confianza
   unlimited pizarra sin límite: todos los mensajes
   neighbors sin pizarra: solo vecinos en anillo (i-1, i+1)
+  limited_random (amendment 2) k random board slots, confidence ignored
 Salida: CSV con una fila por (modelo, condición, N, nivel, réplica).
 """
 import argparse, csv, json, os, random, time
@@ -91,6 +92,8 @@ def visible(cond, i, posts, N, k, rng):
         sel = [p for p in others if p[0] in nb]
     elif cond == "unlimited":
         sel = others
+    elif cond == "limited_random":  # amendment 2: k board slots drawn at random, ignoring confidence
+        sel = [p for p in rng.sample(posts, min(k, len(posts))) if p[0] != i]
     else:  # limited: la pizarra global admite los k de mayor confianza (empates al azar)
         order = sorted(posts, key=lambda p: (-p[2], rng.random()))
         sel = [p for p in order[:k] if p[0] != i]
@@ -157,7 +160,7 @@ def main():
                 for lv in LEVELS:
                     if (cond, N, lv, rep) in done:
                         continue
-                    seed = (rep * 1000003 + N * 1009 + lv * 17 + ["limited", "unlimited", "neighbors"].index(cond))
+                    seed = (rep * 1000003 + N * 1009 + lv * 17 + ["limited", "unlimited", "neighbors", "limited_random"].index(cond))
                     ad, mp = run_trial(sc, cond, N, lv, a.R, a.k, seed)
                     w.writerow([a.model, cond, N, lv, rep, f"{ad:.4f}", f"{mp:.4f}", a.R, a.k])
                     f.flush()
