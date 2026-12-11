@@ -1,5 +1,7 @@
 # Preregistro E7 · Enmienda 2 (2026-12-11): ¿la geometría compartida humanos-LLM se generaliza fuera del color?
 
+- **Estado:** ejecutado 2026-12-11; resultados en [results/E7/enmienda2](../results/E7/enmienda2/README.md). D3 no se cumple (1 de 4 dominios).
+
 Registrada antes de obtener ninguna matriz de modelo en los dominios nuevos (solo una prueba de tubería con Qwen2.5-0.5B en consonantes, que se excluye del análisis). Base: [E7-alineacion-cualidades.md](E7-alineacion-cualidades.md) (original y enmienda 1).
 
 ## Motivo

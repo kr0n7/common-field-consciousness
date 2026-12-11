@@ -30,5 +30,8 @@ Azar top-1 = 1/93 = 1,1 %. Referencia publicada (Kawakita 2024): GPT-4 91,4 %, G
 ## Enmienda 1
 Controles de lenguaje y visión, RSA parcial y GW con 1000 permutaciones: [enmienda1/README.md](enmienda1/README.md).
 
+## Enmienda 2
+Generalización a objetos, olores, Morse y consonantes con 5 modelos: [enmienda2/README.md](enmienda2/README.md).
+
 ## Ficheros
 `results.csv`, `scaling.txt`, `matrices/*.npy` (simétrica y `_asym`).
