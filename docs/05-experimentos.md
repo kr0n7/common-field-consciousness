@@ -84,6 +84,11 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Pregunta testable:** ¿los informes de "no había nada" vs "estaba soñando" se separan en el espacio de embeddings antes del despertar? Es Q1 (correlatos), no Q4.
 - **Objetivos medibles (2026-12-10):** punto de bifurcación del inicio del sueño y señales de ralentización crítica (subida de varianza y autocorrelación) antes de él, siguiendo Grossman et al. (Nat Neurosci, N=1.011; inflexión ~4,5 min antes, error ~49 s). Despertares con pregunta de experiencia y clasificación en 4 estados mentales (Decat & Oudiette 2026). Umbrales preregistrados.
 - **Límite:** 4 canales secos en sueño = calidad baja; la secuencia occipital→frontal será difícil de ver. Tratar como piloto. Los foundation models rinden mejor en contexto largo como el sueño (CHIL 2026).
+- **Resultado (2026-12-11, datos públicos, repo `results/E6/`, preregistro fijado antes de abrir el EEG):**
+  - **H2 (Sleep-EDF, 78 sujetos):** inflexión de la trayectoria vigilia→sueño 7,1 min antes del inicio puntuado (IC −9,3 a −5,1; 88 % de noches). Precede también al primer sueño puntuado (3,5 min en mediana, 72 % de noches). **Sin ralentización crítica:** varianza y autocorrelación no suben frente a vigilia control. Punto de giro sí, firma genérica de bifurcación no (2 canales, 100 Hz).
+  - **Capa UBM:** sonda vigilia/sueño 0,85 con Fpz + Pz; su inflexión −8,5 min. Mediana estable, estimación por noche ruidosa.
+  - **H1 (DREAM: Tononi/Siclari N2, 39 sujetos; réplica Zhang & Wamsley NREM, 27):** "experiencia" vs "nada" **no se separa** con 24 s previos (línea base 0,48/0,54, UBM 0,52/0,52; p > 0,3). El delta posterior (Siclari 2017) va en la dirección publicada, sin significación en Tononi; en Zhang lo explica el estadio (solo estadio 0,69).
+  - **Para noches propias con Muse S:** vale para vigilia/sueño y punto de inflexión; no para decodificar experiencia.
 
 ## E7. Alineación no supervisada de cualidades (H7, 0-20 €)
 - **Datos:** matriz humana de similitud de 93 colores (Kawakita et al. 2024, públicos). LLM: pedir similitud por pares (0-7) con los mismos códigos de color en texto; 3 repeticiones, T=0.

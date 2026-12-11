@@ -1,0 +1,82 @@
+{
+  "tononi": {
+    "n": 231,
+    "n_exp": 124,
+    "n_noexp": 107,
+    "n_sujetos": 39,
+    "omitidos": [],
+    "linea_base": {
+      "bacc": 0.48153451914380463,
+      "p": 0.7072927072927073,
+      "null_media": 0.5019481835996382,
+      "null_p95": 0.5641015978293639
+    },
+    "ubm_tiny": {
+      "bacc": 0.5212164606572204,
+      "p": 0.3356643356643357,
+      "null_media": 0.5058299668375038,
+      "null_p95": 0.5709488996080795
+    },
+    "muse4_linea_base": {
+      "bacc": 0.466875188423274,
+      "p": 0.7192807192807192,
+      "null_media": 0.4890385514018692,
+      "null_p95": 0.5520048236358155
+    },
+    "posterior_delta": {
+      "n_sujetos": 39,
+      "dif_mediana_log": -0.23382646336981594,
+      "frac_exp_menor": 0.6153846153846154,
+      "p_signo_unilateral": 0.09979543345980349
+    }
+  },
+  "zhang": {
+    "n": 186,
+    "n_exp": 139,
+    "n_noexp": 47,
+    "n_sujetos": 27,
+    "omitidos": [],
+    "linea_base": {
+      "bacc": 0.5368131027093219,
+      "p": 0.4855144855144855,
+      "null_media": 0.5352557783560384,
+      "null_p95": 0.6193670595438542
+    },
+    "ubm_tiny": {
+      "bacc": 0.5216592683300169,
+      "p": 0.6343656343656343,
+      "null_media": 0.5356741160263279,
+      "null_p95": 0.6076840655135466
+    },
+    "muse4_linea_base": {
+      "bacc": 0.5507423848155518,
+      "p": 0.023976023976023976,
+      "null_media": 0.450642354201745,
+      "null_p95": 0.5324582886881983
+    },
+    "solo_estadio": {
+      "bacc": 0.6879687739170366,
+      "p": 0.000999000999000999,
+      "null_media": 0.5171206183988979,
+      "null_p95": 0.6025562528700443
+    },
+    "posterior_delta": {
+      "n_sujetos": 20,
+      "dif_mediana_log": -0.7243271645828564,
+      "frac_exp_menor": 0.8,
+      "p_signo_unilateral": 0.005908966064453125
+    }
+  },
+  "criterio_H1": {
+    "linea_base": {
+      "primario": false,
+      "replica": false
+    },
+    "ubm_tiny": {
+      "primario": false,
+      "replica": false
+    }
+  },
+  "H1_apoyada": false,
+  "ubm_revision": "ff11aae548ba58e318f041e2aed581ee69f85383"
+}

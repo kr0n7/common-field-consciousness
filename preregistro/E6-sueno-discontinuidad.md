@@ -2,7 +2,7 @@
 
 Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md).
 
-- **Estado:** análisis fijado (2026-12-11) con datos públicos existentes, antes de abrir ningún EEG. Solo se ha leído la metadata (tablas `Datasets.csv` y `Data records.csv` de DREAM, listado de ficheros de Sleep-EDF).
+- **Estado:** cerrado con datos públicos (2026-12-11). Análisis fijado antes de abrir ningún EEG (commit `ccfd963`). Solo se ha leído la metadata (tablas `Datasets.csv` y `Data records.csv` de DREAM, listado de ficheros de Sleep-EDF).
 
 ## Hipótesis
 - **H1 (separación de informes):** el EEG de los últimos 24 s antes de un despertar provocado separa "experiencia" de "sin experiencia" (Q1, correlatos).
@@ -32,5 +32,15 @@ Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-exp
 - **H2b (ralentización crítica):** serie del índice sin tendencia (resta de un núcleo gaussiano de 2 min). En ventanas móviles de 3 min: varianza y autocorrelación de retardo 1 (paso 5 s). Kendall τ de cada indicador entre -20 min y t*. Control: la misma cuenta en una ventana de vigilia de igual duración que termina ≥ 40 min antes de SO, solo si es ≥ 90 % W. **Cumple** si τ(pre-SO) > τ(control) con Wilcoxon pareado unilateral p < 0,05 en **ambos** indicadores (Fpz-Cz). Si falta control en una noche, se excluye de H2b.
 - **Capa UBM (H2c, secundaria):** embeddings UBM tiny de ventanas de 8 s con Fpz y Pz (posición del electrodo activo de cada bipolar); sonda logística vigilia vs sueño (épocas puntuadas, ±30 min de SO) con 5 pliegues por sujeto. La probabilidad de sueño de la sonda sustituye al índice y se repite H2a. Se compara t* de la sonda con el del índice espectral.
 
-## Desviaciones
-Cualquier cambio tras abrir datos se declara aquí como post hoc.
+## Resultados (2026-12-11)
+Detalle: [results/E6](../results/E6/README.md).
+- **H2a CUMPLE:** inflexión mediana −7,1 min antes de SO (IC −9,3 a −5,1; Fpz-Cz; 78 sujetos). Pz-Oz −6,2.
+- **H2b NO CUMPLE:** ni la varianza ni la autocorrelación suben antes de SO frente a vigilia control (p 0,99 y 0,61).
+- **H2c:** sonda UBM vigilia/sueño 0,85; su t* −8,5 min (IC −10,3 a −6,8).
+- **H1 NO APOYADA:** Tononi 0,48 línea base / 0,52 UBM; Zhang 0,54 / 0,52; todo p > 0,3.
+
+## Desviaciones (declaradas tras abrir datos)
+- H1: el canal de referencia Cz del EGI es plano; se marca como malo e interpola junto a los de varianza alta (se añadió "varianza < 0,001× mediana").
+- H1: el filtrado y la referencia se aplican al registro entero y luego se recortan los últimos 24 s. UBM recibe el registro entero con las 3 ventanas en los últimos 24 s, porque su paso alto (0,1 Hz, FIR de 33 s) no admite segmentos de 24 s.
+- H1: tipo Muse usa el canal con el mismo nombre si existe (Zhang: AF7, AF8) y, si no, el más cercano en distancia euclídea (Tononi: E46, E10, E91, E216; Zhang: TP7, TP8).
+- H2: análisis exploratorio añadido post hoc (`h2_explora`): posición de t* respecto al primer sueño puntuado. No cuenta para los criterios.

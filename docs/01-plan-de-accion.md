@@ -23,7 +23,7 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 
 ## Fase 2. Experimentos con hardware (mes 2-4)
 - [ ] E3 (sincronía interneuronal con 2 diademas EEG): solo si E1/E4 están cerrados y E3.0 da pipeline y hardware. Usa la capa UBM de [05 Experimentos](05-experimentos.md).
-- [ ] E6 (sueño y discontinuidad, opcional): sonda UBM con datos públicos; noches propias solo si el hardware elegido lo permite.
+- [x] E6 con datos públicos (2026-12-11): inflexión del inicio del sueño ~7 min antes (cumple), sin ralentización crítica; experiencia vs nada no decodificable (nulo). Noches propias con Muse S: solo para vigilia/sueño e inflexión.
 - [ ] E2 (Ganzfeld casero): requiere ~250 sesiones para tener potencia; decidir si merece la pena tras la fase 1.
 
 ## Fase 3. IA como laboratorio (continuo)

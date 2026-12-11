@@ -1,0 +1,48 @@
+{
+  "n_noches_validas": 153,
+  "n_sujetos": 78,
+  "Fpz-Cz": {
+    "t_star_mediana_min": -7.125,
+    "IC95": [
+      -9.25,
+      -5.083333333333334
+    ],
+    "H2a_cumple": true,
+    "frac_noches_t_star_neg": 0.8846153846153846,
+    "n_H2b": 58,
+    "tau_var": {
+      "pre_mediana": -0.1124294062477455,
+      "ctrl_mediana": 0.09470393452018555,
+      "p": 0.9923926146362984
+    },
+    "tau_ac": {
+      "pre_mediana": -0.024317680347913668,
+      "ctrl_mediana": -0.019638034081417927,
+      "p": 0.6082855471444552
+    },
+    "H2b_cumple": false
+  },
+  "Pz-Oz": {
+    "t_star_mediana_min": -6.208333333333334,
+    "IC95": [
+      -7.708333333333334,
+      -5.166666666666667
+    ],
+    "H2a_cumple": true,
+    "frac_noches_t_star_neg": 0.8846153846153846,
+    "n_H2b": 66,
+    "tau_var": {
+      "pre_mediana": 0.13022220803153864,
+      "ctrl_mediana": 0.057560080382026646,
+      "p": 0.4961773449460517
+    },
+    "tau_ac": {
+      "pre_mediana": 0.025279613330268853,
+      "ctrl_mediana": -0.05143195332838509,
+      "p": 0.39300576717992564
+    },
+    "H2b_cumple": false
+  },
+  "H2a_cumple_primario": true,
+  "H2b_cumple_primario": false
+}
