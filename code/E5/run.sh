@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# E5 completo y reanudable: extracción -> piloto -> elección (L, alfa) por regla fija -> principal.
-# Uso: bash code/E5/run.sh   (relanzar tras un corte: retoma donde quedó)
-# Requisitos: pip install llama-cpp-python numpy scipy; ~13 GB de RAM.
+# Full, resumable E5 (amendment 1): extraction -> pilot -> (L, alpha) by fixed rule -> main.
+# Usage: bash code/E5/run.sh   (rerun after an interruption: it resumes)
+# Requirements: pip install llama-cpp-python numpy scipy; ~13 GB of RAM.
 set -euo pipefail
 cd "$(dirname "$0")"
 R=../../results/E5; mkdir -p "$R" "${E5_WORK:-$HOME/e5}"
@@ -14,7 +14,7 @@ $PY e5.py extract 2>>"${E5_WORK:-$HOME/e5}/llama.err"
 $PY e5.py pilot --out "$R/pilot.jsonl" 2>>"${E5_WORK:-$HOME/e5}/llama.err"
 $PY analyze.py pilot "$R/pilot.jsonl" > "$R/pilot_summary.json"
 read L A < <($PY -c "import json;c=json.load(open('$R/pilot_summary.json'))['chosen'];print(c['layer'],c['alpha'])")
-echo "elegido: capa $L, alfa $A"
+echo "chosen: layer $L, alpha $A"
 $PY e5.py main --layer "$L" --alpha "$A" --out "$R/trials.jsonl" 2>>"${E5_WORK:-$HOME/e5}/llama.err"
 $PY analyze.py main "$R/trials.jsonl" > "$R/summary.json"
 cat "$R/summary.json"

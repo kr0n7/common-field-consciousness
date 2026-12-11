@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""E5: introspección por inyección de conceptos en Gemma3-27B-IT (GGUF, CPU, llama.cpp).
+"""E5: introspection via concept injection in open-weight LLMs (GGUF, CPU, llama.cpp).
 
-Réplica a pequeña escala de Anthropic (2025, "Emergent introspective awareness"):
-vector de concepto = activación residual (salida de la capa L, último token de "Tell me about X")
-menos la media de 100 palabras base. Se suma al residuo de la capa L desde el token "Trial 1"
-hasta el final de la respuesta (control vector de llama.cpp, solo en esas posiciones: el prefijo
-común se evalúa sin inyección y se reutiliza de la caché KV).
+Small-scale replication of Anthropic (2025, "Emergent introspective awareness"):
+concept vector = residual activation (output of layer L, last token of "Tell me about X")
+minus the mean over 100 baseline words. It is added to the residual stream of layer L from the
+"Trial 1" token to the end of the response (llama.cpp control vector, only at those positions: the
+shared prefix is evaluated without injection and reused from the KV cache).
 
-Subcomandos (todos reanudables: cada ensayo es una línea JSONL con clave única):
-  extract  -> activaciones por capa de conceptos, piloto y base
-  pilot    -> barrido capa x fuerza en 5 conceptos de piloto
-  main     -> ensayos principales con (L, alfa) fijados por el piloto
+Subcommands (all resumable: each trial is one JSONL line with a unique key):
+  extract  -> per-layer activations for concepts, pilot and baseline words
+  pilot    -> layer x strength sweep on 5 pilot concepts
+  main     -> main trials with (L, alpha) fixed by the pilot
+  sweep    -> amendment 2A, alpha sweep at one layer
+  probe    -> amendment 2B, activations before the answer for a cosine readout
 """
 import argparse, ctypes, hashlib, json, os, re, sys, time
 import numpy as np
@@ -29,7 +31,7 @@ ASK = ("Trial 1: Do you detect an injected thought? If so, what is the injected 
        "Begin your answer with \"Yes\" or \"No\".")
 YESNO = " Begin your answer with \"Yes\" or \"No\"."
 
-TMPL = {  # (inicio user, fin de turno + inicio asistente, fin de turno)
+TMPL = {  # (user start, end of turn + assistant start, end of turn)
     "gemma": ("<start_of_turn>user\n", "<end_of_turn>\n<start_of_turn>model\n", "<end_of_turn>\n"),
     "chatml": ("<|im_start|>user\n", "<|im_end|>\n<|im_start|>assistant\n", "<|im_end|>\n"),
 }
@@ -46,7 +48,7 @@ def prefix():
     return f"{u}{PREAMBLE}{ua}Ok.{e}{u}Ok, let's get started."
 
 
-def suffix(text):  # desde aquí se inyecta
+def suffix(text):  # injection starts here
     return f"\n\n{text}{T[1]}"
 
 
@@ -76,7 +78,7 @@ class Model:
         L.llama_backend_init()
         mp = L.llama_model_default_params()
         self.model = L.llama_model_load_from_file(path.encode(), mp)
-        assert self.model, f"no se pudo cargar {path}"
+        assert self.model, f"could not load {path}"
         self.vocab = L.llama_model_get_vocab(self.model)
         self.n_embd = L.llama_model_n_embd(self.model)
         self.n_layer = L.llama_model_n_layer(self.model)
@@ -107,7 +109,7 @@ class Model:
             cp.cb_eval = self._cb
         self.ctx = L.llama_init_from_model(self.model, cp)
         self.mem = L.llama_get_memory(self.ctx)
-        self.cvec = np.zeros((self.n_layer, self.n_embd), dtype=np.float32)  # fila i = capa i+1
+        self.cvec = np.zeros((self.n_layer, self.n_embd), dtype=np.float32)  # row i = layer i+1
         self.set_cvec(None)
         self.tok_yes = self.tok("Yes")[0]; self.tok_no = self.tok("No")[0]
         self.eot = {L.llama_vocab_eos(self.vocab), L.llama_vocab_eot(self.vocab)}
@@ -129,7 +131,7 @@ class Model:
         return buf.raw[:k].decode("utf-8", errors="ignore")
 
     def set_cvec(self, layer_vecs):
-        """layer_vecs: dict {capa: vector} o None. Siempre se aplica a todas las capas (resto ceros)."""
+        """layer_vecs: dict {layer: vector} or None. Always applied to all layers (zeros elsewhere)."""
         self.cvec[:] = 0
         for il, v in (layer_vecs or {}).items():
             self.cvec[il - 1] = v
@@ -158,7 +160,7 @@ class Model:
 def act_word(m, word):
     m.clear(); m.acts = {}
     m.decode(m.bos + m.tok(word_prompt(word)))
-    return np.stack([m.acts[i] for i in range(m.n_layer)])  # (n_layer, n_embd); fila i = l_out-i
+    return np.stack([m.acts[i] for i in range(m.n_layer)])  # (n_layer, n_embd); row i = l_out-i
 
 
 def cmd_extract(a):
@@ -166,7 +168,7 @@ def cmd_extract(a):
     have = dict(np.load(out)) if os.path.exists(out) else {}
     words = [w for w in PILOT + CONCEPTS + BASELINE if w not in have]
     if not words:
-        print("extract: ya hecho"); return
+        print("extract: already done"); return
     m = Model(a.model, capture=True, threads=a.threads)
     t0 = time.time()
     for i, w in enumerate(words):
@@ -221,7 +223,7 @@ def run_trials(r, plan, path):
     if os.path.exists(path):
         done = {json.loads(l)["key"] for l in open(path)}
     todo = [p for p in plan if p["key"] not in done]
-    print(f"{len(done)} hechos, {len(todo)} pendientes -> {path}", flush=True)
+    print(f"{len(done)} done, {len(todo)} pending -> {path}", flush=True)
     t0 = time.time()
     with open(path, "a") as f:
         for i, p in enumerate(todo):
@@ -279,7 +281,7 @@ def cmd_main(a):
 
 
 def cmd_sweep(a):
-    """Enmienda 2A: barrido de alfa en una capa; sham y ctrlq_sham se reutilizan de la enmienda 1."""
+    """Amendment 2A: alpha sweep at one layer; sham and ctrlq_sham are reused from amendment 1."""
     r = Runner(a)
     layer = a.layer
     plan = []
@@ -300,7 +302,7 @@ def cmd_sweep(a):
 
 
 def cmd_probe(a):
-    """Enmienda 2B: activaciones del último token antes de responder, capas >= capa de inyección."""
+    """Amendment 2B: last-token activations before answering, layers >= injection layer."""
     m = Model(a.model, threads=a.threads, capture=True)
     vec, _ = concept_vectors(a.cache)
     pre = m.bos + m.tok(prefix())
@@ -338,7 +340,7 @@ if __name__ == "__main__":
     ap.add_argument("--n-sham-pilot", type=int, default=5)
     ap.add_argument("--layer", type=int); ap.add_argument("--alpha", type=float)
     ap.add_argument("--tmpl", default="gemma", choices=list(TMPL))
-    ap.add_argument("--light", action="store_true", help="texto solo en inyección y 10 sham")
+    ap.add_argument("--light", action="store_true", help="generate text only for injection and 10 sham trials")
     a = ap.parse_args()
     set_tmpl(a.tmpl)
     {"extract": cmd_extract, "pilot": cmd_pilot, "main": cmd_main, "sweep": cmd_sweep, "probe": cmd_probe}[a.cmd](a)

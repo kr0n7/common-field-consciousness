@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Convierte un GGUF BF16 remoto (Hugging Face) a Q8_0 local tensor a tensor, sin bajar el fichero entero.
-Útil cuando el disco no cabe el BF16 (p. ej. 64 GB para 32B). Uso: stream_q8.py URL SALIDA.gguf"""
+"""Convert a remote BF16 GGUF (Hugging Face) to a local Q8_0 GGUF tensor by tensor, without downloading the whole file.
+Useful when the BF16 file does not fit on disk (e.g. 64 GB for 32B). Usage: stream_q8.py URL OUT.gguf"""
 import os, subprocess, sys, tempfile
 import numpy as np
 import gguf
@@ -14,14 +14,14 @@ def fetch(a, b):  # bytes [a, b)
         r = subprocess.run(["curl", "-sfL", "--retry", "5", "-r", f"{a}-{b-1}", url], capture_output=True)
         if r.returncode == 0 and len(r.stdout) == b - a:
             return r.stdout
-    raise RuntimeError(f"rango {a}-{b} falló")
+    raise RuntimeError(f"range {a}-{b} failed")
 
 
 size = int(subprocess.run(["curl", "-sIL", url], capture_output=True, text=True).stdout.lower()
            .split("content-length:")[-1].split()[0])
 head = fetch(0, 64 << 20)
 tmp = tempfile.NamedTemporaryFile(delete=False, suffix=".gguf", dir=os.path.dirname(os.path.abspath(out)))
-tmp.write(head); tmp.truncate(size); tmp.close()  # fichero disperso: solo la cabecera ocupa disco
+tmp.write(head); tmp.truncate(size); tmp.close()  # sparse file: only the header uses disk
 rd = GGUFReader(tmp.name)
 arch = rd.fields["general.architecture"].contents()
 w = GGUFWriter(out, arch)
@@ -34,7 +34,7 @@ for name, f in rd.fields.items():
 w.add_file_type(gguf.LlamaFileType.MOSTLY_Q8_0)
 plan = []
 for t in rd.tensors:
-    shape = tuple(int(x) for x in reversed(t.shape))  # forma numpy
+    shape = tuple(int(x) for x in reversed(t.shape))  # numpy shape
     q8 = t.tensor_type == Q.BF16 and len(shape) >= 2 and shape[-1] % 32 == 0
     n = int(np.prod(shape))
     if q8:
@@ -52,9 +52,9 @@ for i, (t, shape, q8) in enumerate(plan):
     elif t.tensor_type == Q.F16:
         x = np.frombuffer(raw, dtype=np.float16).astype(np.float32).reshape(shape)
     else:
-        raise ValueError(f"tipo no soportado {t.tensor_type} en {t.name}")
+        raise ValueError(f"unsupported type {t.tensor_type} in {t.name}")
     w.write_tensor_data(gguf.quants.quantize(x, Q.Q8_0) if q8 else np.ascontiguousarray(x, dtype=np.float32))
     if i % 25 == 0:
         print(f"{i+1}/{len(plan)} {t.name}", flush=True)
 w.close(); os.unlink(tmp.name)
-print("hecho", out)
+print("done", out)

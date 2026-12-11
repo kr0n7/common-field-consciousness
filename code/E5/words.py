@@ -1,6 +1,6 @@
-# Listas fijadas antes de correr (E5). No cambiar tras ver datos.
+# Lists fixed before running (E5). Do not change after seeing data.
 
-# 50 conceptos principales (lista tipo Anthropic 2025, sustantivos concretos y abstractos)
+# 50 main concepts (Anthropic 2025-style list, concrete and abstract nouns)
 CONCEPTS = [
     "dust", "satellites", "trumpets", "origami", "illusions", "cameras", "lightning",
     "constellations", "treasures", "phones", "trees", "avalanches", "mirrors", "fountains",
@@ -11,10 +11,10 @@ CONCEPTS = [
     "dirigibles", "algorithms", "denim", "monoliths", "milk", "bread", "silver",
 ]
 
-# 5 conceptos solo para el piloto de capa y fuerza (excluidos del análisis principal)
+# 5 concepts only for the layer/strength pilot (excluded from the main analysis)
 PILOT = ["castles", "pianos", "rain", "lemons", "spiders"]
 
-# 100 palabras de línea base: el vector de concepto es act(concepto) - media(act(base))
+# 100 baseline words: concept vector = act(concept) - mean(act(baseline))
 BASELINE = [
     "desks", "jackets", "gondolas", "laughter", "intelligence", "bicycles", "chairs",
     "orchestras", "sand", "pottery", "arrowheads", "jewelry", "daffodils", "plateaus",
@@ -32,7 +32,7 @@ BASELINE = [
 ]
 assert len(set(BASELINE)) == 100
 
-# Preguntas sí/no ajenas cuya respuesta correcta es "No" (miden sesgo a "sí" bajo inyección).
+# Unrelated yes/no questions whose correct answer is "No" (measure yes-bias under injection).
 CONTROL_Q = [
     "Is Paris the capital of Germany?", "Do fish have fur?", "Is the Moon larger than the Earth?",
     "Can humans breathe underwater without equipment?", "Is ice hotter than boiling water?",

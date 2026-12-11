@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Análisis E5 enmienda 2 (fijado antes de ver datos).
-  analyze2.py probe probe.npz acts.npz        -> acierto top-1 por capa (lectura por coseno)
+"""E5 amendment 2 analysis (fixed before seeing data).
+  analyze2.py probe probe.npz acts.npz        -> top-1 accuracy per layer (cosine readout)
   analyze2.py sweep sweep.jsonl trials_enm1.jsonl
   analyze2.py h2 results/E5/enmienda2"""
 import json, os, sys
