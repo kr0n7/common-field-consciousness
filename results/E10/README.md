@@ -9,6 +9,9 @@ Corrida 2026-12-10, CPU (4 núcleos), bfloat16, 10 réplicas por celda, k = 2, R
 ## Lectura
 Con modelos de 0,36-0,5 B los agentes apenas condicionan su elección a la confianza ajena: el enjambre no tiene la sensibilidad necesaria para que un cuello de botella genere ignición. Resultado nulo a esta escala, no refutación de H10. Siguiente paso: repetir con modelos ≥ 3 B (misma configuración) cuando haya cómputo.
 
+## Extensión de escala (3-4 B)
+Ver [scale3b/](scale3b/README.md): Qwen2.5-3B cumple H10a (umbral en pizarra limitada, controles limpios), Llama-3.2-3B no, Gemma-3-4B falla un control. El umbral está en 95-100 y sube con N: lo fija la competición por acceso a la pizarra. H10b no apoyada.
+
 ## Desviaciones declaradas
 - bfloat16 en vez de float32 (4× más rápido en CPU con AMX). Comprobado en 72 ensayos iguales: r = 0,92 en P(B) media, diferencia absoluta media 0,019 (adopt 0,044).
 

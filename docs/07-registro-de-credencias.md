@@ -15,11 +15,11 @@ Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer e
 | H4 Algún LLM actual tiene alguna forma de experiencia | | 5-20 % | 2026-12-08 | |
 | H5 Puede existir conciencia "discreta" sin continuidad temporal | | 40-60 % (conceptualmente coherente; sin método de prueba) | 2026-12-08 | |
 | H6 LLMs grandes (≥27B) tienen acceso funcional parcial y causal a sus propios estados internos | | 60-75 % | 2026-12-10 | Nueva. Mecanismo identificado (Macar 2026) y réplicas en Qwen/Gemma; contra: sesgo a "sí", no identifican el concepto, nulo en ≤7B |
-| H7 Mentes de sustratos distintos comparten la geometría relacional de cualidades (alineación no supervisada > azar, crece con escala) | | 60-70 % → 65-75 % | 2026-12-10 | E7: Qwen2.5 3B/7B instruct alinean > azar (top-1 15 %/5 %, p 0,02); RSA con humanos sube monótona con escala (0 → 0,70). ≤1,5B en azar |
+| H7 Mentes de sustratos distintos comparten la geometría relacional de cualidades (alineación no supervisada > azar, crece con escala) | | 60-70 % → 65-75 % → 70-80 % | 2026-12-10 | E7: Qwen2.5 3B/7B instruct alinean > azar (top-1 15 %/5 %, p 0,02); RSA con humanos sube monótona con escala (0 → 0,70). ≤1,5B en azar. Enmienda 1: sobrevive a CIELAB, RGB, red aleatoria y nombres de color (parcial 0,27-0,34); DINOv2 sin lenguaje también (0,36-0,40); CLIP < DINOv2 |
 | H8 Toda correlación sin canal entre mentes cumple \|S\| ≤ 2 (CHSH) | | >99,5 % | 2026-12-10 | Nueva. Equivale a H1 ≤0,5 % en su forma no local fuerte |
 | H9a Sinergia entre cerebros en interacción > pseudo-díadas | | 40-50 % | 2026-12-10 | Nueva |
 | H9b Integración de la díada supera la individual (sujeto de grupo IIT) | | <2 % | 2026-12-10 | Nueva |
-| H10 Enjambres de agentes LLM con pizarra limitada muestran ignición colectiva | | 45-55 % → 40-50 % | 2026-12-10 | E10 con 0,36-0,5B: sin umbral (0/18 celdas); los agentes pequeños no responden a la confianza ajena. Nulo poco informativo a esta escala |
+| H10 Enjambres de agentes LLM con pizarra limitada muestran ignición colectiva | | 45-55 % → 40-50 % | 2026-12-10 | E10 con 0,36-0,5B: sin umbral (0/18 celdas); los agentes pequeños no responden a la confianza ajena. Nulo poco informativo a esta escala. 2026-12-11 extensión 3-4B: 1/3 familias cumple H10a (Qwen), umbral mecánico (competición por la pizarra) y sube con N; H10b contradicha. Se mantiene 40-50 % |
 | H11 Acoplamiento EM directo entre cerebros | | <0,1 % | 2026-12-10 | Nueva. Descartada por cálculo de órdenes de magnitud |
 | H12 Conductores exógenos producen sincronía detectable entre cerebros separados en EEG doméstico | | 5-15 % | 2026-12-10 | Nueva. Valor principal: control |
 | H13 Physarum cumple criterios UAL | | 5-10 % (anticipación replica: ~50 %) | 2026-12-10 | Nueva |

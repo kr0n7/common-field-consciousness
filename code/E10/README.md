@@ -17,3 +17,5 @@ Protocolo: [docs/05-experimentos.md](../../docs/05-experimentos.md) · Preregist
 
 ## Ejecutar
 `bash code/E10/run.sh 10`
+
+Extensión de escala (Qwen2.5-3B, Llama-3.2-3B, Gemma-3-4B): `bash code/E10/run_scale3b.sh 5` → [results/E10/scale3b](../../results/E10/scale3b/README.md)
