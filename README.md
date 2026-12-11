@@ -31,12 +31,13 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | [06 Living index: AI and labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, tools and papers on AI and consciousness |
 | [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H13 and their probability |
 | [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
-| [code/](code/) | Code per experiment (E3.0, E4, E7, E8, E10) |
+| [code/](code/) | Code per experiment (E1, E3.0, E4, E7, E8, E10) |
 | [results/](results/) | Published results, nulls included |
 
 ## Status (Dec 2026)
 | Exp. | Status |
 |---|---|
+| E1 | Amendment 1 on public GCP 1 data: 22 events preregistered before download, 14 valid. Empirical p = 0.16, BF10 = 1.47 (GCP prior), realised power 0.38: inconclusive. GCP 2 not evaluable (no raw data published). [Results](results/E1/README.md) |
 | E3.0 | Real data. Criterion B: 2× Muse S Athena is adequate. Criterion C (amendment 1): not met; the AEC synchrony was a shared acquisition artifact. [Results](results/E3.0/README.md) |
 | E4 | First real run with open 1-1.5B models on CPU; large models and human condition pending. [Results](results/E4/README.md) |
 | E7 | Real data (Kawakita 2024, 426 participants) vs Qwen2.5 0.5B-7B. Unsupervised GW alignment above chance from 3B instruct (top-1 15 %, 7B 5 %; p = 0.02); RSA with humans rises with scale (0 to 0.70). Amendment 1: survives colorimetry, pixel and color-name controls (partial RSA 0.27-0.34); language-free DINOv2 also shares the structure (0.36-0.40). [Results](results/E7/README.md) · [Amendment 1](results/E7/enmienda1/README.md) |

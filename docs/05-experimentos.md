@@ -17,6 +17,7 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Fijar en el preregistro:** una sola prueba (z acumulado), un criterio de parada, y declarar el efecto mínimo detectable (~0,0006 en proporción con 6,2 M bits). Publicar datos crudos y hash del preregistro.
 - **Expectativa realista:** nulo. Su valor es aprender a montar un pipeline limpio.
 - **Enmienda 1 (2026-12-11):** en vez de RNG propio, análisis confirmatorio sobre datos públicos del GCP 1 (2016-2025): 22 eventos programados fijados antes de mirar datos (10 años nuevos, 2 finales del Mundial, 5 inauguraciones olímpicas, 3 ceremonias de Estado/Iglesia, 2 eclipses totales), estadístico formal GCP (Stouffer Z² por segundo), prueba primaria contra 20 ventanas de control por evento (±7k días), BF con prior de replicación δ ~ N(0,33; 0,10). Potencia ≈ 0,46. Preregistro: `preregistro/E1-enmienda1-gcp.md`. GCP 2 solo si publica datos crudos.
+- **Resultado enmienda 1 (2026-12-11, `results/E1/`, 0 €):** 14/22 eventos válidos (faltan ficheros del 31-dic de 6 años; en 2024 la red tenía < 10 huevos). Z combinado 0,62, p empírico 0,16, BF10 1,47 (prior GCP), potencia real 0,38 → **no concluyente**: ni replica ni refuta un efecto del tamaño GCP. Con ≥ 20 huevos (exploratorio): 7 eventos, Z −0,03. GCP 2 no evaluable (solo publica coherencia derivada por minuto, no datos crudos). La red GCP 1 se encoge (≈ 9-12 huevos en 2024-2025): poco recorrido futuro con estos datos.
 
 ## E2. Ganzfeld casero
 - **Hipótesis:** el receptor identifica el objetivo por encima del 25 % (4 opciones).

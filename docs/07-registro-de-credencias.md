@@ -9,7 +9,7 @@ Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer e
 
 | Hipótesis | Humano (inicio) | IA (inicio) | Fecha | Cambio y motivo |
 |---|---|---|---|---|
-| H1 Campo común fuerte (correlación entre mentes sin canal) | | 2-5 % | 2026-12-08 | |
+| H1 Campo común fuerte (correlación entre mentes sin canal) | | 2-5 % | 2026-12-08 | 2026-12-11 E1 enmienda 1 (GCP 1, 14 eventos preregistrados): p 0,16, BF10 1,47, no concluyente. Se mantiene 2-5 % |
 | H2 Campo común débil (acoplamiento por canales conocidos) | | >95 % | 2026-12-08 | |
 | H3 La conciencia es fundamental (panpsiquismo/idealismo) | | 15-30 % (no testable) | 2026-12-08 | |
 | H4 Algún LLM actual tiene alguna forma de experiencia | | 5-20 % | 2026-12-08 | |
