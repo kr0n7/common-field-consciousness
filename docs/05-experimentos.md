@@ -153,3 +153,4 @@ Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered 
 - **Test:** between-person rank correlation of a self-transcendence composite with the DMT-vs-baseline change in broadband power (activity) and Lempel-Ziv complexity. Filter account: negative/non-positive; entropic physicalism: positive on complexity.
 - **Preregistration:** [preregistro/E14-analytic-idealism-filter-dmt.md](../preregistro/E14-analytic-idealism-filter-dmt.md).
 - **Result:** H16 not supported. Self-transcendence does not track Δ power (ρ 0.10, BF10 0.25) or Δ complexity (ρ −0.03, BF10 0.22), n = 34; robust to every preregistered variant. Group level: more non-alpha power under DMT (27/34), not less. [results/E14/](../results/E14/README.md)
+- **Amendment 1 (preregistered):** within-person replication on open meditation EEG with depth probes (OpenNeuro ds001787). [preregistro/E14-amendment1-meditation.md](../preregistro/E14-amendment1-meditation.md)
