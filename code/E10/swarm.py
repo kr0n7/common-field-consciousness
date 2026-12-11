@@ -7,6 +7,7 @@ Agent 0 is the injected source: it always posts "B" with fixed confidence
   limited   board with capacity k: only the k messages with the highest confidence get in
   unlimited board without limit: all messages
   neighbors no board: only ring neighbours (i-1, i+1)
+  limited_random (amendment 2) k random board slots, confidence ignored
 Output: CSV with one row per (model, condition, N, level, replicate).
 """
 import argparse, csv, json, os, random, time
@@ -91,6 +92,8 @@ def visible(cond, i, posts, N, k, rng):
         sel = [p for p in others if p[0] in nb]
     elif cond == "unlimited":
         sel = others
+    elif cond == "limited_random":  # amendment 2: k board slots drawn at random, ignoring confidence
+        sel = [p for p in rng.sample(posts, min(k, len(posts))) if p[0] != i]
     else:  # limited: the global board admits the k with the highest confidence (ties at random)
         order = sorted(posts, key=lambda p: (-p[2], rng.random()))
         sel = [p for p in order[:k] if p[0] != i]
@@ -157,7 +160,7 @@ def main():
                 for lv in LEVELS:
                     if (cond, N, lv, rep) in done:
                         continue
-                    seed = (rep * 1000003 + N * 1009 + lv * 17 + ["limited", "unlimited", "neighbors"].index(cond))
+                    seed = (rep * 1000003 + N * 1009 + lv * 17 + ["limited", "unlimited", "neighbors", "limited_random"].index(cond))
                     ad, mp = run_trial(sc, cond, N, lv, a.R, a.k, seed)
                     w.writerow([a.model, cond, N, lv, rep, f"{ad:.4f}", f"{mp:.4f}", a.R, a.k])
                     f.flush()

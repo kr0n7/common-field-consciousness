@@ -9,6 +9,11 @@ tags: [consciousness, supraconsciousness, ai, project]
 
 Root question: is there anything shared between minds (common field / supraconsciousness) beyond what communication, shared environment and common origin explain? And in parallel: what kind of mind, if any, appears in artificial systems without temporal continuity (the Nora / Severance case)?
 
+## Research lines
+- **Line A · Common field:** E1 (RNG/GCP), E2 (Ganzfeld), E3.0/E3/E3-P (between-brain synchrony), E8 (CHSH between minds), E9 (group synergy), E10 (collective ignition, artificial analogue), E11 (exogenous drivers), E14 (analytic idealism, filter auxiliary).
+- **Line B · AI and human minds:** E4 (multi-instance AI), E5 (introspection), E6 (consciousness transitions in sleep), E7 (shared quality geometry), E12-E13 (Physarum, basal cognition).
+- They are kept separate in docs and results; a cross-link is only made when justified and stated explicitly.
+
 ## Notes
 - [01 Action plan](01-plan-de-accion.md)
 - [02 Framework](02-marco-de-trabajo.md)

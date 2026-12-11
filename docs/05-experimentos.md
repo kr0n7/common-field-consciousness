@@ -7,6 +7,8 @@ created: 2026-12-08
 
 Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered on OSF before the first real data point. Pilots are marked as pilots and do not count.
 
+Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11, E14. **B · AI and other non-human minds vs human minds** = E4, E5, E6, E7, E12, E13. See [00 Index](00-indice.md).
+
 ## E1. RNG + intention (home mini-GCP)
 - **Hypothesis:** directed intention shifts the mean of a physical random generator.
 - **Material:** hardware TRNG (e.g. a USB noise generator) or, as control, the operating system RNG. Python script that records bits with a timestamp.
@@ -59,6 +61,12 @@ Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered 
   - **Context:** more synchrony does not imply better cooperation (fNIRS, 33 pairs, Tetris: more prefrontal synchrony ↔ worse complex play; Tan, Leuk and Teo, NeuroImage 2026). Only 25 % of fMRI hyperscanning studies meet real-interaction criteria (Berni et al., SCAN 2026).
   - **New confound:** embeddings also capture artifacts (blinks, jaw, movement). In (a), talking or laughing at the same time generates false "synchrony". Mandatory covariates: headband accelerometer and PPG; exclude windows with speech from the primary analysis.
   - **Power:** 8 s windows give ~450 samples per hour and person. Compute the number of sessions from the E3.0-A effect size, not by eye.
+
+## E3-P. Between-brain coupling at rest with public hyperscanning data (Line A, H1/H9a, €0)
+- **Why:** no own hardware for now; the direct test of a common field that public data allow is people sharing a room **at rest**, with no task or common stimulus.
+- **Data:** OpenNeuro ds008322 (Duorhythm, 10 dyads, one shared amplifier, 2 × 2 min rest) and ds007822 (11 triads, separate devices, 3 min rest). Preregistered before download: [preregistro/E3P-E9P-hiperescaneo-publico.md](../preregistro/E3P-E9P-hiperescaneo-publico.md).
+- **Analysis:** alpha AEC 19 × 19 channels, per-person average reference, robust epoch rejection; nulls = pseudo-groups (10,000 matchings) + time shift; artifact gate = orthogonalized AEC + waveform + mains regression (lessons from E3.0); positive control = shared task; E9-P synergy = Gaussian O-information over 5 regions per person.
+- **Result (2026-12-11, `results/E3P/`):** direct test (separate devices) **null**: real − pseudo −0.003 (p 0.93), time-shift excess −0.004 (CI −0.006 to −0.001), while the shared task is detected (p 0.009). Shared-amplifier dataset: small resting coupling (+0.006, p 0.014; post > pre, p 0.03) that survives the gate but tracks the raw-waveform excess (ρ 0.45); fixed in advance as hardware/room, not field. Synergy null in both. Nothing survives Holm.
 
 ## E4. Multi-instance AI: common origin vs common field (cost €0)
 - **Idea:** several instances of the same model, without communication, agree far more than chance (Schelling points). That looks like "telepathy" and is fully explained by shared weights.
