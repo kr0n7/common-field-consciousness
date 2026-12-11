@@ -23,6 +23,8 @@ Each human contributor fills in their initial values (0-100 %) before reading th
 | H11 Direct EM coupling between brains | | <0.1 % | 2026-12-10 | New. Ruled out by order-of-magnitude calculation |
 | H12 Exogenous drivers produce detectable synchrony between separated brains in home EEG | | 5-15 % | 2026-12-10 | New. Main value: as a control |
 | H13 Physarum meets UAL criteria | | 5-10 % (anticipation replicates: ~50 %) | 2026-12-10 | New |
+| H14 Genuine habituation without neurons (*Physarum*: decrement, recovery and specificity) | | 80 % → 70-80 % | 2026-12-11 | New. E13: decrement and recovery replicate with salt and quinine; specificity only weak (preregistered contrast misspecified, naive n = 18); salt memory is absorbed salt (Boussard 2019), closer to a physiological state than to learning |
+| H15 Functional quantum coherence in microtubules relevant to experience | | 2-5 % | 2026-12-11 | New. Minimal Diósi-Penrose OR excluded (Gran Sasso); superradiance and energy migration measured but at ps-nm scales; no in vivo evidence |
 
 ## Review 2026-12-10
 - H1: no change (2-5 %). No new preregistered positive; the 2025-2026 ones are post hoc. Review when the multisite Ganzfeld is published.
@@ -40,3 +42,4 @@ Note: the AI's figures are its own judgement, not data. They provide an explicit
 - H9a (via E3.0 amendment 1, 2026-12-10): from 40-50 % to 35-45 %. In Enophones, once the common artifact is removed, real alpha AEC does not exceed pseudo-dyads during interaction (4 dry channels: low sensitivity, not ruled out). H12: no change in the figure; the artifact confirms its role as a control.
 - H5 (via E6, 2026-12-11): no change (40-60 %). Falling asleep has a turning point minutes before scored sleep, but without critical slowing and without a decodable EEG signature of "experience vs nothing" before waking (Tononi + Zhang, null). The discontinuity exists as a state transition; its content is not visible in scalp EEG.
 - H1/H3 (via Burgos-Salcedo 2026, Zenodo 19984346, 2026-12-11): no change. Theoretical framework without data; one of its pillars (Strømme 2025) is retracted. Its prediction closest to this project (microtubule correlations in paired meditators) cannot be measured with EEG. Nothing to preregister with public data.
+- H3 (review 2026-12-11: cosmopsychism, conscious realism, filter theory, biocentrism): no change (15-30 %). None offers its own empirical prediction; quantum biology neither supports nor weakens it.
