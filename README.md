@@ -39,7 +39,7 @@ Answer two questions with method, and without unjustified anthropocentrism:
 |---|---|
 | E3.0 | Real data. Criterion B: 2× Muse S Athena is adequate. Criterion C (amendment 1): not met; the AEC synchrony was a shared acquisition artifact. [Results](results/E3.0/README.md) |
 | E4 | First real run with open 1-1.5B models on CPU; large models and human condition pending. [Results](results/E4/README.md) |
-| E7 | Real data (Kawakita 2024, 426 participants) vs Qwen2.5 0.5B-7B. Unsupervised GW alignment above chance from 3B instruct (top-1 15 %, 7B 5 %; p = 0.02); RSA with humans rises with scale (0 to 0.70). [Results](results/E7/README.md) |
+| E7 | Real data (Kawakita 2024, 426 participants) vs Qwen2.5 0.5B-7B. Unsupervised GW alignment above chance from 3B instruct (top-1 15 %, 7B 5 %; p = 0.02); RSA with humans rises with scale (0 to 0.70). Amendment 1: survives colorimetry, pixel and color-name controls (partial RSA 0.27-0.34); language-free DINOv2 also shares the structure (0.36-0.40). [Results](results/E7/README.md) · [Amendment 1](results/E7/enmienda1/README.md) |
 | E8-A | Pipeline validated by simulation; real run with two Qwen2.5-1.5B instances: S = −0.38, game 45 % (local bound 75 %), clean audit. [Results](results/E8/README.md) |
 | E10 | 1,800 trials with Qwen2.5-0.5B and SmolLM2-360M: no sharp threshold in 0/18 cells. Null at this scale. Scale-up to 3-4B (1,350 trials): Qwen2.5-3B meets H10a (threshold only with limited board), Llama-3.2-3B does not, Gemma-3-4B fails a control; threshold sits at 95-100 % and rises with N, so H10b is not supported. [Results](results/E10/README.md) · [3-4B](results/E10/scale3b/README.md) |
 
