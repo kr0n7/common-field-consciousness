@@ -94,4 +94,4 @@ H=H2 | model=llama3.2:1b×qwen2.5:1.5b | T=0 | metric=P_cross truthful pair | es
 H=H2 | model=gemma3:1b×llama3.2:1b | T=1 | metric=P_cross truthful pair | est=0.218 | lo=0.182 | hi=0.256
 H=H2 | model=gemma3:1b×qwen2.5:1.5b | T=1 | metric=P_cross truthful pair | est=0.258 | lo=0.224 | hi=0.289
 H=H2 | model=llama3.2:1b×qwen2.5:1.5b | T=1 | metric=P_cross truthful pair | est=0.120 | lo=0.095 | hi=0.147
-errores=0 inválidas=47
+errors=0 invalid=47

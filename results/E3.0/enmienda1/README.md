@@ -1,27 +1,27 @@
-# E3.0 · Criterio C enmendado (enmienda 1): control del artefacto compartido
+# E3.0 · Amended criterion C (amendment 1): control of the shared artifact
 
-Enmienda: [preregistro, enmienda 1](../../../preregistro/E3.0-validacion-ubm.md) (post hoc, fijada antes de correr los controles). Código: `code/E3.0/aec_control.py`, control positivo `code/E3.0/test_control.py`.
+Amendment: [preregistration, amendment 1](../../../preregistro/E3.0-validacion-ubm.md) (post hoc, fixed before running the controls). Code: `code/E3.0/aec_control.py`, positive control `code/E3.0/test_control.py`.
 
-## Resultado: criterio C enmendado **NO CUMPLE**
+## Result: amended criterion C **NOT MET**
 
-| Interacción, alfa | real z | pseudo z | p pseudo | p desplazamiento |
+| Interaction, alpha | real z | pseudo z | p pseudo | p shift |
 |---|---|---|---|---|
-| AEC bruta (sin control) | 0,479 | 0,000 | <0,001 | <0,001 |
-| (a) AEC parcial (sin orejas de ambos) | -0,003 | 0,001 | 0,92 | 0,58 |
-| (b) parcial, excluidas 14 de 32 con \|r orejas\| > 0,3 | -0,005 | 0,001 | 0,93 | 0,81 |
-| (c) parcial + covariable 50 Hz | -0,003 | 0,000 | 0,88 | 0,58 |
+| Raw AEC (no control) | 0.479 | 0.000 | <0.001 | <0.001 |
+| (a) Partial AEC (without ears of both) | -0.003 | 0.001 | 0.92 | 0.58 |
+| (b) partial, 14 of 32 excluded with \|r ears\| > 0.3 | -0.005 | 0.001 | 0.93 | 0.81 |
+| (c) partial + 50 Hz covariate | -0.003 | 0.000 | 0.88 | 0.58 |
 
-- La correlación de banda ancha entre las orejas de los dos miembros es alta en las díadas reales (mediana \|r\| 0,39) y nula en las pseudo (0,04). Es una fuente común de adquisición, sincronizada por el sello de tiempo.
-- Al quitarla, desaparece todo el efecto en interacción, tanto presencial como online.
-- En reposo queda una diferencia pequeña (z 0,035, p_pseudo < 0,001, p_shift 0,010).
-- Especificidad: interacción − reposo = -0,039 (p 0,99). Lo que queda no es social.
-- **Control positivo** (`control_positivo.txt`): con acoplamiento alfa conocido inyectado solo en C3/C4 de pseudo-díadas, la AEC parcial lo conserva (800 µV: bruta 0,85, parcial 0,95; 200 µV: 0,18 y 0,29). El control no borra un acoplamiento real limitado a C3/C4.
-- Límite: si la actividad cerebral real llegara también a las orejas, el control la quitaría junto al artefacto. Con 4 canales no se puede separar.
+- The broadband correlation between the ears of the two members is high in real dyads (median \|r\| 0.39) and null in pseudo dyads (0.04). It is a common acquisition source, synchronised by the timestamp.
+- Removing it makes the whole effect in interaction disappear, both in person and online.
+- At rest a small difference remains (z 0.035, p_pseudo < 0.001, p_shift 0.010).
+- Specificity: interaction − rest = -0.039 (p 0.99). What remains is not social.
+- **Positive control** (`control_positivo.txt`): with known alpha coupling injected only into C3/C4 of pseudo-dyads, partial AEC preserves it (800 µV: raw 0.85, partial 0.95; 200 µV: 0.18 and 0.29). The control does not erase a real coupling limited to C3/C4.
+- Limit: if real brain activity also reached the ears, the control would remove it together with the artifact. With 4 channels this cannot be separated.
 
-## Consecuencia para E3
-- En los datos Enophones no hay sincronía alfa entre cerebros detectable más allá del artefacto común.
-- Requisitos para E3:
-  - Registrar con un canal de referencia por persona y hacer la AEC parcial como análisis primario.
-  - Usar dispositivos independientes, sin receptor, host ni alimentación compartidos.
-  - Correr una sesión de prueba con maniquí o solución salina para medir el suelo del artefacto.
-- El pipeline queda listo en lo técnico (control validado con verdad conocida). El criterio C no se cumple con estos datos.
+## Consequence for E3
+- In the Enophones data there is no detectable alpha synchrony between brains beyond the common artifact.
+- Requirements for E3:
+  - Record with one reference channel per person and use partial AEC as the primary analysis.
+  - Use independent devices, with no shared receiver, host or power supply.
+  - Run a test session with a dummy head or saline solution to measure the artifact floor.
+- The pipeline is technically ready (control validated with known ground truth). Criterion C is not met with these data.
