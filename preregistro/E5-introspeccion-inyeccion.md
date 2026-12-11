@@ -2,7 +2,7 @@
 
 Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md). Campos prefijados desde el protocolo; lo marcado **POR FIJAR** se decide antes de registrar.
 
-- **Estado:** borrador
+- **Estado:** ejecutado en CPU según la enmienda 1 (2026-12-11); resultados en `results/E5/`. Sin registrar en OSF.
 
 ## Hipótesis
 - H1: detección de concepto inyectado > sham y > perturbación aleatoria de igual norma, en modelo ≥27B.
