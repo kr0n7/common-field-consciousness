@@ -163,3 +163,16 @@ Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11
 - **Preregistration:** [preregistro/E14-analytic-idealism-filter-dmt.md](../preregistro/E14-analytic-idealism-filter-dmt.md).
 - **Result:** H16 not supported. Self-transcendence does not track Δ power (ρ 0.10, BF10 0.25) or Δ complexity (ρ −0.03, BF10 0.22), n = 34; robust to every preregistered variant. Group level: more non-alpha power under DMT (27/34), not less. [results/E14/](../results/E14/README.md)
 - **Amendment 1 (meditation, ds001787, 24 people, 930 probes) — DONE:** deeper moments show less EEG power (β −0.12 SD per depth point, Holm p 5×10⁻⁵) and not less complexity (β +0.05, p 0.18). Consistent with the filter direction on activity but non-discriminating, as preregistered; mind wandering shows the mirror pattern. [Preregistration](../preregistro/E14-amendment1-meditation.md) · [results](../results/E14/amendment1/README.md)
+
+## E15. NDE profile invariance across language, culture and the pre-1976 template (H17, €0, public data)
+- **Line:** A (phenomenological level). Do the "constants" of near-death experiences survive control for language, culture and exposure to Moody's 1975 template?
+- **Data:** TidyTuesday 2026-07-21 copy of NDERF metadata (589 records: experience and submission dates, language, AI-detected country, Greyson score, 8 AI-coded features; no narrative text).
+- **Preregistration:** [preregistro/E15-nde-phenomenology-invariance.md](../preregistro/E15-nde-phenomenology-invariance.md).
+
+## E16. Dreams before unforeseen global events (H18, €0, public data)
+- **Line:** A (precognition). 23 sudden events fixed in advance with descriptions; dated dream reports from the Sleep and Dream Database (Zenodo 18076716). Pre-event vs baseline semantic similarity, with post-event incorporation as positive control and a specificity contrast.
+- **Preregistration:** [preregistro/E16-dreams-before-unforeseen-events.md](../preregistro/E16-dreams-before-unforeseen-events.md).
+
+## E17. Φ scalability and emergence criteria (H19, €0, simulation)
+- **Line:** A (theoretical): can integration (Φ) or emergence (Ψ) license "this large system is one mind"? Exact IIT 4.0 Φ on small networks vs proxies; proxies on large lattice, expander, modular, random and spatial networks; Rosas' Ψ on Ising and majority-vote systems with positive and negative controls. Distinct from E10 (no LLMs; tests the criteria, not a swarm).
+- **Preregistration:** [preregistro/E17-phi-scalability-emergence.md](../preregistro/E17-phi-scalability-emergence.md).
