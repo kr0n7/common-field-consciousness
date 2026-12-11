@@ -11,7 +11,7 @@ Each human contributor fills in their initial values (0-100 %) before reading th
 |---|---|---|---|---|
 | H1 Strong common field (correlation between minds without a channel) | | 2-5 % | 2026-12-08 | 2026-12-11 E1 amendment 1 (GCP 1, 14 preregistered events): p 0.16, BF10 1.47, inconclusive. Stays at 2-5 % |
 | H2 Weak common field (coupling through known channels) | | >95 % | 2026-12-08 | |
-| H3 Consciousness is fundamental (panpsychism/idealism) | | 15-30 % (not testable) | 2026-12-08 | |
+| H3 Consciousness is fundamental (panpsychism/idealism) | | 15-30 % (bare thesis not testable by construction; auxiliaries testable, see H16) | 2026-12-08 | 2026-12-11: untestability split into structural (empirical equivalence) and methodological (auxiliaries); [10](10-analytic-idealism-testability.md) |
 | H4 Some current LLM has some form of experience | | 5-20 % | 2026-12-08 | |
 | H5 "Discrete" consciousness without temporal continuity can exist | | 40-60 % (conceptually coherent; no method of testing) | 2026-12-08 | |
 | H6 Large LLMs (≥27B) have partial, causal functional access to their own internal states | | 50-65 % | 2026-12-11 | Lowered by our own E5: in Gemma3-27B Q3 detection is fully explained by "yes" bias (corrected p = 0.35; identification 6 %). Kept >50 % because of Macar 2026 and bf16 replications; ours is 3-bit and a single layer/strength |
@@ -25,6 +25,7 @@ Each human contributor fills in their initial values (0-100 %) before reading th
 | H13 Physarum meets UAL criteria | | 5-10 % (anticipation replicates: ~50 %) | 2026-12-10 | New |
 | H14 Genuine habituation without neurons (*Physarum*: decrement, recovery and specificity) | | 80 % → 70-80 % | 2026-12-11 | New. E13: decrement and recovery replicate with salt and quinine; specificity only weak (preregistered contrast misspecified, naive n = 18); salt memory is absorbed salt (Boussard 2019), closer to a physiological state than to learning |
 | H15 Functional quantum coherence in microtubules relevant to experience | | 2-5 % | 2026-12-11 | New. Minimal Diósi-Penrose OR excluded (Gran Sasso); superradiance and energy migration measured but at ps-nm scales; no in vivo evidence |
+| H16 Filter/impairment auxiliary of analytic idealism: more self-transcendence ↔ less brain activity and no more neural complexity | | 10-20 % | 2026-12-11 | New (line A, metaphysical). Low prior: psychedelic states show group-level increases in signal diversity. Tested by E14. Bare idealism (H3) is empirically equivalent to physicalism by construction; only its auxiliaries are testable, see [10](10-analytic-idealism-testability.md) |
 
 ## Review 2026-12-10
 - H1: no change (2-5 %). No new preregistered positive; the 2025-2026 ones are post hoc. Review when the multisite Ganzfeld is published.

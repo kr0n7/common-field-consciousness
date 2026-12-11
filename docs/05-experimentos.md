@@ -147,3 +147,8 @@ Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered 
 - **H14c** (transfer by fusion): "mixed" by the rule, mostly graded: crossing time falls with the habituated fraction (38 → 26 min) and saturates around 2/3. Fits absorbed salt as the carrier (Boussard 2019).
 - **Results:** [results/E13/](../results/E13/README.md). Next useful step: raw *Stentor* (Rajan 2023) or anticipation (Saigusa) data if they appear in a reachable repository; E12 still needs an own culture.
 
+## E14. Analytic idealism, filter auxiliary: self-transcendence vs brain activity and complexity (H16, €0, public data)
+- **Line:** A (metaphysical level). Rationale: [10 Analytic idealism](10-analytic-idealism-testability.md).
+- **Data:** open EEG of 35 people who inhaled DMT in natural settings, with 5D-ASC, NDE and MEQ scales (Zenodo 3992359).
+- **Test:** between-person rank correlation of a self-transcendence composite with the DMT-vs-baseline change in broadband power (activity) and Lempel-Ziv complexity. Filter account: negative/non-positive; entropic physicalism: positive on complexity.
+- **Preregistration:** [preregistro/E14-analytic-idealism-filter-dmt.md](../preregistro/E14-analytic-idealism-filter-dmt.md).
