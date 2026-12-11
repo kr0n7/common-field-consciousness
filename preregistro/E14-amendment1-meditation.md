@@ -51,3 +51,11 @@ H16 (now 5-15 % after E14): drops further with "against" rows; rises at most to 
 
 ## Software
 Python 3, MNE, statsmodels, NumPy/SciPy; LZ from `code/E14/lz.py`; seed 141.
+
+## Deviation 1 (2026-12-11, before any EEG-outcome association was computed)
+The probe-parsing rule above assumed three response events per probe in the BIDS events files. A first run showed that the events files carry on average ~2 responses per probe and never the code for answer "0"; 9 of 40 sessions yielded no valid probe. The dataset's own `code/MW_Current_TextFileBIDS/README.txt` states that some BDF files miss events (connection glitch) and that the presentation-program text files are the reliable source of answers. The analysis crashed before any model was fitted; no statistic relating EEG to answers was produced or seen.
+
+Replacement rule (fixed now):
+- Answers come from the text files `subNN_info.txt` (session 1; `subNN__info.txt` too), `subNN_2_info.txt` (session 2), `subNN_3_info.txt` (session 3); `*_old.txt` ignored. A probe = a line "MW question asked at time t"; its answers are the keys pressed with status 1 (Q1 depth), 2 (Q2 mind wandering) and 3 (Q3 tiredness) before the next question. Keys 0-3 are the answer values. A probe without all three statuses is dropped and counted.
+- Time alignment to EEG: candidate offsets = (each 128-event onset in the BDF events file − each text-file question time); the offset is the value (rounded to 0.5 s) matched by the most question/128 pairs within ±1 s. Each question is placed at its matched 128 onset if one lies within ±1 s of t + offset, else at t + offset. Sessions with fewer than 3 matching pairs are dropped and counted.
+- Everything else (windows, measures, models, decision rules) is unchanged.
