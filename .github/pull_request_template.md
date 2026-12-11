@@ -1,13 +1,14 @@
-## Qué cambia
-<!-- Una sola idea: hipótesis, protocolo, fuentes o corrección. -->
+## What changes
+<!-- One idea: hypothesis, protocol, sources or correction. -->
 
-## Fuentes y etiquetas
-<!-- Cada afirmación nueva: enlace + A/B/C/D. Marcar "no leído" o "secundaria" si aplica. -->
+## Sources and labels
+<!-- Every new claim: link + A/B/C/D. Mark "not read" or "secondary" where applicable. -->
 
-## Impacto en credencias
-<!-- ¿Cambia alguna H en 07? Valor anterior → nuevo, y motivo. -->
+## Impact on credences
+<!-- Does any H in 07 change? Previous value → new value, and why. -->
 
 ## Checklist
-- [ ] Sin datos personales (nombres, rutas locales, correos, datos identificables)
-- [ ] Fuentes enlazadas y etiquetadas
-- [ ] Si es experimento nuevo: preregistro rellenado en `preregistro/`
+- [ ] No personal data (names, local paths, email addresses, identifiable data)
+- [ ] Sources linked and labelled
+- [ ] If it is a new experiment: preregistration filled in under `preregistro/`
+- [ ] Everything written in English (text, commit messages, PR title)
