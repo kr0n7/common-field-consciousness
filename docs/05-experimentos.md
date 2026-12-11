@@ -7,7 +7,7 @@ created: 2026-12-08
 
 Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered on OSF before the first real data point. Pilots are marked as pilots and do not count.
 
-Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11, E14. **B · AI and other non-human minds vs human minds** = E4, E5, E6, E7, E12, E13. See [00 Index](00-indice.md).
+Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11, E14, E18. **B · AI and other non-human minds vs human minds** = E4, E5, E6, E7, E12, E13. See [00 Index](00-indice.md).
 
 ## E1. RNG + intention (home mini-GCP)
 - **Hypothesis:** directed intention shifts the mean of a physical random generator.
@@ -176,3 +176,9 @@ Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11
 ## E17. Φ scalability and emergence criteria (H19, €0, simulation)
 - **Line:** A (theoretical): can integration (Φ) or emergence (Ψ) license "this large system is one mind"? Exact IIT 4.0 Φ on small networks vs proxies; proxies on large lattice, expander, modular, random and spatial networks; Rosas' Ψ on Ising and majority-vote systems with positive and negative controls. Distinct from E10 (no LLMs; tests the criteria, not a swarm).
 - **Preregistration:** [preregistro/E17-phi-scalability-emergence.md](../preregistro/E17-phi-scalability-emergence.md).
+
+## E18. Background-field signatures in RNG networks (Line A, H20, €0)
+- **Model:** a background field independent of the number of minds ([11 Background field](11-background-field.md)). Testable only if it varies in time or has cosmic structure.
+- **Design (preregistered before download, `preregistro/E18-background-field-rng.md`, merged as E15 in PR #45 and renumbered after a collision):** BG1 = zero-lag vs 1-300 s lagged pairwise correlation between distant GCP 1 eggs (1,000 random days 1998-2025); BG2 = sidereal modulation with solar and anti-sidereal controls in GCP 1, replicated in GCP 2.
+- **Result (2026-12-11, `results/E18/`):** BG1 null, the zero-lag excess is slightly negative (−1.4 × 10⁻⁵, CI −2.6 to −0.2 × 10⁻⁵; probably technical, also visible as negative nulls in E1). BG2 null in GCP 1 (p 0.42) and GCP 2 (p 0.66), no phase agreement. With E3-P (simultaneous brains, null), a time-varying background field is constrained from both detectors and brains; a constant one, or one acting only through a brain filter (E14), is not reached.
+

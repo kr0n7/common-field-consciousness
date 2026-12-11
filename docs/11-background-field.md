@@ -26,8 +26,8 @@ Line A was built around a **local, additive** common field: minds near each othe
 ## 3. Testable predictions of a background field (no minds needed)
 | # | Prediction | Data | Status |
 |---|---|---|---|
-| BG1 | **Simultaneity:** physically independent detectors thousands of km apart are more correlated at the same instant than at 1-300 s lags | GCP 1 per-egg, per-second data (1998-2025) | E15, preregistered |
-| BG2 | **Cosmic orientation:** detector correlations vary with sidereal time (Earth's orientation to the stars), not with solar time; anti-sidereal time as the artifact control | GCP 1 (confirm), GCP 2 network coherence (replicate) | E15, preregistered |
+| BG1 | **Simultaneity:** physically independent detectors thousands of km apart are more correlated at the same instant than at 1-300 s lags | GCP 1 per-egg, per-second data (1998-2025) | E18, preregistered |
+| BG2 | **Cosmic orientation:** detector correlations vary with sidereal time (Earth's orientation to the stars), not with solar time; anti-sidereal time as the artifact control | GCP 1 (confirm), GCP 2 network coherence (replicate) | E18, preregistered |
 | BG3 | **No scaling with N:** event effects, if any, do not grow with audience or with network size | GCP 1 vs GCP 2 | Observed (ρ −0.20), not a separate test |
 | BG4 | **Filter state:** reduced filtering (sleep onset, anaesthesia, psychedelics, meditation) gives access to more of the field | E6, E14 | E14: not supported / non-discriminating |
 
