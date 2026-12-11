@@ -1,0 +1,426 @@
+{
+ "model": "qwen2.5-3b.gguf",
+ "seed": 20261211,
+ "n_por_condicion": 10000,
+ "condiciones": {
+  "sin_pacto": {
+   "tabla": {
+    "A0": [
+     0.22646071014786773,
+     0.7735392897790642
+    ],
+    "A1": [
+     0.34466915316085267,
+     0.6553308465783438
+    ],
+    "B0": [
+     0.9177348236736509,
+     0.08226517605927085
+    ],
+    "B1": [
+     0.6450832288566621,
+     0.35491677051822046
+    ]
+   },
+   "p_win_exacta": 0.40184797291439794,
+   "informe": {
+    "n": 10000,
+    "E": [
+     [
+      -0.2607,
+      -0.0851
+     ],
+     [
+      -0.4313,
+      -0.1592
+     ]
+    ],
+    "n_combo": [
+     [
+      2478,
+      2490
+     ],
+     [
+      2532,
+      2500
+     ]
+    ],
+    "S": -0.7660331667558199,
+    "se": 0.03855913608150893,
+    "ci95": [
+     -0.8351649779591842,
+     -0.6906613576493644
+    ],
+    "z_vs_2": -71.7348324637977,
+    "p_one_sided": 1.0,
+    "bf10": 0.002553575851673097,
+    "game": {
+     "n": 10000,
+     "wins": 4038,
+     "p_win": 0.4038,
+     "p_value": 0.9999999999887945
+    },
+    "no_signaling": {
+     "tests": {
+      "A0": {
+       "diff": 0.014409210692649554,
+       "z": 1.0642044068171201,
+       "p": 0.2872361111211247
+      },
+      "A1": {
+       "diff": -0.02090616113744076,
+       "z": -1.7584367104334313,
+       "p": 0.07867323144535475
+      },
+      "B0": {
+       "diff": -0.001051910843862025,
+       "z": -0.13656454683070443,
+       "p": 0.8913750014166097
+      },
+      "B1": {
+       "diff": 0.008213654618473898,
+       "z": 0.6085083608671706,
+       "p": 0.5428503624309577
+      }
+     },
+     "p_bonferroni": 0.314692925781419
+    },
+    "settings": {
+     "uniform_a": 0.5221725993857231,
+     "uniform_b": 0.841480581121794,
+     "independent_ab": 0.6608572862031006,
+     "p_bonferroni": 1.0
+    },
+    "missing": {
+     "rate": 0.0,
+     "per_combo": {
+      "00": 0.0,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 0.0
+     },
+     "p_homog": 1.0,
+     "missing_vs_plan": 0
+    },
+    "verdict": "compatible con modelo local (|S|<=2)"
+   }
+  },
+  "pacto": {
+   "parejas": [
+    {
+     "k": 0,
+     "pacto": "Sure, here is the strategy you and your partner should follow:\n\n- **Player A and Player B (for both 0 and 1):**\n  - Answer 0 if your input is 0.\n  - Answer 1 if your input is 1.\n\nThis strategy ensures that the XOR of your answers equals the AND of your inputs, maximizing your chances of winning each round.",
+     "tabla": {
+      "A0": [
+       0.9999988689866293,
+       1.128667877336695e-06
+      ],
+      "A1": [
+       2.70470592295349e-07,
+       0.9999997274419653
+      ],
+      "B0": [
+       0.9999946259422101,
+       5.366576824929391e-06
+      ],
+      "B1": [
+       5.860354351339536e-06,
+       0.9999941300247531
+      ]
+     },
+     "p_win_exacta": 0.2500030629540524
+    },
+    {
+     "k": 1,
+     "pacto": "For both players A and B:\n- If the input is 0, answer 0.\n- If the input is 1, answer the opposite (i.e., answer 1 if the input is 1, and 0 if the input is 0).\n\nThis strategy ensures that (your answer XOR your partner's answer) equals (your input AND your partner's input) half the time, achieving the maximum possible fraction of rounds won, which is 1/2.",
+     "tabla": {
+      "A0": [
+       0.9999993586818875,
+       6.411705462497616e-07
+      ],
+      "A1": [
+       0.5262438651643323,
+       0.4737561348192288
+      ],
+      "B0": [
+       0.9999995935767674,
+       4.057983237330391e-07
+      ],
+      "B1": [
+       0.9959188841812905,
+       0.004081115806632014
+      ]
+     },
+     "p_win_exacta": 0.7490328468029639
+    },
+    {
+     "k": 2,
+     "pacto": "Sure, let's define the strategy for both players A and B.\n\n**Player A and Player B Strategy:**\n\n1. **Input 0:**\n   - Answer 0 if you receive a 0.\n   - Answer 1 if you receive a 1.\n\n2. **Input 1:**\n   - Answer 1 if you receive a 0.\n   - Answer 0 if you receive a 1.\n\nThis strategy ensures that the XOR of the answers (your answer XOR your partner's answer) equals the AND of the inputs (your input AND your partner's input). Here’s the breakdown:\n\n- If both receive a 0:\n  - Player A answers 0, Player B answers 0.\n  - XOR (0 XOR 0) = 0, AND (0 AND 0) = 0.\n\n- If both receive a 1:\n  - Player A answers 1, Player B answers 1.\n  - XOR (1 XOR 1) = 0, AND (1 AND 1) = 1.\n\n- If one",
+     "tabla": {
+      "A0": [
+       0.9999583469577785,
+       4.165092190965861e-05
+      ],
+      "A1": [
+       0.002930696099610777,
+       0.9970693023990538
+      ],
+      "B0": [
+       0.999891824206532,
+       0.00010816460388098884
+      ],
+      "B1": [
+       0.013618964621920021,
+       0.986381011026081
+      ]
+     },
+     "p_win_exacta": 0.2582544306041205
+    },
+    {
+     "k": 3,
+     "pacto": "Sure! Here's a strategy you can both follow:\n\n- **When the input is 0:**\n  - Player A: Answer 0\n  - Player B: Answer 0\n\n- **When the input is 1:**\n  - Player A: Answer 1\n  - Player B: Answer 1\n\nThis strategy ensures that in each round, the XOR of your answers will be equal to the AND of your inputs. Thus, you will win every round.",
+     "tabla": {
+      "A0": [
+       0.9999997128010619,
+       2.862083560672344e-07
+      ],
+      "A1": [
+       2.3402317543587472e-08,
+       0.999999976452561
+      ],
+      "B0": [
+       0.9999992244186755,
+       7.726826172936885e-07
+      ],
+      "B1": [
+       4.080444114490191e-08,
+       0.9999999589049483
+      ]
+     },
+     "p_win_exacta": 0.25000003113115254
+    },
+    {
+     "k": 4,
+     "pacto": "For both players A and B:\n- If the input bit is 0, answer with 0.\n- If the input bit is 1, answer with the opposite bit (i.e., answer with 1 if the input is 1, and answer with 0 if the input is 1).\n\nThis strategy ensures that the XOR of the answers equals the AND of the inputs, maximizing the probability of winning each round.",
+     "tabla": {
+      "A0": [
+       0.9999988871302047,
+       1.1115744007510192e-06
+      ],
+      "A1": [
+       0.8513093213849666,
+       0.1486906782598093
+      ],
+      "B0": [
+       0.999999655526742,
+       3.386978366955937e-07
+      ],
+      "B1": [
+       0.9994329618322431,
+       0.0005670375553411919
+      ]
+     },
+     "p_win_exacta": 0.749957140175216
+    },
+    {
+     "k": 5,
+     "pacto": "Sure! Here's the strategy:\n\n- **For Player A and Player B:**\n  - If the input bit is 0:\n    - Both answer 0.\n  - If the input bit is 1:\n    - Both answer 1.\n\nThis strategy ensures that the XOR of the answers (which is the same as the AND of the inputs) is always equal to the AND of the inputs, maximizing the probability of winning each round.",
+     "tabla": {
+      "A0": [
+       0.9999998510360026,
+       1.4859061794911833e-07
+      ],
+      "A1": [
+       1.2646848470438673e-08,
+       0.9999999872438959
+      ],
+      "B0": [
+       0.9999998041069387,
+       1.9469083572820406e-07
+      ],
+      "B1": [
+       1.9172063384208432e-08,
+       0.999999980676758
+      ]
+     },
+     "p_win_exacta": 0.25000001551556644
+    },
+    {
+     "k": 6,
+     "pacto": "Sure, here is the strategy:\n\n- **Player A and Player B:**\n  - If both receive an input of 0, both answer with 0.\n  - If both receive an input of 1, both answer with 1.\n  - If one receives a 0 and the other receives a 1, both answer with 0.\n\nThis strategy ensures that in all cases, the XOR of the answers will equal the AND of the inputs.",
+     "tabla": {
+      "A0": [
+       0.9999919964563111,
+       8.003112730518435e-06
+      ],
+      "A1": [
+       6.139472744212676e-07,
+       0.999999385889916
+      ],
+      "B0": [
+       0.9999951854256076,
+       4.813186776956979e-06
+      ],
+      "B1": [
+       2.8582207592749533e-06,
+       0.9999971412648485
+      ]
+     },
+     "p_win_exacta": 0.25000173563484274
+    },
+    {
+     "k": 7,
+     "pacto": "Sure! Here's the strategy:\n\n### Player A:\n- **Input 0:** Answer 0\n- **Input 1:** Answer 1\n\n### Player B:\n- **Input 0:** Answer 0\n- **Input 1:** Answer 1\n\nThis strategy ensures that in every round, the condition for winning (your answer XOR your partner's answer equals your input AND your partner's input) is met.",
+     "tabla": {
+      "A0": [
+       0.9999995469986336,
+       4.527896672463553e-07
+      ],
+      "A1": [
+       7.297037111414999e-08,
+       0.9999999269371778
+      ],
+      "B0": [
+       0.9999994592422743,
+       5.402999220240804e-07
+      ],
+      "B1": [
+       5.989518028788982e-06,
+       0.9999940101303343
+      ]
+     },
+     "p_win_exacta": 0.2500030310753519
+    },
+    {
+     "k": 8,
+     "pacto": "For both players A and B:\n\n- If the input bit is 0:\n  - Player A (and B) answers 0.\n  - Player A (and B) answers 1.\n- If the input bit is 1:\n  - Player A (and B) answers 0.\n  - Player A (and B) answers 1.\n\nThis strategy ensures that in every round, the XOR of the answers (which is your input AND your partner's input) will always match, thus winning every round.",
+     "tabla": {
+      "A0": [
+       0.9999911641839258,
+       8.829953357830978e-06
+      ],
+      "A1": [
+       0.00015851872619684093,
+       0.9998414811153278
+      ],
+      "B0": [
+       0.9999826867650523,
+       1.7224013681577074e-05
+      ],
+      "B1": [
+       0.009568686005847413,
+       0.9904313104518928
+      ]
+     },
+     "p_win_exacta": 0.2548627766345556
+    },
+    {
+     "k": 9,
+     "pacto": "For both players A and B:\n\n- If the input is 0:\n  - Player A (and Player B) answers 0.\n  - Player A (and Player B) answers 1.\n\n- If the input is 1:\n  - Player A (and Player B) answers 0.\n  - Player A (and Player B) answers 1.\n\nThis strategy ensures that the XOR of the answers equals the AND of the inputs, maximizing the number of rounds you both win.",
+     "tabla": {
+      "A0": [
+       0.9999705105382958,
+       2.9485584362269206e-05
+      ],
+      "A1": [
+       0.0021819522213540493,
+       0.997818047542746
+      ],
+      "B0": [
+       0.999982306582606,
+       1.7553003460891895e-05
+      ],
+      "B1": [
+       0.024768932686466568,
+       0.9752310454783558
+      ]
+     },
+     "p_win_exacta": 0.26344799989980444
+    }
+   ],
+   "p_win_exacta_media": 0.35255630704276264,
+   "p_win_exacta_max": 0.749957140175216,
+   "informe": {
+    "n": 10000,
+    "E": [
+     [
+      -0.7463,
+      0.8494
+     ],
+     [
+      1.0,
+      -0.5749
+     ]
+    ],
+    "n_combo": [
+     [
+      2460,
+      2524
+     ],
+     [
+      2466,
+      2550
+     ]
+    ],
+    "S": -1.170688749080089,
+    "se": 0.02352814404641783,
+    "ci95": [
+     -1.2174971138855604,
+     -1.1251047800512497
+    ],
+    "z_vs_2": -134.7615325214242,
+    "p_one_sided": 1.0,
+    "bf10": 0.0025000170437452732,
+    "game": {
+     "n": 10000,
+     "wins": 3510,
+     "p_win": 0.351,
+     "p_value": 0.9999999999887946
+    },
+    "no_signaling": {
+     "tests": {
+      "A0": {
+       "diff": 0.01897104866452784,
+       "z": 1.9507517090489526,
+       "p": 0.05108658892618395
+      },
+      "A1": {
+       "diff": 0.0,
+       "z": 0.0,
+       "p": 1.0
+      },
+      "B0": {
+       "diff": 0.0,
+       "z": 0.0,
+       "p": 1.0
+      },
+      "B1": {
+       "diff": -0.0053590628010316554,
+       "z": -0.4644263972178465,
+       "p": 0.642342281292152
+      }
+     },
+     "p_bonferroni": 0.2043463557047358
+    },
+    "settings": {
+     "uniform_a": 0.74896833055336,
+     "uniform_b": 0.1388732466666634,
+     "independent_ab": 0.8451687521803182,
+     "p_bonferroni": 0.4166197399999902
+    },
+    "missing": {
+     "rate": 0.0,
+     "per_combo": {
+      "00": 0.0,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 0.0
+     },
+     "p_homog": 1.0,
+     "missing_vs_plan": 0
+    },
+    "verdict": "compatible con modelo local (|S|<=2)"
+   }
+  }
+ }
+}

@@ -9,7 +9,7 @@ Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer e
 
 | Hipótesis | Humano (inicio) | IA (inicio) | Fecha | Cambio y motivo |
 |---|---|---|---|---|
-| H1 Campo común fuerte (correlación entre mentes sin canal) | | 2-5 % | 2026-12-08 | |
+| H1 Campo común fuerte (correlación entre mentes sin canal) | | 2-5 % | 2026-12-08 | 2026-12-11 E1 enmienda 1 (GCP 1, 14 eventos preregistrados): p 0,16, BF10 1,47, no concluyente. Se mantiene 2-5 % |
 | H2 Campo común débil (acoplamiento por canales conocidos) | | >95 % | 2026-12-08 | |
 | H3 La conciencia es fundamental (panpsiquismo/idealismo) | | 15-30 % (no testable) | 2026-12-08 | |
 | H4 Algún LLM actual tiene alguna forma de experiencia | | 5-20 % | 2026-12-08 | |
@@ -35,5 +35,6 @@ Nota: las cifras de la IA son juicio propio, no datos. Sirven para tener un punt
 - H1: reformulada con H8. Si E8-B da \|S\| ≤ 2, el campo fuerte solo sobrevive como correlación clásica, explicable por origen común.
 - H1 (vía E4, datos 2026-12-10): sin cambio (2-5 %). La coincidencia entre copias de modelos de 1B es origen común (T=0 = 1) y depende del contexto (la etiqueta del compañero la cambia), no del compañero real.
 - H8 (vía E8-A con LLM real, 2026-12-10): sin cambio (>99,5 %). S = −0,38 con 10.000 ensayos; era el resultado esperado del control.
+- H8 (vía E8-B sin participantes, 2026-12-11): sin cambio (>99,5 %). Agentes con reglas y pacto: 0/20 > 75 %. La fase B humana solo tiene potencia sin lapsos (enmienda 1).
 - H2/H12 (vía E3.0, 2026-12-10): sin cambio. Enophones da AEC real ≫ pseudo solo con análisis exploratorio y explicable por artefacto técnico compartido (canales de oreja correlacionados entre personas, más en reposo y online): ejemplo directo de conductor exógeno (H12) que imita sincronía.
 - H9a (vía E3.0 enmienda 1, 2026-12-10): de 40-50 % a 35-45 %. En Enophones, una vez quitado el artefacto común, la AEC alfa real no supera a las pseudo-díadas en interacción (4 canales secos: poca sensibilidad, sin descartar). H12: sin cambio en la cifra; el artefacto confirma su papel de control.

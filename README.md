@@ -31,16 +31,18 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | [06 Living index: AI and labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, tools and papers on AI and consciousness |
 | [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H13 and their probability |
 | [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
-| [code/](code/) | Code per experiment (E3.0, E4, E7, E8, E10) |
+| [code/](code/) | Code per experiment (E1, E3.0, E4, E7, E8, E10) |
 | [results/](results/) | Published results, nulls included |
 
 ## Status (Dec 2026)
 | Exp. | Status |
 |---|---|
+| E1 | Amendment 1 on public GCP 1 data: 22 events preregistered before download, 14 valid. Empirical p = 0.16, BF10 = 1.47 (GCP prior), realised power 0.38: inconclusive. GCP 2 not evaluable (no raw data published). [Results](results/E1/README.md) |
 | E3.0 | Real data. Criterion B: 2× Muse S Athena is adequate. Criterion C (amendment 1): not met; the AEC synchrony was a shared acquisition artifact. [Results](results/E3.0/README.md) |
 | E4 | First real run with open 1-1.5B models on CPU; large models and human condition pending. [Results](results/E4/README.md) |
 | E7 | Real data (Kawakita 2024, 426 participants) vs Qwen2.5 0.5B-7B. Unsupervised GW alignment above chance from 3B instruct (top-1 15 %, 7B 5 %; p = 0.02); RSA with humans rises with scale (0 to 0.70). Amendment 1: survives colorimetry, pixel and color-name controls (partial RSA 0.27-0.34); language-free DINOv2 also shares the structure (0.36-0.40). [Results](results/E7/README.md) · [Amendment 1](results/E7/enmienda1/README.md) |
 | E8-A | Pipeline validated by simulation; real run with two Qwen2.5-1.5B instances: S = −0.38, game 45 % (local bound 75 %), clean audit. [Results](results/E8/README.md) |
+| E8-B (no participants yet) | Offline client + sealed ingestion ready; 25 pairs × 400 trials gives power 0.90 for S = 2.1 only with no lapses (≥ 1 % lapses counted as losses → power 0; amendment: untimed trials). LLM agents that know the game: 0/20 pacts beat 75 %, 17/20 play the worst strategy (25 %). [Results](results/E8/resultado_faseB.md) |
 | E10 | 1,800 trials with Qwen2.5-0.5B and SmolLM2-360M: no sharp threshold in 0/18 cells. Null at this scale. Scale-up to 3-4B (1,350 trials): Qwen2.5-3B meets H10a (threshold only with limited board), Llama-3.2-3B does not, Gemma-3-4B fails a control; threshold sits at 95-100 % and rises with N, so H10b is not supported. [Results](results/E10/README.md) · [3-4B](results/E10/scale3b/README.md) |
 
 ## How to contribute
