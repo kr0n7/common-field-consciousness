@@ -32,7 +32,7 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | [10 Analytic idealism](docs/10-analytic-idealism-testability.md) | Parallel line: testable predictions of analytic idealism (E14) |
 | [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H16 and their probability |
 | [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
-| [code/](code/) | Code per experiment (E1, E3.0, E4, E5, E6, E7, E8, E10, E13) |
+| [code/](code/) | Code per experiment (E1, E3.0, E4, E5, E6, E7, E8, E10, E13, E14) |
 | [results/](results/) | Published results, nulls included |
 
 ## Status (Dec 2026)
@@ -48,7 +48,7 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | E8-B (no participants yet) | Offline client + sealed ingestion ready; 25 pairs × 400 trials gives power 0.90 for S = 2.1 only with no lapses (≥ 1 % lapses counted as losses → power 0; amendment: untimed trials). LLM agents that know the game: 0/20 pacts beat 75 %, 17/20 play the worst strategy (25 %). [Results](results/E8/resultado_faseB.md) |
 | E10 | 1,800 trials with Qwen2.5-0.5B and SmolLM2-360M: no sharp threshold in 0/18 cells. Null at this scale. Scale-up to 3-4B (1,350 trials): Qwen2.5-3B meets H10a (threshold only with limited board), Llama-3.2-3B does not, Gemma-3-4B fails a control; threshold sits at 95-100 % and rises with N, so H10b is not supported. [Results](results/E10/README.md) · [3-4B](results/E10/scale3b/README.md) |
 | E13 | Line B (basal cognition). Preregistered reanalysis of public *Physarum* habituation data: decrement and spontaneous recovery replicate with salt (p < 10⁻⁵⁰ and < 10⁻¹¹); caffeine is not a repellent on crossing time and the preregistered specificity contrast was misspecified, so H14 as preregistered is not met. Transfer by fusion is mostly graded with the habituated fraction. [Results](results/E13/README.md) |
-| E14 | Preregistered (line A, analytic idealism): self-transcendence vs EEG activity and complexity in 35 people on DMT (public data). [Preregistration](preregistro/E14-analytic-idealism-filter-dmt.md) |
+| E14 | Line A, analytic idealism (filter auxiliary). Open DMT EEG, 34 people: self-transcendence does not track loss of EEG power (ρ 0.10, BF10 0.25) or complexity (ρ −0.03, BF10 0.22); the DMT state shows more non-alpha power, not less. H16 not supported; does not discriminate idealism from physicalism. [Results](results/E14/README.md) |
 
 ## How to contribute
 See [CONTRIBUTING.md](CONTRIBUTING.md). In short: every change goes in through a pull request, with a source and an evidence label; agents merge and an agnostic human reviewer reviews afterwards.
