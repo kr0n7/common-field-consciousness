@@ -1,0 +1,242 @@
+[
+{
+"label": "1-butanol",
+"text": "1-butanol",
+"cid": "263",
+"smiles": "CCCCO"
+},
+{
+"label": "butyric acid",
+"text": "butyric acid",
+"cid": "264",
+"smiles": "CCCC(=O)O"
+},
+{
+"label": "coumarin",
+"text": "coumarin",
+"cid": "323",
+"smiles": "C1=CC=C2C(=C1)C=CC(=O)O2"
+},
+{
+"label": "m-cresol",
+"text": "m-cresol",
+"cid": "342",
+"smiles": "CC1=CC(=CC=C1)O"
+},
+{
+"label": "indole",
+"text": "indole",
+"cid": "798",
+"smiles": "C1=CC=C2C(=C1)C=CN2"
+},
+{
+"label": "1-octanol",
+"text": "1-octanol",
+"cid": "957",
+"smiles": "CCCCCCCCO"
+},
+{
+"label": "mercaptoacetic acid",
+"text": "mercaptoacetic acid",
+"cid": "1133",
+"smiles": "C(C(=O)O)S"
+},
+{
+"label": "eucalyptol",
+"text": "eucalyptol",
+"cid": "2758",
+"smiles": "CC1(C2CCC(O1)(CC2)C)C"
+},
+{
+"label": "p-cresol",
+"text": "p-cresol",
+"cid": "2879",
+"smiles": "CC1=CC=C(C=C1)O"
+},
+{
+"label": "safrole",
+"text": "safrole",
+"cid": "5144",
+"smiles": "C=CCC1=CC2=C(C=C1)OCO2"
+},
+{
+"label": "undecylenic acid",
+"text": "undecylenic acid",
+"cid": "5634",
+"smiles": "C=CCCCCCCCCC(=O)O"
+},
+{
+"label": "decahydronaphthalene",
+"text": "decahydronaphthalene",
+"cid": "7044",
+"smiles": "C1CCC2CCCCC2C1"
+},
+{
+"label": "furfuryl mercaptan",
+"text": "furfuryl mercaptan",
+"cid": "7363",
+"smiles": "C1=COC(=C1)CS"
+},
+{
+"label": "diphenyl ether",
+"text": "diphenyl ether",
+"cid": "7583",
+"smiles": "C1=CC=C(C=C1)OC2=CC=CC=C2"
+},
+{
+"label": "gamma-undecalactone",
+"text": "gamma-undecalactone",
+"cid": "7714",
+"smiles": "CCCCCCCC1CCC(=O)O1"
+},
+{
+"label": "ethyl propionate",
+"text": "ethyl propionate",
+"cid": "7749",
+"smiles": "CCC(=O)OCC"
+},
+{
+"label": "hydroxycitronellal",
+"text": "hydroxycitronellal",
+"cid": "7888",
+"smiles": "CC(CCCC(C)(C)O)CC=O"
+},
+{
+"label": "gamma-valerolactone",
+"text": "gamma-valerolactone",
+"cid": "7921",
+"smiles": "CC1CCC(=O)O1"
+},
+{
+"label": "valeric acid",
+"text": "valeric acid",
+"cid": "7991",
+"smiles": "CCCCC(=O)O"
+},
+{
+"label": "hexylamine",
+"text": "hexylamine",
+"cid": "8102",
+"smiles": "CCCCCCN"
+},
+{
+"label": "1-hexanol",
+"text": "1-hexanol",
+"cid": "8103",
+"smiles": "CCCCCCO"
+},
+{
+"label": "1-heptanol",
+"text": "1-heptanol",
+"cid": "8129",
+"smiles": "CCCCCCCO"
+},
+{
+"label": "p-tolyl acetate",
+"text": "p-tolyl acetate",
+"cid": "8797",
+"smiles": "CC1=CC=C(C=C1)OC(=O)C"
+},
+{
+"label": "diethyl sulfide",
+"text": "diethyl sulfide",
+"cid": "9609",
+"smiles": "CCSCC"
+},
+{
+"label": "dibutyl sulfide",
+"text": "dibutyl sulfide",
+"cid": "11002",
+"smiles": "CCCCSCCCC"
+},
+{
+"label": "methyl 2-furoate",
+"text": "methyl 2-furoate",
+"cid": "11902",
+"smiles": "COC(=O)C1=CC=CO1"
+},
+{
+"label": "propylidene phthalide",
+"text": "propylidene phthalide",
+"cid": "28500",
+"smiles": "CCC=C1C2=CC=CC=C2C(=O)O1"
+},
+{
+"label": "zingerone",
+"text": "zingerone",
+"cid": "31211",
+"smiles": "CC(=O)CCC1=CC(=C(C=C1)O)OC"
+},
+{
+"label": "allyl hexanoate",
+"text": "allyl hexanoate",
+"cid": "31266",
+"smiles": "CCCCCC(=O)OCC=C"
+},
+{
+"label": "isoamyl acetate",
+"text": "isoamyl acetate",
+"cid": "31276",
+"smiles": "CC(C)CCOC(=O)C"
+},
+{
+"label": "pentyl valerate",
+"text": "pentyl valerate",
+"cid": "62433",
+"smiles": "CCCCCOC(=O)CCCC"
+},
+{
+"label": "6-isopropylquinoline",
+"text": "6-isopropylquinoline",
+"cid": "67285",
+"smiles": "CC(C)C1=CC2=C(C=C1)N=CC=C2"
+},
+{
+"label": "tonalide",
+"text": "tonalide",
+"cid": "89440",
+"smiles": "CC1CC(C2=C(C1(C)C)C=C(C(=C2)C(=O)C)C)(C)C"
+},
+{
+"label": "lyral",
+"text": "lyral",
+"cid": "91604",
+"smiles": "CC(C)(CCCC1=CCC(CC1)C=O)O"
+},
+{
+"label": "amyl phenylacetate",
+"text": "amyl phenylacetate",
+"cid": "98492",
+"smiles": "CCCCCOC(=O)CC1=CC=CC=C1"
+},
+{
+"label": "6-sec-butylquinoline",
+"text": "6-sec-butylquinoline",
+"cid": "103401",
+"smiles": "CCC(C)C1=CC2=C(C=C1)N=CC=C2"
+},
+{
+"label": "(-)-carvone",
+"text": "(-)-carvone",
+"cid": "439570",
+"smiles": "CC1=CC[C@H](CC1=O)C(=C)C"
+},
+{
+"label": "(-)-linalool",
+"text": "(-)-linalool",
+"cid": "443158",
+"smiles": "CC(=CCC[C@](C)(C=C)O)C"
+},
+{
+"label": "alpha-hexylcinnamaldehyde",
+"text": "alpha-hexylcinnamaldehyde",
+"cid": "1550884",
+"smiles": "CCCCCC/C(=C\\C1=CC=CC=C1)/C=O"
+},
+{
+"label": "alpha-irone",
+"text": "alpha-irone",
+"cid": "5371002",
+"smiles": "CC1CC=C(C(C1(C)C)/C=C/C(=O)C)C"
+}
+]

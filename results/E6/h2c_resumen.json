@@ -1,0 +1,15 @@
+{
+  "n_sujetos": 78,
+  "n_ventanas": 18720,
+  "bacc_vigilia_sueno": 0.8492540496915892,
+  "t_star_ubm_mediana_min": -8.5,
+  "IC95": [
+    -10.333333333333334,
+    -6.833333333333333
+  ],
+  "cumple_como_H2a": true,
+  "t_star_espectral_mediana_min": -7.125,
+  "dif_ubm_menos_espectral_mediana_min": -2.041666666666667,
+  "spearman_ubm_espectral": -0.018908493049887946,
+  "ubm_revision": "ff11aae548ba58e318f041e2aed581ee69f85383"
+}

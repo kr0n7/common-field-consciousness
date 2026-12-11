@@ -39,3 +39,6 @@ Motivo: el positivo de Qwen2.5 3B/7B instruct (p = 0,02, el mínimo con 50 permu
 - **R3, lenguaje ayuda a la visión:** CLIP − DINOv2 en RSA parcial | CIELAB con IC bootstrap que excluye 0.
 - **R4, ¿el LLM imita la física?:** RSA(LLM, CIELAB) frente a RSA(LLM, humanos); si la primera es mayor y la parcial | CIELAB es nula, el LLM ha aprendido colorimetría desde hex, no percepción humana.
 - Si los pesos aleatorios superan p < 0,05 en GW, R1 queda invalidada para ese modelo (sesgo de arquitectura/normalización).
+
+## Enmienda 2 (2026-12-11)
+Generalización a objetos (THINGS-48), olores (Dravnieks), consonantes (Miller-Nicely) y Morse (Rothkopf), y a Llama-3.2-3B y Gemma-3-4B: [E7-enmienda2-dominios.md](E7-enmienda2-dominios.md).
