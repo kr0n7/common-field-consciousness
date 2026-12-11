@@ -29,8 +29,10 @@ Testable content therefore lives only in the **auxiliary commitments** the theor
 
 **Result** ([results/E14](../results/E14/README.md)): n = 34. Self-transcendence does not go with less power (ρ 0.10, BF10 0.25; the filter-predicted ρ ≤ −0.3 is outside the 95 % CI) nor with more or less complexity (ρ −0.03, BF10 0.22). The DMT state has more, not less, power outside alpha. The filter auxiliary loses its main empirical support in this data; entropic physicalism gains nothing either. Bare idealism is untouched, as expected.
 
+**Amendment 1** ([results](../results/E14/amendment1/README.md)): open meditation EEG, 24 people, 930 probes. Within a person, deeper meditation goes with less broadband power (Holm p 5×10⁻⁵) and not with less complexity. This matches the filter direction on activity, but was declared non-discriminating in advance (less power in absorption has ordinary readings; mind wandering shows the mirror). Net: the filter auxiliary holds on activity in one context, fails in another (DMT), and fails on complexity in both.
+
 ## 4. Next viable steps
-- Replicate P1 on any further open psychedelic or meditation dataset with per-person ratings (psilocybin/LSD MEG/EEG; deep-meditation EEG with depth probes).
+- P1 done twice (DMT, meditation). A further replication adds little unless a design can separate "less processing" from "less dissociation", which no current measure does.
 - P2 needs a protocol, not new theory: stimuli delivered only during verified isoelectric EEG, with recall later. Track resuscitation-science groups that publish such designs.
 - Re-read the E1, E3 and E8 results as constraints on "leaky" idealism (P5), alongside H1.
 

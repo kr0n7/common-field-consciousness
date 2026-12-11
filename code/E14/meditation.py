@@ -1,5 +1,5 @@
 """E14 amendment 1: meditation depth probes (OpenNeuro ds001787) vs pre-probe EEG activity and complexity.
-Usage: python meditation.py features <bids_dir> <out_csv>
+Usage: python meditation.py features <bids_dir> <out_csv> <behavioural_text_dir>
        python meditation.py analyze <features_csv> <out_dir>
 See preregistro/E14-amendment1-meditation.md."""
 import glob, json, os, sys, warnings
@@ -35,18 +35,81 @@ def parse_probes(ev):
     return probes, dropped
 
 
+def parse_text(path):
+    """Probes from the presentation text file: question time t and answers by status 1/2/3."""
+    import re
+    probes, cur, dropped = [], None, 0
+    for line in open(path, errors="ignore"):
+        m = re.match(r"MW question asked at time\s+([\d.]+)", line)
+        if m:
+            if cur is not None:
+                if all(k in cur for k in ("D", "MW", "T")):
+                    probes.append(cur)
+                else:
+                    dropped += 1
+            cur = dict(t=float(m.group(1)))
+            continue
+        m = re.match(r"Key (\d) \(code \d+\) pressed at time\s+([\d.]+) seconds, status (\d)", line)
+        if m and cur is not None:
+            key, st = int(m.group(1)), int(m.group(3))
+            name = {1: "D", 2: "MW", 3: "T"}.get(st)
+            if name and key <= 3 and name not in cur:
+                cur[name] = key
+    if cur is not None:
+        if all(k in cur for k in ("D", "MW", "T")):
+            probes.append(cur)
+        else:
+            dropped += 1
+    return probes, dropped
+
+
+def align(probes, ev, sf=SF):
+    """Place text-file questions on the EEG time line using 128 events (deviation 1)."""
+    on = ev.loc[ev["value"].astype(int) == 128, "sample"].astype(float).values / sf
+    if len(on) == 0:
+        return None, 0
+    cands = np.round(np.array([o - p["t"] for o in on for p in probes]) * 2) / 2
+    best, nbest = None, -1
+    for c in np.unique(cands):
+        n = sum(np.min(np.abs(on - (p["t"] + c))) <= 1.0 for p in probes)
+        if n > nbest:
+            best, nbest = c, n
+    out = []
+    for p in probes:
+        tt = p["t"] + best
+        d = np.abs(on - tt)
+        tt = on[np.argmin(d)] if d.min() <= 1.0 else tt
+        out.append(dict(onset=int(round(tt * sf)), D=p["D"], MW=p["MW"], T=p["T"]))
+    return out, nbest
+
+
+def text_file(beh_dir, sub, ses):
+    n = int(sub.split("-")[1]); k = int(ses.split("-")[1])
+    names = [f"sub{n:02d}_info.txt", f"sub{n:02d}__info.txt"] if k == 1 else [f"sub{n:02d}_{k}_info.txt"]
+    for nm in names:
+        p = os.path.join(beh_dir, nm)
+        if os.path.exists(p):
+            return p
+    return None
+
+
 def session(args):
     import mne
     from scipy.signal import welch
     from lz import lz_norm, phase_randomise
     mne.set_log_level("ERROR")
-    bdf, evf, seed = args
+    bdf, evf, seed, beh_dir = args
     sub = os.path.basename(bdf).split("_")[0]
     ses = os.path.basename(bdf).split("_")[1]
-    probes, dropped = parse_probes(pd.read_csv(evf, sep="\t"))
     base = dict(sub=sub, ses=ses)
-    if not probes:
-        return [dict(base, note=f"no valid probes; dropped {dropped}")]
+    tf = text_file(beh_dir, sub, ses)
+    if tf is None:
+        return [dict(base, note="no text file")]
+    tp, dropped = parse_text(tf)
+    probes, nmatch = align(tp, pd.read_csv(evf, sep="\t"))
+    base["n_matched_128"] = nmatch
+    if not probes or nmatch < 3:
+        return [dict(base, note=f"alignment failed ({nmatch} matches); text probes {len(tp)}")]
     raw = mne.io.read_raw_bdf(bdf, preload=True)
     eeg = [c for c in raw.ch_names[:64]]
     raw.pick(eeg)
@@ -65,7 +128,7 @@ def session(args):
         stop = p["onset"] - SF
         for e in range(9):
             a = stop - (9 - e) * EP
-            if a >= 0:
+            if a >= 0 and a + EP <= x.shape[1]:
                 eps.append(x[:, a:a + EP]); owner.append(j)
     eps, owner = np.array(eps), np.array(owner)
     p2p = (eps.max(axis=2) - eps.min(axis=2)).max(axis=1)
@@ -96,9 +159,9 @@ def session(args):
     return rows
 
 
-def features(bids, out):
+def features(bids, out, beh_dir):
     bdfs = sorted(glob.glob(os.path.join(bids, "sub-*", "ses-*", "eeg", "*_eeg.bdf")))
-    args = [(b, b.replace("_eeg.bdf", "_events.tsv"), 141 + k) for k, b in enumerate(bdfs)]
+    args = [(b, b.replace("_eeg.bdf", "_events.tsv"), 141 + k, beh_dir) for k, b in enumerate(bdfs)]
     with Pool(4) as pool:
         res = pool.map(session, args)
     pd.DataFrame([r for rr in res for r in rr]).to_csv(out, index=False)
@@ -128,6 +191,8 @@ def analyze(feat, out):
     F = pd.read_csv(feat)
     notes = F[F["note"].notna()] if "note" in F else F.iloc[0:0]
     F = F[F["A"].notna()].copy()
+    nps = F.groupby(["sub", "ses"])["A"].transform("size")
+    F = F[nps >= 2].copy()  # within-session z needs at least 2 probes
     cnt = F.groupby("sub").size()
     excl = cnt[cnt < 10].index.tolist()
     F = F[~F["sub"].isin(excl)].copy()
