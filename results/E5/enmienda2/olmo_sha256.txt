@@ -1,2 +1,3 @@
 e11db61e30e32c32c9b050b2d4a2b1415863f50259ed836280887609ffcc826b  olmo-sft-Q2_K.gguf
 fd675c7686ce55c7658d9bd89e34ffc9c85fd57369cc6f3eb745c93ad98095f4  olmo-dpo-Q2_K.gguf
+b38e547c282f1a8a7a6fd4cc06a55b1deac63d9bab49e1e04e60fd596a6c5d2c  olmo-final-Q2_K.gguf
