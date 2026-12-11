@@ -1,7 +1,7 @@
-"""E7 enmienda 2: análisis por dominio (GW secuencial + RSA + RSA parcial | referencia, Holm por dominio).
+"""E7 amendment 2: per-domain analysis (sequential GW + RSA + partial RSA | reference, Holm per domain).
 
-Uso: python analyze_dom.py <dir_modelos> --out ../../../results/E7/enmienda2 [--perm 1000 --h 20 --mantel 10000]
-Modelos: <dom>__<modelo>.npy. Referencias: data/<dom>__ref_*.npy. Reanudable (gw.csv y null_*.npy).
+Usage: python analyze_dom.py <models_dir> --out ../../../results/E7/enmienda2 [--perm 1000 --h 20 --mantel 10000]
+Models: <dom>__<model>.npy. References: data/<dom>__ref_*.npy. Resumable (gw.csv and null_*.npy).
 """
 import argparse, os, sys, glob, csv, warnings, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -46,7 +46,7 @@ def main():
                 Href, D = H0, H1
             else:
                 Href = H
-            # RSA y parciales
+            # RSA and partials
             r, p = mantel(Href, D, [], a.mantel, rng)
             rsa_rows.append(dict(dominio=dom, matriz=name, control='ninguno', rsa=round(r, 4), p_mantel=round(p, 5)))
             if not name.startswith('ref_') and name != 'techo_mitades':
@@ -69,7 +69,7 @@ def main():
             print(gw_rows[-1], flush=True)
             with open(gw_path, 'w', newline='') as f:
                 w = csv.DictWriter(f, fieldnames=gw_rows[0].keys()); w.writeheader(); w.writerows(gw_rows)
-    # Holm por dominio sobre modelos (no referencias ni techo)
+    # Holm per domain over models (not references or ceiling)
     for dom in {r['dominio'] for r in gw_rows}:
         ms = [r for r in gw_rows if r['dominio'] == dom and not r['matriz'].startswith('ref_') and r['matriz'] != 'techo_mitades']
         if ms:

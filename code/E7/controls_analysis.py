@@ -1,7 +1,7 @@
-"""E7 enmienda 1: RSA parcial (Mantel) + bootstrap por colores + GW con nulo secuencial (Besag-Clifford).
+"""E7 amendment 1: partial RSA (Mantel) + bootstrap over colours + GW with sequential null (Besag-Clifford).
 
-Uso: python controls_analysis.py --out ../../results/E7/enmienda1 [--perm 1000 --h 20 --mantel 10000 --boot 1000] [--skip-gw]
-Lee data/humano.npy, data/colores.txt, results/E7/controls/*.npy y Qwen 3B/7B instruct.
+Usage: python controls_analysis.py --out ../../results/E7/enmienda1 [--perm 1000 --h 20 --mantel 10000 --boot 1000] [--skip-gw]
+Reads data/humano.npy, data/colores.txt, results/E7/controls/*.npy and Qwen 3B/7B instruct.
 """
 import argparse, os, glob, csv, warnings, numpy as np
 from scipy.stats import rankdata
@@ -65,8 +65,8 @@ def _null_one(args):
 
 
 def gw_sequential(H, D, t1, nmax, h, seed, workers, ckpt=None):
-    """Besag-Clifford: para al llegar a h excedencias; si no, (1+h)/(1+nmax).
-    ckpt: fichero .npy con los valores nulos ya calculados (reanudable tras reinicios)."""
+    """Besag-Clifford: stops on reaching h exceedances; otherwise (1+h)/(1+nmax).
+    ckpt: .npy file with the null values already computed (resumable after restarts)."""
     null = list(np.load(ckpt)) if ckpt and os.path.exists(ckpt) else []
     exc, k = sum(x >= t1 for x in null), len(null)
     with ProcessPoolExecutor(workers) as ex:
@@ -102,7 +102,7 @@ def main():
     G, W = M['ling__glove'], M['ling__word2vec']
     rng = np.random.default_rng(7)
 
-    # 1) RSA y RSA parcial
+    # 1) RSA and partial RSA
     rows = []
     for name, D in ({} if a.skip_rsa else M).items():
         sets = {'': [], '|LAB': [LAB]}
@@ -121,7 +121,7 @@ def main():
         with open(os.path.join(a.out, 'rsa_parcial.csv'), 'w', newline='') as f:
             w = csv.DictWriter(f, fieldnames=rows[0].keys()); w.writeheader(); w.writerows(rows)
 
-    # R3: CLIP - DINOv2 en RSA parcial | LAB, bootstrap pareado
+    # R3: CLIP - DINOv2 in partial RSA | LAB, paired bootstrap
     with open(os.path.join(a.out, 'r3_clip_vs_dino.txt'), 'a' if a.skip_rsa else 'w') as f:
         for d in (() if a.skip_rsa else ('vis__dinov2s', 'vis__dinov2b')):
             diffs = []
@@ -134,7 +134,7 @@ def main():
 
     if a.skip_gw:
         return
-    # 2) GW con nulo secuencial
+    # 2) GW with sequential null
     gw_path = os.path.join(a.out, 'gw_1000.csv')
     gw_rows = list(csv.DictReader(open(gw_path))) if os.path.exists(gw_path) else []
     done = {r['model'] for r in gw_rows}

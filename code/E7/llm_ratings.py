@@ -1,12 +1,12 @@
-"""Disimilitudes de color por pares desde un LLM de texto (pesos abiertos, CPU o GPU).
+"""Pairwise colour dissimilarities from a text LLM (open weights, CPU or GPU).
 
-Prompt adaptado de Kawakita et al. 2024 (escala 0-7, códigos hex). En vez de muestrear,
-se lee la distribución del siguiente token sobre los dígitos 0-7 y se toma el valor
-esperado: determinista (equivale a T=0 con resolución continua). Se promedian los dos
-órdenes (a,b) y (b,a).
-Uso: python llm_ratings.py MODELO colores.txt salida.npy [--chat] [--one-order]
-Variables: E7_THREADS (4), E7_DTYPE (bfloat16). El prefijo común del prompt se
-calcula una vez y su caché KV se reutiliza (3-4x más rápido en CPU).
+Prompt adapted from Kawakita et al. 2024 (0-7 scale, hex codes). Instead of sampling,
+the next-token distribution over the digits 0-7 is read and the expected value
+is taken: deterministic (equivalent to T=0 with continuous resolution). The two
+orders (a,b) and (b,a) are averaged.
+Usage: python llm_ratings.py MODEL colores.txt output.npy [--chat] [--one-order]
+Variables: E7_THREADS (4), E7_DTYPE (bfloat16). The common prefix of the prompt is
+computed once and its KV cache is reused (3-4x faster on CPU).
 """
 import os, sys, itertools, numpy as np, torch
 torch.set_num_threads(int(os.environ.get('E7_THREADS', '4')))
@@ -41,12 +41,12 @@ def main(model_id, colors_path, out, chat=False, bs=16, one_order=False):
 
     n = len(hexes)
     pairs = [(i, j) for i, j in itertools.permutations(range(n), 2)]
-    if one_order:  # solo (a,b) con a<b: mitad de coste, para modelos grandes en CPU
+    if one_order:  # only (a,b) with a<b: half the cost, for large models on CPU
         pairs = [(i, j) for i, j in pairs if i < j]
     toks = [tok(fmt(hexes[i], hexes[j]), add_special_tokens=False)['input_ids'] for i, j in pairs]
     if not chat and tok.bos_token_id is not None and tok('a')['input_ids'][0] == tok.bos_token_id:
         toks = [[tok.bos_token_id] + t for t in toks]
-    # prefijo de tokens común a todos los prompts: se calcula una vez y se reutiliza su caché KV
+    # token prefix common to all prompts: computed once and its KV cache reused
     L = min(len(t) for t in toks) - 1
     for t in toks:
         while L > 0 and t[:L] != toks[0][:L]:
@@ -77,7 +77,7 @@ def main(model_id, colors_path, out, chat=False, bs=16, one_order=False):
         last = torch.tensor([len(x) - 1 for x in suf])
         logits = lo[torch.arange(len(suf)), last].float()
         lp = torch.log_softmax(logits, -1)
-        # suma de probabilidad de "d" y " d" por dígito, renormalizada sobre 0-7
+        # sum of the probability of "d" and " d" per digit, renormalised over 0-7
         pr = torch.stack([lp[:, a].exp() + (lp[:, b].exp() if b != a else 0) for a, b in digit_ids], -1)
         pr = pr / pr.sum(-1, keepdim=True)
         ev = (pr * torch.arange(8.)).sum(-1).numpy()

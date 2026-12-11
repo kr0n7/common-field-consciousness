@@ -1,5 +1,5 @@
-"""Análisis preregistrado E10: sigmoide vs lineal (ΔAIC), umbral vs N.
-Uso: python analyze.py results/E10/raw_*.csv --out results/E10
+"""Preregistered E10 analysis: sigmoid vs linear (ΔAIC), threshold vs N.
+Usage: python analyze.py results/E10/raw_*.csv --out results/E10
 """
 import argparse, glob, json, os
 import numpy as np
@@ -72,7 +72,7 @@ def main():
     res = pd.DataFrame(rows)[["model", "cond", "N", "n", "dAIC", "sharp", "x0", "x0_lo", "x0_hi", "w", "lo", "hi", "amp", "slope_lin", "boot_ok"]]
     os.makedirs(a.out, exist_ok=True)
     res.to_csv(os.path.join(a.out, f"fits_{a.metric}.csv"), index=False)
-    # H10b: pendiente del umbral frente a log2 N en pizarra limitada (solo celdas con sigmoide nítida)
+    # H10b: slope of the threshold against log2 N with limited board (only cells with a sharp sigmoid)
     h2 = {}
     for m, g in res[(res.cond == "limited") & res.sharp].groupby("model"):
         if len(g) >= 2:

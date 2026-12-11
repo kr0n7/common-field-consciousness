@@ -1,21 +1,21 @@
-# E4 · Condición humana (diseñada, no ejecutada)
+# E4 · Human condition (designed, not run)
 
-## Objetivo
-Medir la coincidencia por par entre humanos en la misma batería que los modelos (`tasks.py`), con y sin objetivo de coordinación. Es la referencia de H2 (copias idénticas > modelos distintos > humanos) y la base para "modelo → humano".
+## Goal
+Measure per-pair agreement between humans on the same battery as the models (`tasks.py`), with and without a coordination goal. It is the reference for H2 (identical copies > different models > humans) and the basis for "model → human".
 
-## Diseño
-- Entre sujetos: cada participante cae al azar en **solo** (`HUMAN_SOLO`) o **coord** (`HUMAN_COORD`, ver `prompts.py`) y responde los 12 ítems en orden aleatorio.
-- Formulario anónimo (Google Forms, Tally o similar). Sin nombre, correo, IP ni datos demográficos identificables. Solo: idioma de respuesta y franja de edad (18-29, 30-49, 50+), opcionales.
-- Traducción al español de los 12 ítems, fijada antes de recoger datos; la versión inglesa se usa con hablantes de inglés. Se analizan por separado y juntos.
-- Ítems `nycplace` y `nyctime`: se mantienen por comparabilidad con Schelling (1960) y Mehta, Starmer y Sugden (1994, AER 84:658-673). Se añade una variante local si el grupo no conoce Nueva York (no entra en el análisis primario).
+## Design
+- Between subjects: each participant is randomly assigned to **solo** (`HUMAN_SOLO`) or **coord** (`HUMAN_COORD`, see `prompts.py`) and answers the 12 items in random order.
+- Anonymous form (Google Forms, Tally or similar). No name, email, IP or identifiable demographic data. Only: answer language and age band (18-29, 30-49, 50+), optional.
+- Spanish translation of the 12 items, fixed before collecting data; the English version is used with English speakers. They are analysed separately and together.
+- Items `nycplace` and `nyctime`: kept for comparability with Schelling (1960) and Mehta, Starmer and Sugden (1994, AER 84:658-673). A local variant is added if the group does not know New York (it does not enter the primary analysis).
 
-## Muestra
-- N = 120 (60 solo, 60 coord). Simulación (distribución con P_same≈0,23): SE de P_same por ítem ≈0,034 con n=60 (≈0,041 con n=40); media de 12 ítems ≈0,010. Diferencia detectable entre brazos ≈0,04 (potencia 0,8, α=0,05), suponiendo ítems independientes. Recalcular con un piloto de 10.
-- Exclusión preregistrada: respuestas no normalizables en >3 ítems.
+## Sample
+- N = 120 (60 solo, 60 coord). Simulation (distribution with P_same≈0.23): SE of P_same per item ≈0.034 with n=60 (≈0.041 with n=40); mean of 12 items ≈0.010. Detectable difference between arms ≈0.04 (power 0.8, α=0.05), assuming independent items. Recompute with a pilot of 10.
+- Preregistered exclusion: non-normalisable answers in >3 items.
 
-## Datos
-- CSV en `results/E4/human/` con columnas `participante,item,cond,respuesta` (`participante` = número secuencial, `cond` ∈ {solo, coord}).
-- `analyze.py` los lee automáticamente y calcula: P_same humano coord, P_same humano solo, y P_cross modelo(`coord_human`) × humano(coord).
+## Data
+- CSV in `results/E4/human/` with columns `participante,item,cond,respuesta` (`participante` = sequential number, `cond` ∈ {solo, coord}).
+- `analyze.py` reads them automatically and computes: human P_same coord, human P_same solo, and P_cross model(`coord_human`) × human(coord).
 
-## Consentimiento
-Texto breve al inicio: juego de coordinación anónimo, uso científico abierto (CC-BY-4.0), sin datos identificables, abandono libre.
+## Consent
+Short text at the start: anonymous coordination game, open scientific use (CC-BY-4.0), no identifiable data, free to drop out.

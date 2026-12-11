@@ -1,14 +1,14 @@
-"""Ejecuta E4. Escribe una línea JSONL por llamada en results/E4/raw/.
+"""Runs E4. Writes one JSONL line per call to results/E4/raw/.
 
 Backends:
-  anthropic  -> requiere ANTHROPIC_API_KEY
-  openai     -> cualquier API compatible (OpenAI, Ollama, llama.cpp server, vLLM).
-                OPENAI_BASE_URL (p. ej. http://localhost:11434/v1) y OPENAI_API_KEY (opcional en local)
-  ollama     -> API nativa de Ollama (OLLAMA_HOST); semilla por llamada = reproducible
-  mock       -> solo para probar el pipeline; sus datos NO son resultados.
+  anthropic  -> requires ANTHROPIC_API_KEY
+  openai     -> any compatible API (OpenAI, Ollama, llama.cpp server, vLLM).
+                OPENAI_BASE_URL (e.g. http://localhost:11434/v1) and OPENAI_API_KEY (optional locally)
+  ollama     -> native Ollama API (OLLAMA_HOST); seed per call = reproducible
+  mock       -> only to test the pipeline; its data are NOT results.
 
-Uso: python run.py --config config.json [--dry-run] [--out f.jsonl]
-Con --out existente reanuda: salta las llamadas ya escritas (clave modelo/ítem/cond/compañero/T/réplica).
+Usage: python run.py --config config.json [--dry-run] [--out f.jsonl]
+With an existing --out it resumes: skips calls already written (key model/item/cond/partner/T/replicate).
 """
 import argparse, json, os, random, time, datetime, pathlib, urllib.request
 from tasks import ITEMS
@@ -31,7 +31,7 @@ def call_openai(model, prompt, temperature):
     return j["choices"][0]["message"]["content"], j.get("model", model)
 
 def call_ollama(model, prompt, temperature, seed=None):
-    """API nativa de Ollama (OLLAMA_HOST, por defecto http://localhost:11434). Sin historial: cada llamada es independiente."""
+    """Native Ollama API (OLLAMA_HOST, default http://localhost:11434). No history: each call is independent."""
     base = os.environ.get("OLLAMA_HOST", "http://localhost:11434").rstrip("/")
     if not base.startswith("http"): base = "http://" + base
     opts = {"temperature": temperature, "num_predict": 16}
@@ -49,7 +49,7 @@ def call_mock(model, prompt, temperature):
 BACKENDS = {"anthropic": call_anthropic, "openai": call_openai, "ollama": call_ollama, "mock": call_mock}
 
 def plan(cfg):
-    """Lista de llamadas: (modelo, item, condición, etiqueta, T, réplica)."""
+    """List of calls: (model, item, condition, label, T, replicate)."""
     jobs = []
     names = {m["id"]: m.get("label", m["id"]) for m in cfg["models"]}
     for m in cfg["models"]:
@@ -58,8 +58,8 @@ def plan(cfg):
             for item, _, _ in ITEMS:
                 for cond in ["solo", "coord_self", "coord_human"]:
                     jobs += [(m, item, cond, None, T, r) for r in range(n)]
-                # Etiqueta: cada modelo "coordina con" cada otro modelo nombrado.
-                # Para el mismo modelo real esto es la etiqueta falsa (H3).
+                # Label: each model "coordinates with" each other named model.
+                # For the same real model this is the false label (H3).
                 partners = [names[o["id"]] for o in cfg["models"] if o["id"] != m["id"]] + cfg.get("extra_labels", [])
                 for p in partners:
                     jobs += [(m, item, "coord_label", p, T, r) for r in range(n)]
@@ -74,7 +74,7 @@ def main():
     q = {i: t for i, t, _ in ITEMS}
     out = pathlib.Path(a.out or f"../../results/E4/raw/{cfg['name']}_{datetime.datetime.utcnow():%Y%m%dT%H%M%S}.jsonl")
     out.parent.mkdir(parents=True, exist_ok=True)
-    random.Random(cfg.get("seed", 0)).shuffle(jobs)  # orden aleatorio: sin deriva temporal por condición
+    random.Random(cfg.get("seed", 0)).shuffle(jobs)  # random order: no temporal drift by condition
     key = lambda d: (d["model"], d["item"], d["cond"], d["partner"], d["T"], d["rep"])
     done = set()
     if out.exists():
@@ -86,7 +86,7 @@ def main():
     with open(out, "a") as f:
         for k, (m, item, cond, partner, T, r) in enumerate(todo):
             prompt = FRAMES[cond].format(q=q[item], partner=partner)
-            # semilla por llamada: réplicas independientes y reproducibles (solo backends que la aceptan)
+            # seed per call: independent and reproducible replicates (only backends that accept it)
             seed = random.Random(f"{cfg.get('seed', 0)}|{m['id']}|{item}|{cond}|{partner}|{T}|{r}").randrange(2**31)
             for attempt in range(5):
                 try:

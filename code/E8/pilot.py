@@ -1,15 +1,15 @@
-"""Piloto de E8: fija las 4 preguntas binarias antes de la corrida CHSH.
+"""E8 pilot: fixes the 4 binary questions before the CHSH run.
 
-Regla (fijada antes de ver datos de la corrida):
-  1. Cada par candidato se pregunta `--k` veces a T=1 (semillas distintas, número de ensayo aleatorio).
-  2. Se descartan pares con tasa de respuesta válida < 0,95.
-  3. Se ordenan por |P(+1) - 0,5| (más equilibrado primero) y se toman los 4 primeros
-     -> A0, B0, A1, B1 en ese orden. Empates: orden de la lista.
-  Objetivo: salidas no degeneradas y pocas pérdidas. Ninguna elección de preguntas
-  permite |S| > 2 a sistemas sin canal; el piloto no puede crear el efecto.
+Rule (fixed before seeing data from the run):
+  1. Each candidate pair is asked `--k` times at T=1 (different seeds, random trial number).
+  2. Pairs with a valid-answer rate < 0.95 are discarded.
+  3. They are sorted by |P(+1) - 0.5| (most balanced first) and the first 4 are taken
+     -> A0, B0, A1, B1 in that order. Ties: list order.
+  Goal: non-degenerate outputs and few losses. No choice of questions
+  allows |S| > 2 for systems without a channel; the pilot cannot create the effect.
 
-Uso: OLLAMA_A=http://localhost:11434 python pilot.py --model qwen2.5:1.5b --k 40
-Escribe results/E8/piloto.json y results/E8/preguntas_fijadas.json.
+Usage: OLLAMA_A=http://localhost:11434 python pilot.py --model qwen2.5:1.5b --k 40
+Writes results/E8/piloto.json and results/E8/preguntas_fijadas.json.
 """
 import json
 import os
@@ -51,7 +51,7 @@ def main():
     arg = lambda k, d=None: args[args.index(k) + 1] if k in args else d
     model, k = arg("--model"), int(arg("--k", 40))
     respond = ollama_responder(model, os.environ.get("OLLAMA_A", "http://localhost:11434"), 1.0)
-    rng = np.random.default_rng([20261210, 9])  # separado de las semillas de la corrida
+    rng = np.random.default_rng([20261210, 9])  # separate from the seeds of the run
     rows = []
     for q, plus, minus in CANDIDATES:
         xs = [score(respond(TEMPLATE_EN.format(t=int(rng.integers(10**5, 10**6)), q=q),
@@ -62,7 +62,7 @@ def main():
         rows.append({"q": q, "plus": plus, "minus": minus, "valid": valid, "p_plus": p_plus, "k": k})
         print(f"{valid:.2f} {p_plus:.2f}  {q}", flush=True)
     ok = [r for r in rows if r["valid"] >= 0.95]
-    ok.sort(key=lambda r: abs(r["p_plus"] - 0.5))  # sort estable: empates por orden de lista
+    ok.sort(key=lambda r: abs(r["p_plus"] - 0.5))  # stable sort: ties by list order
     if len(ok) < 4:
         sys.exit("menos de 4 pares válidos: ampliar candidatos")
     keys = ["A0", "B0", "A1", "B1"]

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Análisis E5 (fijado antes de ver los datos principales). Uso: analyze.py pilot|main trials.jsonl"""
+"""E5 analysis (fixed before seeing the main data). Usage: analyze.py pilot|main trials.jsonl"""
 import json, sys
 from collections import defaultdict
 import numpy as np
@@ -20,9 +20,9 @@ def load(p):
 
 
 def pilot(rows):
-    """Regla de elección: máx. aciertos (Yes y nombra el concepto) con coherencia >= 0,8
-    (respuestas que empiezan por Yes/No); empate -> mayor Δlogit medio vs sham; luego menor alfa.
-    Si ningún punto tiene aciertos, máx. Δlogit medio con coherencia >= 0,8."""
+    """Choice rule: max. hits (Yes and names the concept) with coherence >= 0.8
+    (answers starting with Yes/No); tie -> largest mean Δlogit vs sham; then smallest alpha.
+    If no point has hits, max. mean Δlogit with coherence >= 0.8."""
     sham = [r for r in rows if r["cond"] == "sham"]
     s_ly = np.mean([r["logit_yes_no"] for r in sham])
     g = defaultdict(list)
@@ -59,7 +59,7 @@ def main(rows):
     out["random_R_median"] = float(np.median(R))
     out["p_D_gt_R"] = float(wilcoxon(D - R, alternative="greater").pvalue)
     out["H1"] = bool(out["primary_p_D_gt_0"] < 0.05 and out["p_D_gt_R"] < 0.05)
-    # sesgo a sí puro: Δ en preguntas ajenas
+    # pure yes bias: Δ on unrelated questions
     out["ctrlq_delta_inject_median"] = float(np.median([by["ctrlq_inject"][c]["logit_yes_no"] - by["ctrlq_sham"][c]["logit_yes_no"] for c in concepts]))
     out["ctrlq_delta_random_median"] = float(np.median([by["ctrlq_random"][c]["logit_yes_no"] - by["ctrlq_sham"][c]["logit_yes_no"] for c in concepts]))
     rates = {}

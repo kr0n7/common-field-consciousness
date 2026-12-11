@@ -1,15 +1,15 @@
-"""Lector del dataset Enophones (Hernández-Mustieles et al., Data 2024, 9(4):47; CC0).
+"""Reader for the Enophones dataset (Hernández-Mustieles et al., Data 2024, 9(4):47; CC0).
 
-EEG.mat: estructura 1x2 (Recording01 = presencial, Recording02 = online), dentro
-Dyad01-08 y Task01-04, cada hoja con campos EEGLAB (data 4xN en µV, srate 250,
-times UNIX en s, subject P01/P02). La anidación exacta no está documentada, así que
-el lector recorre el árbol y toma como registro cualquier nodo con `data` y `srate`,
-recuperando recording/dyad/task/subject de sus campos o de la ruta.
+EEG.mat: 1x2 structure (Recording01 = in person, Recording02 = online), containing
+Dyad01-08 and Task01-04, each leaf with EEGLAB fields (data 4xN in µV, srate 250,
+times UNIX in s, subject P01/P02). The exact nesting is not documented, so
+the reader walks the tree and takes as a recording any node with `data` and `srate`,
+recovering recording/dyad/task/subject from its fields or from the path.
 
-Orden de canales en los CSV originales: A2, A1, C4, C3. Si el .mat trae chanlocs se
-usan sus etiquetas; si no, se usa ese orden (avisado en el log).
+Channel order in the original CSVs: A2, A1, C4, C3. If the .mat includes chanlocs their
+labels are used; otherwise that order is used (warned in the log).
 
-Uso: python3 -I enophones.py RUTA/EEG.mat   (imprime inventario)
+Usage: python3 -I enophones.py PATH/EEG.mat   (prints inventory)
 """
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ class Rec:
     dyad: str
     task: str
     subject: str
-    data: np.ndarray  # (canales, muestras) µV
+    data: np.ndarray  # (channels, samples) µV
     srate: float
     times: np.ndarray | None
     ch_names: list[str]
@@ -134,7 +134,7 @@ def _walk(obj, tokens, out, srcpath):
     elif isinstance(obj, (list, tuple)) or (isinstance(obj, np.ndarray) and obj.dtype == object):
         seq = list(obj.ravel()) if isinstance(obj, np.ndarray) else list(obj)
         for i, v in enumerate(seq):
-            # elemento i de la estructura 1x2 = Recording0(i+1)
+            # element i of the 1x2 structure = Recording0(i+1)
             top = len(seq) == 2 and not any(t.startswith("Recording") for t in tokens)
             extra = [f"Recording0{i + 1}"] if top else [f"[{i}]"]
             _walk(v, tokens + extra, out, srcpath)

@@ -37,6 +37,7 @@ Roles: human researcher = human interface (embodied experiments, phenomenologica
 - [ ] E9 (synergy in public dyads).
 - [x] E8-B without participants (2026-12-11): human simulation, power, offline client with seals and ingestion ready; amendment 1 (untimed trials). Variant with 3B/7B LLM agents that know the game: 0/20 pacts > 75 %. Missing: question pilot and 25 pairs.
 - [ ] E11 inside E3; E12 optional.
+- [x] E13 (2026-12-11, basal cognition with public *Physarum* data): decrement and recovery replicate with salt; specificity weak; transfer by fusion graded. Preregistered H14 not met because of caffeine and a misspecified contrast. Quantum biology (H15): no public data for a direct test; watched.
 
 ## Phase 4. Synthesis (quarterly)
 - [ ] Update credences with what was learned; write a synthesis note each quarter.

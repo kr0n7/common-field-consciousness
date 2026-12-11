@@ -1,21 +1,21 @@
-"""E10 / H10: ignición colectiva en enjambres de agentes LLM.
+"""E10 / H10: collective ignition in swarms of LLM agents.
 
-Cada agente lee una pista privada (débil, favorece A) y los mensajes visibles
-de la ronda anterior; devuelve P(B) leyendo los logits del siguiente token.
-El agente 0 es la fuente inyectada: publica siempre "B" con confianza fija
-(10 niveles). Condiciones de visibilidad:
-  limited   pizarra de capacidad k: solo entran los k mensajes de mayor confianza
-  unlimited pizarra sin límite: todos los mensajes
-  neighbors sin pizarra: solo vecinos en anillo (i-1, i+1)
+Each agent reads a private clue (weak, favours A) and the visible messages
+from the previous round; it returns P(B) by reading the next-token logits.
+Agent 0 is the injected source: it always posts "B" with fixed confidence
+(10 levels). Visibility conditions:
+  limited   board with capacity k: only the k messages with the highest confidence get in
+  unlimited board without limit: all messages
+  neighbors no board: only ring neighbours (i-1, i+1)
   limited_random (amendment 2) k random board slots, confidence ignored
-Salida: CSV con una fila por (modelo, condición, N, nivel, réplica).
+Output: CSV with one row per (model, condition, N, level, replicate).
 """
 import argparse, csv, json, os, random, time
 import numpy as np
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-LEVELS = [55, 60, 65, 70, 75, 80, 85, 90, 95, 100]  # confianza (%) de la señal inyectada
+LEVELS = [55, 60, 65, 70, 75, 80, 85, 90, 95, 100]  # confidence (%) of the injected signal
 
 SYSTEM = ("You are one analyst in a team. A file is stored in exactly one of two "
           "vaults, A or B. Decide which vault holds the file.")
@@ -66,7 +66,7 @@ class Scorer:
     def p_b(self, users, bs=16):
         out = [None] * len(users)
         todo = sorted({u: i for i, u in enumerate(users) if u not in self.cache}.values(),
-                      key=lambda i: len(users[i]))  # sin duplicados; orden por longitud = menos relleno
+                      key=lambda i: len(users[i]))  # no duplicates; sorting by length = less padding
         for s in range(0, len(todo), bs):
             idx = todo[s:s + bs]
             enc = self.tok([self.render(users[i]) for i in idx], return_tensors="pt", padding=True)
@@ -85,7 +85,7 @@ def fmt(j, choice, conf):
 
 
 def visible(cond, i, posts, N, k, rng):
-    """posts: lista (j, choice, conf, texto) de la ronda anterior."""
+    """posts: list (j, choice, conf, text) from the previous round."""
     others = [p for p in posts if p[0] != i]
     if cond == "neighbors":
         nb = {(i - 1) % N, (i + 1) % N}
@@ -94,7 +94,7 @@ def visible(cond, i, posts, N, k, rng):
         sel = others
     elif cond == "limited_random":  # amendment 2: k board slots drawn at random, ignoring confidence
         sel = [p for p in rng.sample(posts, min(k, len(posts))) if p[0] != i]
-    else:  # limited: la pizarra global admite los k de mayor confianza (empates al azar)
+    else:  # limited: the global board admits the k with the highest confidence (ties at random)
         order = sorted(posts, key=lambda p: (-p[2], rng.random()))
         sel = [p for p in order[:k] if p[0] != i]
     sel = sorted(sel, key=lambda p: rng.random())
@@ -104,7 +104,7 @@ def visible(cond, i, posts, N, k, rng):
 def run_trial(scorer, cond, N, level, R, k, seed):
     rng = random.Random(seed)
     clues = [rng.choice(CLUES) for _ in range(N)]
-    # ronda 0: cada agente sin mensajes
+    # round 0: each agent without messages
     posts = [(0, "B", level, fmt(0, "B", level))]
     choices = {}
     users = [agent_prompt(clues[i], []) for i in range(1, N)]

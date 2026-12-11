@@ -27,11 +27,11 @@ Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 | [02 Marco de trabajo](docs/02-marco-de-trabajo.md) | Niveles de pregunta, evidencia, reglas de método |
 | [03 Resumen inicial](docs/03-resumen-inicial.md) | Estado del campo (dic 2026) |
 | [04 Mapa de teorías](docs/04-mapa-de-teorias.md) | Teorías y evidencia, con fuentes |
-| [05 Experimentos](docs/05-experimentos.md) | Protocolos E1-E12 |
+| [05 Experimentos](docs/05-experimentos.md) | Protocolos E1-E13 |
 | [06 Índice vivo IA y labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, herramientas y papers sobre IA y consciencia |
-| [07 Registro de credencias](docs/07-registro-de-credencias.md) | Hipótesis H1-H13 y su probabilidad |
+| [07 Registro de credencias](docs/07-registro-de-credencias.md) | Hipótesis H1-H15 y su probabilidad |
 | [preregistro/](preregistro/) | Plantilla OSF y borradores de preregistro por experimento |
-| [code/](code/) | Código por experimento (E1, E3.0, E4, E5, E6, E7, E8, E10) |
+| [code/](code/) | Código por experimento (E1, E3.0, E4, E5, E6, E7, E8, E10, E13) |
 | [results/](results/) | Resultados publicados, incluidos nulos |
 
 ## Estado (dic 2026)
@@ -46,6 +46,7 @@ Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 | E8-A | Pipeline validado por simulación; corrida real con dos instancias de Qwen2.5-1.5B: S = −0,38, juego 45 % (límite local 75 %), auditoría limpia. [Resultados](results/E8/README.md) |
 | E8-B (sin participantes aún) | Cliente offline + ingesta con sellos listos; 25 parejas × 400 ensayos da potencia 0,90 para S = 2,1 solo sin lapsos (≥ 1 % de lapsos como derrota → potencia 0; enmienda: ensayos sin límite de tiempo). Agentes LLM que conocen el juego: 0/20 pactos superan el 75 %, 17/20 juegan la peor estrategia (25 %). [Resultados](results/E8/resultado_faseB.md) |
 | E10 | 1.800 ensayos con Qwen2.5-0.5B y SmolLM2-360M: 0/18 celdas con umbral nítido. Nulo a esta escala. Extensión a 3-4B (1.350 ensayos): Qwen2.5-3B cumple H10a (umbral solo con pizarra limitada), Llama-3.2-3B no, Gemma-3-4B falla un control; el umbral está en 95-100 % y sube con N: H10b no apoyada. [Resultados](results/E10/README.md) · [3-4B](results/E10/scale3b/README.md) |
+| E13 | Línea B (cognición basal). Reanálisis preregistrado de datos públicos de habituación de *Physarum*: decremento y recuperación espontánea replican con sal (p < 10⁻⁵⁰ y < 10⁻¹¹); la cafeína no es repelente en tiempo de cruce y el contraste de especificidad preregistrado estaba mal planteado, así que H14 tal como se preregistró no se cumple. La transferencia por fusión es sobre todo gradual con la fracción de habituados. [Resultados](results/E13/README.md) |
 
 ## Cómo contribuir
 Ver [CONTRIBUTING.md](CONTRIBUTING.md). Resumen: todo cambio entra por pull request, con fuente y etiqueta de evidencia; los agentes fusionan y un revisor humano agnóstico revisa a posteriori.

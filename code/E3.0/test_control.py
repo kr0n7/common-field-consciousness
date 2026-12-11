@@ -1,6 +1,6 @@
-"""Control positivo de aec_control.py: inyecta acoplamiento alfa conocido SOLO en C3/C4
-de pseudo-díadas reales de Enophones y comprueba que la AEC parcial lo conserva.
-Uso: python3 test_control.py EEG.mat"""
+"""Positive control for aec_control.py: injects known alpha coupling ONLY into C3/C4
+of real Enophones pseudo-dyads and checks that partial AEC preserves it.
+Usage: python3 test_control.py EEG.mat"""
 import copy
 import sys
 
@@ -20,7 +20,7 @@ for k, (di, dj) in enumerate([("Dyad01", "Dyad02"), ("Dyad03", "Dyad04"), ("Dyad
     n = min(r1.data.shape[1], r2.data.shape[1])
     t = np.arange(n) / r1.srate
     g = np.convolve(rng.standard_normal(n), np.hanning(500), "same")
-    env = np.exp(g / g.std())  # envolvente lenta común (< 1 Hz), muy variable
+    env = np.exp(g / g.std())  # common slow envelope (< 1 Hz), highly variable
     for amp in AMPS:
         a1, a2 = copy.deepcopy(r1), copy.deepcopy(r2)
         for r, ph in ((a1, 0.0), (a2, 1.3)):
