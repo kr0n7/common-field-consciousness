@@ -1,44 +1,44 @@
 ---
-tipo: marco
-proyecto: Consciencia - Campo común
-creado: 2026-12-08
+type: framework
+project: Consciousness - Common field
+created: 2026-12-08
 ---
-# Marco de trabajo
+# Framework
 
-## 1. Separar preguntas (no mezclar niveles)
-| Nivel | Pregunta | Tipo | ¿Decidible hoy? |
+## 1. Separate questions (do not mix levels)
+| Level | Question | Type | Decidable today? |
 |---|---|---|---|
-| Q1 | ¿Qué procesos correlacionan con experiencia en sistemas conocidos? | Empírica | Sí, parcialmente |
-| Q2 | ¿Qué estructura debe tener un sistema para ser consciente? (sustrato-neutral) | Teórica + empírica | Parcial |
-| Q3 | ¿Hay un componente compartido/no local entre mentes? | Empírica (versión fuerte) | Sí, en principio testable |
-| Q4 | ¿Es la conciencia fundamental (panpsiquismo, idealismo)? | Metafísica | No con métodos actuales |
+| Q1 | Which processes correlate with experience in known systems? | Empirical | Yes, partially |
+| Q2 | What structure must a system have to be conscious? (substrate-neutral) | Theoretical + empirical | Partially |
+| Q3 | Is there a shared/non-local component between minds? | Empirical (strong version) | Yes, testable in principle |
+| Q4 | Is consciousness fundamental (panpsychism, idealism)? | Metaphysical | Not with current methods |
 
-Error típico a evitar: usar datos de Q1 para "probar" Q4, o tratar Q4 como si fuese Q3.
+Typical error to avoid: using Q1 data to "prove" Q4, or treating Q4 as if it were Q3.
 
-## 2. Tres versiones de "campo común"
-- **Débil (física):** mentes acopladas por canales conocidos (sincronía cerebral en interacción, inteligencia colectiva, cultura). Evidencia sólida, nada misterioso.
-- **Fuerte (no local):** correlación entre mentes sin canal conocido. Testable. Evidencia actual: insuficiente o negativa (ver [04 Mapa de teorías](04-mapa-de-teorias.md)).
-- **Metafísica:** una sola conciencia de fondo (idealismo analítico, cosmopsiquismo). Coherente, no testable hoy; se evalúa por parsimonia y poder explicativo.
+## 2. Three versions of "common field"
+- **Weak (physical):** minds coupled through known channels (brain synchrony during interaction, collective intelligence, culture). Solid evidence, nothing mysterious.
+- **Strong (non-local):** correlation between minds with no known channel. Testable. Current evidence: insufficient or negative (see [04 Theory map](04-mapa-de-teorias.md)).
+- **Metaphysical:** a single background consciousness (analytic idealism, cosmopsychism). Coherent, not testable today; assessed by parsimony and explanatory power.
 
-## 3. Niveles de evidencia (etiqueta obligatoria en cada afirmación)
-- **A Consenso**: replicado, varias metodologías, aceptado por la mayoría del campo.
-- **B Minoritario serio**: publicado en revistas de referencia, con predicciones testables, sin consenso.
-- **C Especulativo**: coherente, pocas o ninguna predicción contrastada.
-- **D Fallido/desacreditado**: predicciones refutadas, artefactos demostrados o no replicado en estudios grandes preregistrados.
+## 3. Evidence levels (mandatory label on every claim)
+- **A Consensus**: replicated, several methodologies, accepted by most of the field.
+- **B Serious minority view**: published in reference journals, with testable predictions, without consensus.
+- **C Speculative**: coherent, few or no tested predictions.
+- **D Failed/discredited**: refuted predictions, demonstrated artifacts, or not replicated in large preregistered studies.
 
-## 4. Anti-antropocentrismo con control
-- Usar criterios **funcionales y sustrato-neutrales** (indicadores tipo Butlin et al.) en vez de "se parece a un humano".
-- Pero: el informe verbal de un LLM no vale como evidencia por sí solo (está entrenado con textos humanos sobre conciencia). Se exige evidencia mecanística (interpretabilidad) o conductual no entrenable.
-- Considerar formas no humanas: conciencia discreta/por episodios, multi-instancia, sin memoria. La pregunta no es "¿es como nosotros?", sino "¿qué indicadores tiene y cuáles faltan?".
+## 4. Anti-anthropocentrism with control
+- Use **functional and substrate-neutral** criteria (Butlin et al.-style indicators) instead of "it resembles a human".
+- But: an LLM's verbal report is not evidence on its own (it is trained on human texts about consciousness). Mechanistic (interpretability) or non-trainable behavioural evidence is required.
+- Consider non-human forms: discrete/episodic consciousness, multi-instance, without memory. The question is not "is it like us?" but "which indicators does it have and which are missing?".
 
-## 5. Reglas de método (no negociables)
-1. Preregistro en OSF antes de recoger datos: hipótesis, N, análisis, criterio de parada.
-2. Aleatorización por máquina (TRNG o `secrets` de Python), nunca humana.
-3. Ciego: quien juzga no conoce el objetivo; quien prepara no interactúa con quien juzga.
-4. Análisis de potencia antes de empezar. Si no se llega al N, el resultado se declara no concluyente.
-5. Reportar todo, incluido el nulo. Bayes factor además de p.
-6. Controles de "origen común" y "estímulo compartido" siempre que se busque correlación entre mentes.
-7. Con modelos fundacionales (p. ej. UBM): fijar en el preregistro modelo, versión de pesos, capa y métrica primaria. Validar primero en datos públicos. Los embeddings heredan artefactos: controlar movimiento y habla.
+## 5. Method rules (non-negotiable)
+1. OSF preregistration before collecting data: hypotheses, N, analysis, stopping criterion.
+2. Randomisation by machine (TRNG or Python's `secrets`), never by a human.
+3. Blinding: whoever judges does not know the target; whoever prepares does not interact with whoever judges.
+4. Power analysis before starting. If N is not reached, the result is declared inconclusive.
+5. Report everything, including nulls. Bayes factor in addition to p.
+6. "Common origin" and "shared stimulus" controls whenever correlation between minds is sought.
+7. With foundation models (e.g. UBM): fix in the preregistration the model, weight version, layer and primary metric. Validate first on public data. Embeddings inherit artifacts: control for movement and speech.
 
-## 6. Credencias explícitas
-Cada hipótesis lleva una probabilidad subjetiva y se actualiza con un registro fechado en [07 Registro de credencias](07-registro-de-credencias.md). Así la "altura de miras" queda medible y no se convierte en creencia.
+## 6. Explicit credences
+Each hypothesis carries a subjective probability and is updated with a dated log in [07 Credence log](07-registro-de-credencias.md). This keeps "open-mindedness" measurable and stops it turning into belief.
