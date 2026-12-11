@@ -1,11 +1,12 @@
-# Preregistration E15: background-field signatures in global RNG networks (H17)
+# Preregistration E18: background-field signatures in global RNG networks (H20)
 
 Line A (common field, background model). Rationale: [docs/11-background-field.md](../docs/11-background-field.md). Fixed in full before downloading any data used here.
 
+- **Renumbered** from E15/H17 to E18/H20 on 2026-12-11 after a numbering collision with a parallel preregistration (PR #46); content unchanged. SHA-256 of the file as merged in PR #45: `2d947470…3fef`.
 - **Status:** fixed 2026-12-11, before download. SHA-256 of this file published with the results.
 - **Data already seen:** the GCP 1 days used in E1 amendment 1 (event windows and their controls, ~640 days) and GCP 2 event/control windows from E1 amendment 2. Neither analysis computed lagged correlations or any time-of-day/sidereal statistic. The GCP 1 sample below is drawn afresh; days that overlap with amendment 1 are kept (declared).
 
-## 1. Hypotheses (H17: a background field that acts on physical detectors, independent of minds)
+## 1. Hypotheses (H20: a background field that acts on physical detectors, independent of minds)
 - **BG1 (simultaneity, confirmatory, one-sided):** the mean pairwise product of standardized egg outputs at zero lag exceeds its mean at lags 1-300 s.
 - **BG2 (cosmic orientation, confirmatory):** the zero-lag excess (BG1 statistic per UTC hour) is modulated by Greenwich mean sidereal time (harmonics k = 1, 2), beyond solar-time harmonics; anti-sidereal harmonics serve as the artifact control.
 - **BG2-R (replication):** the same sidereal modulation appears in GCP 2 per-second network coherence, with the k = 1 phase within ±3 h of GCP 1's.
@@ -25,7 +26,7 @@ Line A (common field, background model). Rationale: [docs/11-background-field.md
 ## 4. Decision
 - BG1 pass → a zero-lag coupling between distant independent detectors exists; first suspects are common technical sources (shared clock/network/firmware), which must be excluded before any field reading (checks: excess by year and by egg-pair type if identifiable).
 - BG2 and BG2-R pass → sidereal modulation replicated on two networks: candidate background-field signature.
-- BG1 null with its CI → upper bound on any simultaneous background coupling of detectors; H17 down.
+- BG1 null with its CI → upper bound on any simultaneous background coupling of detectors; H20 down.
 
 ## 5. Power
 - Per day ~10⁸ pair-seconds → SE of c per day ≈ 10⁻⁴; over 1,000 days SE of the mean excess ≈ 3 × 10⁻⁶ (in units of correlation). For reference, the GCP formal event effect corresponds to a mean pairwise correlation of ~10⁻⁴ during events; a background effect 30× smaller than that would be detected.

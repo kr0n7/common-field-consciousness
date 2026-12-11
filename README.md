@@ -30,6 +30,7 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | [05 Experiments](docs/05-experimentos.md) | Protocols E1-E14 and E3-P, by line |
 | [06 Living index: AI and labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, tools and papers on AI and consciousness |
 | [10 Analytic idealism](docs/10-analytic-idealism-testability.md) | Parallel line: testable predictions of analytic idealism (E14) |
+| [11 Background field](docs/11-background-field.md) | Local vs background field: predictions and re-reading of Line A |
 | [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H16 and their probability |
 | [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
 | [code/](code/) | Code per experiment (E1, E3.0, E3P, E4, E5, E6, E7, E8, E10, E13, E14) |
@@ -40,6 +41,8 @@ Answer two questions with method, and without unjustified anthropocentrism:
 The project runs two separate lines. They are only combined where a link is justified, and that link is stated explicitly.
 
 ### Line A · Common field (is anything shared between minds beyond known channels?)
+Two models are separated: a *local/additive* field (grows with the number and proximity of minds; E1 events, E3, E3-P, E9, E10) and a *background* field (independent of the number of minds; E18). See [docs/11](docs/11-background-field.md).
+
 | Exp. | Status |
 |---|---|
 | E1 | Amendment 1 on public GCP 1 data: 22 events preregistered before download, 14 valid. Empirical p = 0.16, BF10 = 1.47 (GCP prior), realised power 0.38: inconclusive. GCP 2 not evaluable (no raw data published). [Results](results/E1/README.md) Amendment 2 on GCP 2.0 (~350 devices, per-second network coherence, 10 scheduled events 2024-2026, preregistered before download): p = 0.15, BF10 = 1.67, inconclusive; pooled with GCP 1 (24 events) p = 0.076, BF10 = 2.48, still inconclusive. [GCP 2](results/E1/gcp2/README.md) |
@@ -47,8 +50,9 @@ The project runs two separate lines. They are only combined where a link is just
 | E3-P / E9-P | Public EEG hyperscanning (OpenNeuro ds008322, 10 dyads; ds007822, 11 triads), preregistered before download. **Direct test at rest with separate devices: null** (real − pseudo alpha AEC −0.003, p = 0.93; time-shift excess CI −0.006 to −0.001) with a positive control that works (shared task, p = 0.009). The shared-amplifier dataset shows a small resting coupling that is fixed in advance as non-interpretable (hardware/room). No added synergy at rest. [Results](results/E3P/README.md) |
 | E8-A | Pipeline validated by simulation; real run with two Qwen2.5-1.5B instances: S = −0.38, game 45 % (local bound 75 %), clean audit. [Results](results/E8/README.md) |
 | E8-B (no participants yet) | Offline client + sealed ingestion ready; 25 pairs × 400 trials gives power 0.90 for S = 2.1 only with no lapses (≥ 1 % lapses counted as losses → power 0; amendment: untimed trials). LLM agents that know the game: 0/20 pacts beat 75 %, 17/20 play the worst strategy (25 %). [Results](results/E8/resultado_faseB.md) |
-| E10 | 1,800 trials with Qwen2.5-0.5B and SmolLM2-360M: no sharp threshold in 0/18 cells. Null at this scale. Scale-up to 3-4B (1,350 trials): Qwen2.5-3B meets H10a (threshold only with limited board), Llama-3.2-3B does not, Gemma-3-4B fails a control; threshold sits at 95-100 % and rises with N, so H10b is not supported. [Results](results/E10/README.md) · [3-4B](results/E10/scale3b/README.md) |
+| E10 | 1,800 trials with Qwen2.5-0.5B and SmolLM2-360M: no sharp threshold in 0/18 cells. Null at this scale. Scale-up to 3-4B (1,350 trials): Qwen2.5-3B meets H10a (threshold only with limited board), Llama-3.2-3B does not, Gemma-3-4B fails a control; threshold sits at 95-100 % and rises with N, so H10b is not supported. [Results](results/E10/README.md) · [3-4B](results/E10/scale3b/README.md) Amendment 2 (swarms up to N = 64) stopped: too slow on CPU and it tests the local model; partial data without inference. [Note](results/E10/amendment2/README.md) |
 | E14 | Line A, analytic idealism (filter auxiliary). Open DMT EEG, 34 people: self-transcendence does not track loss of EEG power (ρ 0.10, BF10 0.25) or complexity (ρ −0.03, BF10 0.22); the DMT state shows more non-alpha power, not less. H16 not supported; does not discriminate idealism from physicalism. [Results](results/E14/README.md) Amendment 1 (open meditation EEG, 930 probes): deeper moments show less power (Holm p 5×10⁻⁵), not less complexity; non-discriminating by preregistration. [Amendment 1](results/E14/amendment1/README.md) |
+| E18 | Background-field model, no minds needed. Preregistered before download. Simultaneity between distant GCP 1 eggs (1,000 random days): zero-lag minus lagged correlation −1.4 × 10⁻⁵ (CI entirely below 0): **null**. Sidereal modulation: null in GCP 1 (p 0.42) and GCP 2 (p 0.66). [Results](results/E18/README.md) |
 | E2, E3, E9 (interaction), E11 | Waiting: E2 for the 6-lab multisite Ganzfeld; E3/E9/E11 need own hardware (not planned for now). |
 
 ### Line B · AI and other non-human minds vs human minds (what kind of mind, if any, appears in artificial or basal systems; shared structure between substrates)
