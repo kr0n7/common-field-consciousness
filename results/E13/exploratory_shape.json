@@ -1,0 +1,18 @@
+{
+ "NaCl": {
+  "n_individuals": 157,
+  "dBIC_obs": 143.05620986412143,
+  "null_p5": 25.953071937887646,
+  "null_p95": 201.0093048993185,
+  "p_step": 0.287,
+  "verdict": "undecided"
+ },
+ "Agar": {
+  "n_individuals": 189,
+  "dBIC_obs": 334.4848965580542,
+  "null_p5": 130.25084373307192,
+  "null_p95": 294.9784672551194,
+  "p_step": 0.006,
+  "verdict": "step"
+ }
+}
