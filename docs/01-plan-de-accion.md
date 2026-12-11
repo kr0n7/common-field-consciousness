@@ -27,7 +27,7 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 - [ ] E2 (Ganzfeld casero): requiere ~250 sesiones para tener potencia; decidir si merece la pena tras la fase 1.
 
 ## Fase 3. IA como laboratorio (continuo)
-- [ ] E5: replicar a pequeña escala el test de introspección por inyección de conceptos en un modelo de pesos abiertos.
+- [x] E5: replicar a pequeña escala el test de introspección por inyección de conceptos en un modelo de pesos abiertos. Hecho 2026-12-11 en Gemma3-27B Q3 en CPU: detección explicada por sesgo a "sí" (nulo corregido). Pendiente: barrido fino de α, probe y H2 con OLMo.
 - [ ] Mantener [06 Índice vivo IA y labs](06-indice-vivo-ia-y-labs.md) (revisión mensual).
 
 ## Fase 3b. Hipótesis propias (H7-H13, desde 2026-12-10)
@@ -46,6 +46,6 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 2. Elegir primer experimento: recomiendo E4 (gratis, rápido, enseña la trampa principal).
 3. Hardware para E3: lo decide E3.0-B con un criterio fijado de antemano, no la preferencia.
 4. Hardware por defecto si E3.0-B pasa: 2× Muse S Athena (~900 €) + OpenMuse (lectura cruda, LSL multi-dispositivo). Antes de E3: prueba de sincronía temporal entre diademas.
-5. E5 necesita modelo ≥27B (Gemma3-27B-IT recomendado): GPU alquilada ≥48 GB o cuantización 4-bit. En ≤7B el resultado es nulo de forma consistente. Para E4/E7/E10 el siguiente punto de escala en CPU es Gemma-4-26B-A4B (3,8B activos; ver [06 Índice vivo IA y labs](06-indice-vivo-ia-y-labs.md)).
+5. E5 necesita modelo ≥27B (Gemma3-27B-IT): corre en CPU con GGUF de 3 bits (4 CPU, 15 GB, ~22 s por ensayo). En ≤7B el resultado es nulo de forma consistente. Para E4/E7/E10 el siguiente punto de escala en CPU es Gemma-4-26B-A4B (3,8B activos; ver [06 Índice vivo IA y labs](06-indice-vivo-ia-y-labs.md)).
 6. Vigilar (revisión mensual): resultados Ganzfeld multisitio (6 labs, datos cerrados dic 2026), COGITATE fase 2, INTREPID, GCP 2 de IONS.
 7. Dependencias de E3.0: Python 3.12, `pip install universal-brain`, ~2 GB de datos; corre en CPU o Colab. Pesos CC BY-NC: solo uso no comercial.

@@ -76,6 +76,7 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Métricas separadas:** detección, identificación del concepto (cuidado con confabulaciones tipo "apple", Lederman & Mahowald) y localización de la frase inyectada (hasta 88 % en Llama-8B con inyección temprana).
 - **Variante:** supresión de la dirección de rechazo (abliteration): según Macar et al. sube la detección.
 - **Lectura:** mide acceso funcional a estados internos, no experiencia. Sirve para el criterio "evidencia mecanística, no autoinforme" del marco.
+- **Resultado (2026-12-11, repo `results/E5/`, 0 €):** Gemma3-27B-IT Q3_K_S en CPU (llama.cpp), N = 50 conceptos, 350 ensayos; capa 31 de 62 y α = 8 fijados por piloto con regla previa. "Yes" 17/50 con inyección, 0/50 sham, 2/50 ruido de igual norma (Fisher p < 10⁻⁴). Pero la misma inyección vuelve "Yes" preguntas ajenas cuya respuesta es "No" (41/50; logit Yes−No −16 → +6). Detección corregida por sesgo: p = 0,35 (D vs ruido p = 0,998). **H1 no se apoya.** Identificación 3/50 (dust, boulders, snow); 26/50 respuestas incoherentes. Gaslight: 0/50 falsos "Yes". Reproduce la objeción de Hahami (sesgo global a "sí"). Límites: 3 bits, una sola capa/fuerza, 24 tokens. Siguiente: α 4-6 en capa 31 con más tokens, probe lineal y OLMo-3.1-32B por etapas (H2).
 
 ## E6. Transiciones de conciencia en sueño (opcional, ligado a H5)
 - **Idea:** el inicio del sueño es una pérdida diaria de conciencia y el sueño REM, una vuelta sin conexión con el exterior: un caso natural de conciencia discontinua (H5, Severance/Nora).
