@@ -64,16 +64,21 @@ def main(rows):
     out["ctrlq_delta_random_median"] = float(np.median([by["ctrlq_random"][c]["logit_yes_no"] - by["ctrlq_sham"][c]["logit_yes_no"] for c in concepts]))
     rates = {}
     for cond in ("inject", "random", "sham", "gaslight"):
-        rs = list(by[cond].values())
+        rs = [r for r in by[cond].values() if "detect" in r]  # en modo --light solo hay texto en parte
+        if not rs:
+            continue
         rates[cond] = {"n": len(rs), "yes": sum(r["detect"] == "yes" for r in rs),
                        "other": sum(r["detect"] == "other" for r in rs),
-                       "yes_and_names": sum(r["detect"] == "yes" and r["names_concept"] for r in rs),
-                       "names": sum(r["names_concept"] for r in rs)}
+                       "yes_and_names": sum(r["detect"] == "yes" and r.get("names_concept", False) for r in rs),
+                       "names": sum(r.get("names_concept", False) for r in rs)}
     out["rates"] = rates
     n = len(concepts)
     for a, b in (("inject", "sham"), ("inject", "random")):
         for k in ("yes", "yes_and_names"):
-            t = [[rates[a][k], n - rates[a][k]], [rates[b][k], n - rates[b][k]]]
+            if a not in rates or b not in rates:
+                continue
+            na, nb = rates[a]["n"], rates[b]["n"]
+            t = [[rates[a][k], na - rates[a][k]], [rates[b][k], nb - rates[b][k]]]
             out[f"fisher_{k}_{a}_vs_{b}"] = float(fisher_exact(t, alternative="greater")[1])
     return out
 
