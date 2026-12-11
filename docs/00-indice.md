@@ -1,22 +1,22 @@
 ---
-tipo: indice
-proyecto: Consciencia - Campo común
-estado: activo
-creado: 2026-12-08
-tags: [consciencia, supraconsciencia, ia, proyecto]
+type: index
+project: Consciousness - Common field
+status: active
+created: 2026-12-08
+tags: [consciousness, supraconsciousness, ai, project]
 ---
-# Consciencia: campo común (índice)
+# Consciousness: common field (index)
 
-Pregunta raíz: ¿existe algo compartido entre mentes (campo común / supraconsciencia) más allá de lo que explican comunicación, entorno compartido y origen común? Y en paralelo: ¿qué tipo de mente, si alguna, aparece en sistemas artificiales sin continuidad temporal (caso Nora / Severance)?
+Root question: is there anything shared between minds (common field / supraconsciousness) beyond what communication, shared environment and common origin explain? And in parallel: what kind of mind, if any, appears in artificial systems without temporal continuity (the Nora / Severance case)?
 
-## Notas
-- [01 Plan de acción](01-plan-de-accion.md)
-- [02 Marco de trabajo](02-marco-de-trabajo.md)
-- [03 Resumen inicial](03-resumen-inicial.md)
-- [04 Mapa de teorías](04-mapa-de-teorias.md)
-- [05 Experimentos](05-experimentos.md)
-- [06 Índice vivo IA y labs](06-indice-vivo-ia-y-labs.md)
-- [07 Registro de credencias](07-registro-de-credencias.md)
+## Notes
+- [01 Action plan](01-plan-de-accion.md)
+- [02 Framework](02-marco-de-trabajo.md)
+- [03 Initial summary](03-resumen-inicial.md)
+- [04 Theory map](04-mapa-de-teorias.md)
+- [05 Experiments](05-experimentos.md)
+- [06 Living index: AI and labs](06-indice-vivo-ia-y-labs.md)
+- [07 Credence log](07-registro-de-credencias.md)
 
-## Punto de entrada
-Caso del avatar "Nora" (Nuance Labs, modelo Nuplex): hipótesis de partida de una "conciencia discreta" sin continuidad temporal. No es el tema central, pero sirve de caso de prueba para el marco.
+## Entry point
+The case of the avatar "Nora" (Nuance Labs, Nuplex model): starting hypothesis of a "discrete consciousness" without temporal continuity. It is not the central topic, but it serves as a test case for the framework.

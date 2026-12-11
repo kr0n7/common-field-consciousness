@@ -1,17 +1,19 @@
-# Preregistro OSF: E10 Ignición colectiva en enjambres de agentes (H10)
+# OSF preregistration: E10 Collective ignition in agent swarms (H10)
 
-Basado en [plantilla-osf.md](plantilla-osf.md) y en [docs/05-experimentos.md](../docs/05-experimentos.md).
+> English translation. The original (Spanish) is [es/E10-ignicion-colectiva.md](es/E10-ignicion-colectiva.md). The version used for the run is [E10-ignicion-enjambres.md](E10-ignicion-enjambres.md).
 
-- **Estado:** borrador
+Based on [plantilla-osf.md](plantilla-osf.md) and on [docs/05-experimentos.md](../docs/05-experimentos.md).
 
-## Hipótesis
-- H10a: con pizarra de capacidad limitada, la adopción de una señal inyectada sigue una sigmoide (ΔAIC ≥ 10 frente a lineal).
-- H10b: el umbral baja al crecer N (4, 8, 16).
+- **Status:** draft
 
-## Diseño
-- Fuerza de la señal en 10 niveles; R rondas fijas; controles sin pizarra y pizarra sin límite.
-- ≥2 familias de modelos.
+## Hypotheses
+- H10a: with a limited-capacity board, adoption of an injected signal follows a sigmoid (ΔAIC ≥ 10 against linear).
+- H10b: the threshold drops as N grows (4, 8, 16).
 
-## Análisis
-- Ajuste sigmoide vs lineal por condición; pendiente umbral~N.
-- **POR FIJAR:** modelos, k, R, repeticiones por nivel.
+## Design
+- Signal strength at 10 levels; fixed R rounds; controls with no board and with an unlimited board.
+- ≥2 model families.
+
+## Analysis
+- Sigmoid vs linear fit per condition; threshold~N slope.
+- **TO BE FIXED:** models, k, R, repetitions per level.

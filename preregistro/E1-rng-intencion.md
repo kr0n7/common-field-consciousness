@@ -1,26 +1,28 @@
-# Preregistro OSF: E1 RNG + intención
+# OSF preregistration: E1 RNG + intention
 
-Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md). Campos prefijados desde el protocolo; lo marcado **POR FIJAR** se decide antes de registrar.
+> English translation. The original (Spanish) is [es/E1-rng-intencion.md](es/E1-rng-intencion.md).
 
-- **Estado:** borrador (diseño casero). Sustituido por la [enmienda 1](E1-enmienda1-gcp.md): análisis confirmatorio sobre datos públicos del GCP.
+Based on [plantilla-osf.md](plantilla-osf.md) and on the protocol in [docs/05-experimentos.md](../docs/05-experimentos.md). Fields prefilled from the protocol; anything marked **TO BE FIXED** is decided before registration.
 
-## Hipótesis
-- H1: la intención dirigida desplaza la media de un generador aleatorio físico (alta > baja).
+- **Status:** draft (home-made design). Superseded by [amendment 1](E1-enmienda1-gcp.md): confirmatory analysis on public GCP data.
 
-## Diseño
-- Bloques de 1 min; orden alta / baja / sin intención asignado por máquina y revelado al empezar cada bloque.
-- Control: ejecuciones sin nadie presente, mismo horario.
-- Fuente: TRNG por hardware; RNG del SO como control.
+## Hypotheses
+- H1: directed intention shifts the mean of a physical random generator (high > low).
 
-## Muestreo
-- N en bits: ~6,2 M bits por condición (50,05 % vs 50 %, α=0,05 unilateral, potencia 0,8).
-- Regla de parada: al alcanzar N en bits. **POR FIJAR:** número de sesiones y calendario.
+## Design
+- 1-min blocks; order high / low / no intention assigned by machine and revealed at the start of each block.
+- Control: runs with nobody present, same schedule.
+- Source: hardware TRNG; OS RNG as control.
 
-## Análisis
-- Primario: z acumulado de la diferencia alta-baja (una sola prueba).
-- Bayes factor con prior estrecho centrado en 0. **POR FIJAR:** escala del prior.
-- Efecto mínimo detectable declarado: ~0,0006 en proporción.
-- Prohibido elegir ventanas o eventos a posteriori.
+## Sampling
+- N in bits: ~6.2 M bits per condition (50.05 % vs 50 %, α=0.05 one-sided, power 0.8).
+- Stopping rule: on reaching N in bits. **TO BE FIXED:** number of sessions and schedule.
 
-## Publicación
-- Bits crudos con sello temporal, script y hash del preregistro.
+## Analysis
+- Primary: cumulative z of the high-low difference (a single test).
+- Bayes factor with a narrow prior centred on 0. **TO BE FIXED:** prior scale.
+- Declared minimum detectable effect: ~0.0006 in proportion.
+- Choosing windows or events post hoc is forbidden.
+
+## Publication
+- Raw bits with timestamp, script and hash of the preregistration.

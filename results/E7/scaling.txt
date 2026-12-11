@@ -1,4 +1,4 @@
-base top1: pendiente 0.015 por década, rho escala 0.87 (n=3)
-base rsa: pendiente 0.361 por década, rho escala 1.00 (n=3)
-instruct top1: pendiente 0.061 por década, rho escala 0.60 (n=4)
-instruct rsa: pendiente 0.681 por década, rho escala 1.00 (n=4)
+base top1: slope 0.015 per decade, scale rho 0.87 (n=3)
+base rsa: slope 0.361 per decade, scale rho 1.00 (n=3)
+instruct top1: slope 0.061 per decade, scale rho 0.60 (n=4)
+instruct rsa: slope 0.681 per decade, scale rho 1.00 (n=4)

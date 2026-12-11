@@ -1,46 +1,48 @@
-# Preregistro OSF: E6 Transiciones de conciencia en sueño
+# OSF preregistration: E6 Consciousness transitions in sleep
 
-Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md).
+> English translation. The original (Spanish) is [es/E6-sueno-discontinuidad.md](es/E6-sueno-discontinuidad.md). If the two differ, the Spanish original is the record of what was fixed before data.
 
-- **Estado:** cerrado con datos públicos (2026-12-11). Análisis fijado antes de abrir ningún EEG (commit `ccfd963`). Solo se ha leído la metadata (tablas `Datasets.csv` y `Data records.csv` de DREAM, listado de ficheros de Sleep-EDF).
+Based on [plantilla-osf.md](plantilla-osf.md) and on the protocol in [docs/05-experimentos.md](../docs/05-experimentos.md).
 
-## Hipótesis
-- **H1 (separación de informes):** el EEG de los últimos 24 s antes de un despertar provocado separa "experiencia" de "sin experiencia" (Q1, correlatos).
-- **H2 (bifurcación del inicio del sueño):** la trayectoria hacia el sueño tiene un punto de inflexión antes del inicio puntuado (H2a) y señales de ralentización crítica antes de él (H2b: subida de varianza y autocorrelación).
+- **Status:** closed with public data (2026-12-11). Analysis fixed before opening any EEG (commit `ccfd963`). Only metadata had been read (DREAM tables `Datasets.csv` and `Data records.csv`, Sleep-EDF file listing).
 
-## Datos (existentes, públicos, no analizados antes)
-- **H1, primario:** DREAM (Monash, CC BY 4.0) "Tononi Serial Awakenings" (Siclari et al. 2017; N2; EGI 257 canales; 500 Hz).
-- **H1, réplica:** DREAM "Zhang & Wamsley 2019" (58 canales, 400 Hz; N1, N2, N3, REM, vigilia).
-- **H2:** Sleep-EDF Expanded, sleep-cassette (PhysioNet, espejo oficial AWS `physionet-open`; 153 noches, 78 sujetos; Fpz-Cz y Pz-Oz a 100 Hz; hipnograma R&K de 30 s).
+## Hypotheses
+- **H1 (report separation):** the EEG of the last 24 s before a provoked awakening separates "experience" from "no experience" (Q1, correlates).
+- **H2 (sleep-onset bifurcation):** the trajectory into sleep has an inflection point before scored onset (H2a) and signs of critical slowing before it (H2b: rise in variance and autocorrelation).
 
-## Análisis H1
-- **Etiquetas:** `Experience` = 1, `No experience` = 0. `Without recall` y `Unknown` se excluyen. Etiquetas de la tabla `Data records` de DREAM.
-- **Inclusión:** se usan las grabaciones con ≥ 24 s de EEG antes del final. Si la grabación es más larga, los últimos 24 s.
-- **Preproceso:** filtro 0,5-45 Hz, re-referencia a la media, remuestreo a 250 Hz (Zhang: 200 Hz). Canales con varianza > 5× la mediana se interpolan si hay posiciones; si no, se ponen a cero.
-- **Línea base:** log-potencia (Welch, 4 s) en delta 1-4, theta 4-8, alfa 8-12, sigma 12-16, beta 16-25, gamma 25-40 Hz por canal; estandarizado; regresión logística L2 (C = 1, pesos balanceados).
-- **UBM:** UBM tiny congelado, revisión `ff11aae548ba58e318f041e2aed581ee69f85383`; 3 ventanas de 8 s; media de tokens y de ventanas; regresión logística igual.
-- **Validación:** dejando un sujeto fuera; métrica = exactitud balanceada; p = permutación (1.000) de etiquetas dentro de cada sujeto.
-- **Réplica:** Zhang & Wamsley, solo despertares NREM (N1, N2, N3). Se informa también una referencia que usa solo el estadio.
-- **Criterio H1:** se apoya si UBM **o** línea base dan exactitud balanceada > 0,5 con p < 0,05 en el primario **y** el mismo método replica con p < 0,05. Con un método apoya y el otro no, se informa por método. Si no replica: "no replica".
-- **Secundario (hardware E6):** repetir la línea base con los 4 canales más cercanos a AF7, AF8, TP9 y TP10 (Muse S) por posición 3D.
-- **Secundario (zona caliente posterior, Siclari 2017):** potencia delta media en canales posteriores (y > 0 negativo, z > 0 en coordenadas de cabeza, detrás de Cz): experiencia < sin experiencia; prueba de signo pareada por sujeto.
+## Data (existing, public, not analysed before)
+- **H1, primary:** DREAM (Monash, CC BY 4.0) "Tononi Serial Awakenings" (Siclari et al. 2017; N2; EGI 257 channels; 500 Hz).
+- **H1, replication:** DREAM "Zhang & Wamsley 2019" (58 channels, 400 Hz; N1, N2, N3, REM, wake).
+- **H2:** Sleep-EDF Expanded, sleep-cassette (PhysioNet, official AWS mirror `physionet-open`; 153 nights, 78 subjects; Fpz-Cz and Pz-Oz at 100 Hz; 30 s R&K hypnogram).
 
-## Análisis H2
-- **Inicio del sueño (SO):** primera época (no W, no MT) que abre una racha de ≥ 10 épocas seguidas (5 min) de sueño, tras la hora de apagar luces (`SC-subjects.xls`). Inclusión: ≥ 30 min de registro antes de SO y ≥ 10 min después.
-- **Trayectoria:** Fpz-Cz (primario) y Pz-Oz (secundario), filtro 0,5-30 Hz, ventanas de 5 s. Índice de profundidad = log(potencia 1-8 Hz / potencia 8-30 Hz). Ventana de análisis [-30, +10] min respecto a SO.
-- **H2a (inflexión):** por noche, ajuste lineal en dos tramos (bisagra continua, búsqueda en rejilla de 5 s entre -25 y +5 min) del índice suavizado (media móvil 1 min). t* = bisagra. Estadístico: mediana de t* entre noches (una por sujeto: la primera noche) con IC 95 % bootstrap por sujeto (10.000). **Cumple** si el IC queda entero < 0 (inflexión antes de SO). Referencia externa: Grossman et al. (~4,5 min antes).
-- **H2b (ralentización crítica):** serie del índice sin tendencia (resta de un núcleo gaussiano de 2 min). En ventanas móviles de 3 min: varianza y autocorrelación de retardo 1 (paso 5 s). Kendall τ de cada indicador entre -20 min y t*. Control: la misma cuenta en una ventana de vigilia de igual duración que termina ≥ 40 min antes de SO, solo si es ≥ 90 % W. **Cumple** si τ(pre-SO) > τ(control) con Wilcoxon pareado unilateral p < 0,05 en **ambos** indicadores (Fpz-Cz). Si falta control en una noche, se excluye de H2b.
-- **Capa UBM (H2c, secundaria):** embeddings UBM tiny de ventanas de 8 s con Fpz y Pz (posición del electrodo activo de cada bipolar); sonda logística vigilia vs sueño (épocas puntuadas, ±30 min de SO) con 5 pliegues por sujeto. La probabilidad de sueño de la sonda sustituye al índice y se repite H2a. Se compara t* de la sonda con el del índice espectral.
+## H1 analysis
+- **Labels:** `Experience` = 1, `No experience` = 0. `Without recall` and `Unknown` are excluded. Labels from the DREAM `Data records` table.
+- **Inclusion:** recordings with ≥ 24 s of EEG before the end are used. If the recording is longer, the last 24 s.
+- **Preprocessing:** 0.5-45 Hz filter, average re-reference, resampling to 250 Hz (Zhang: 200 Hz). Channels with variance > 5× the median are interpolated if positions are available; otherwise they are set to zero.
+- **Baseline:** log-power (Welch, 4 s) in delta 1-4, theta 4-8, alpha 8-12, sigma 12-16, beta 16-25, gamma 25-40 Hz per channel; standardised; L2 logistic regression (C = 1, balanced weights).
+- **UBM:** frozen UBM tiny, revision `ff11aae548ba58e318f041e2aed581ee69f85383`; 3 windows of 8 s; mean over tokens and windows; same logistic regression.
+- **Validation:** leave-one-subject-out; metric = balanced accuracy; p = permutation (1,000) of labels within each subject.
+- **Replication:** Zhang & Wamsley, NREM awakenings only (N1, N2, N3). A stage-only reference is also reported.
+- **H1 criterion:** supported if UBM **or** baseline give balanced accuracy > 0.5 with p < 0.05 in the primary **and** the same method replicates with p < 0.05. If one method supports and the other does not, it is reported per method. If it does not replicate: "does not replicate".
+- **Secondary (E6 hardware):** repeat the baseline with the 4 channels closest to AF7, AF8, TP9 and TP10 (Muse S) by 3D position.
+- **Secondary (posterior hot zone, Siclari 2017):** mean delta power in posterior channels (y > 0 negative, z > 0 in head coordinates, behind Cz): experience < no experience; paired sign test per subject.
 
-## Resultados (2026-12-11)
-Detalle: [results/E6](../results/E6/README.md).
-- **H2a CUMPLE:** inflexión mediana −7,1 min antes de SO (IC −9,3 a −5,1; Fpz-Cz; 78 sujetos). Pz-Oz −6,2.
-- **H2b NO CUMPLE:** ni la varianza ni la autocorrelación suben antes de SO frente a vigilia control (p 0,99 y 0,61).
-- **H2c:** sonda UBM vigilia/sueño 0,85; su t* −8,5 min (IC −10,3 a −6,8).
-- **H1 NO APOYADA:** Tononi 0,48 línea base / 0,52 UBM; Zhang 0,54 / 0,52; todo p > 0,3.
+## H2 analysis
+- **Sleep onset (SO):** first epoch (not W, not MT) that opens a run of ≥ 10 consecutive epochs (5 min) of sleep, after lights-off time (`SC-subjects.xls`). Inclusion: ≥ 30 min of recording before SO and ≥ 10 min after.
+- **Trajectory:** Fpz-Cz (primary) and Pz-Oz (secondary), 0.5-30 Hz filter, 5 s windows. Depth index = log(power 1-8 Hz / power 8-30 Hz). Analysis window [-30, +10] min relative to SO.
+- **H2a (inflection):** per night, two-segment linear fit (continuous hinge, 5 s grid search between -25 and +5 min) of the smoothed index (1 min moving average). t* = hinge. Statistic: median of t* across nights (one per subject: the first night) with 95 % subject-level bootstrap CI (10,000). **Met** if the CI lies entirely < 0 (inflection before SO). External reference: Grossman et al. (~4.5 min before).
+- **H2b (critical slowing):** detrended index series (subtraction of a 2 min Gaussian kernel). In 3 min moving windows: variance and lag-1 autocorrelation (5 s step). Kendall τ of each indicator between -20 min and t*. Control: the same computation on a wake window of equal duration ending ≥ 40 min before SO, only if it is ≥ 90 % W. **Met** if τ(pre-SO) > τ(control) with one-sided paired Wilcoxon p < 0.05 in **both** indicators (Fpz-Cz). If a night lacks a control, it is excluded from H2b.
+- **UBM layer (H2c, secondary):** UBM tiny embeddings of 8 s windows with Fpz and Pz (position of the active electrode of each bipolar pair); logistic wake vs sleep probe (scored epochs, ±30 min of SO) with 5 subject-level folds. The probe's sleep probability replaces the index and H2a is repeated. The probe's t* is compared with that of the spectral index.
 
-## Desviaciones (declaradas tras abrir datos)
-- H1: el canal de referencia Cz del EGI es plano; se marca como malo e interpola junto a los de varianza alta (se añadió "varianza < 0,001× mediana").
-- H1: el filtrado y la referencia se aplican al registro entero y luego se recortan los últimos 24 s. UBM recibe el registro entero con las 3 ventanas en los últimos 24 s, porque su paso alto (0,1 Hz, FIR de 33 s) no admite segmentos de 24 s.
-- H1: tipo Muse usa el canal con el mismo nombre si existe (Zhang: AF7, AF8) y, si no, el más cercano en distancia euclídea (Tononi: E46, E10, E91, E216; Zhang: TP7, TP8).
-- H2: análisis exploratorio añadido post hoc (`h2_explora`): posición de t* respecto al primer sueño puntuado. No cuenta para los criterios.
+## Results (2026-12-11)
+Details: [results/E6](../results/E6/README.md).
+- **H2a MET:** median inflection −7.1 min before SO (CI −9.3 to −5.1; Fpz-Cz; 78 subjects). Pz-Oz −6.2.
+- **H2b NOT MET:** neither variance nor autocorrelation rises before SO compared with control wake (p 0.99 and 0.61).
+- **H2c:** UBM wake/sleep probe 0.85; its t* −8.5 min (CI −10.3 to −6.8).
+- **H1 NOT SUPPORTED:** Tononi 0.48 baseline / 0.52 UBM; Zhang 0.54 / 0.52; all p > 0.3.
+
+## Deviations (declared after opening data)
+- H1: the EGI Cz reference channel is flat; it is marked bad and interpolated along with the high-variance channels ("variance < 0.001× median" was added).
+- H1: filtering and referencing are applied to the whole recording and the last 24 s are then cut. UBM receives the whole recording with the 3 windows in the last 24 s, because its high-pass (0.1 Hz, 33 s FIR) does not admit 24 s segments.
+- H1: Muse-like uses the channel with the same name if it exists (Zhang: AF7, AF8) and otherwise the closest by Euclidean distance (Tononi: E46, E10, E91, E216; Zhang: TP7, TP8).
+- H2: exploratory analysis added post hoc (`h2_explora`): position of t* relative to the first scored sleep. It does not count towards the criteria.

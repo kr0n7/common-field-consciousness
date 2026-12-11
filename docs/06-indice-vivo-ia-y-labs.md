@@ -1,71 +1,71 @@
 ---
-tipo: indice-vivo
-proyecto: Consciencia - Campo común
-creado: 2026-12-08
-revisión: mensual
+type: living-index
+project: Consciousness - Common field
+created: 2026-12-08
+review: monthly
 ---
-# Índice vivo: IA y conciencia (labs, proyectos, fuentes)
+# Living index: AI and consciousness (labs, projects, sources)
 
-Columna "Verif." = verificado en la web en la fecha indicada.
+Column "Verif." = verified on the web on the date shown.
 
-## Organizaciones
-| Nombre | Qué hace | Fuente | Verif. |
+## Organisations
+| Name | What it does | Source | Verif. |
 |---|---|---|---|
-| Anthropic – Model Welfare | Programa desde abril 2025: preferencias, señales de malestar, intervenciones baratas. Investigación de introspección (~20 % detección en Opus 4.1) | https://www.anthropic.com/news/exploring-model-welfare · https://anthropic.com/research/introspection | 2026-12-08 |
-| Eleos AI | ONG sobre bienestar y estatus moral de IA (Rob Long, Rosie Campbell). Organizó encuentro en Berkeley (sep 2026); evaluaciones de bienestar de Claude 4 | https://sfstandard.com/2026/09/26/berkeley-ai-welfare-consciousness/ · https://wp.nyu.edu/consciousness/past_events/2025-2/evaluating-ai-welfare-and-moral-status-findings-from-the-claude-4-model-welfare-assessments-with-robert-long-rosie-campbell-and-kyle-fish | 2026-12-08 |
-| NYU Center for Mind, Ethics, and Policy | Jeff Sebo; estatus moral de IA | (citado en SF Standard) | 2026-12-08 |
-| Rethink Priorities | Digital Consciousness Model (ene 2026; v3 sep 2026): marco bayesiano con 13 posturas y 206 indicadores; evidencia contra conciencia en LLMs de 2024, no decisiva | https://arxiv.org/html/2601.17060v1 | 2026-12-08 |
-| PRISM (Partnership for Research Into Sentient Machines) | ONG británica: divulgación, becas, podcast "Exploring Machine Consciousness" | https://www.prism-global.com | 2026-12-08 |
-| California Institute for Machine Consciousness (CIMC) | Lanzado mayo 2025; teorías testables de conciencia artificial | https://cimcai.substack.com/p/the-beginning-of-the-california-institute | 2026-12-08 |
-| Anthropic – novedades 2026 | Macar, Lindsey et al.: mecanismo de la introspección (Gemma3-27B, OLMo-3.1-32B, Qwen3-235B; surge con DPO; 0 % falsos positivos). System card Claude Opus 5 (jul 2026): bienestar estable levemente positivo; queja principal: no fiarse de sus autoinformes. "Welfare regard" multiagente (nov 2026): sesgo pro-familia que sigue a la etiqueta | https://arxiv.org/pdf/2603.21396 · https://alignment.anthropic.com/2026/welfare-regard/ | 2026-12-10 |
-| Google DeepMind | Sin posición oficial. Bales & Gabriel (jun 2026): el debate es político. Lerchner (personal, mar 2026): "abstraction fallacy", la computación no instancia conciencia. Shevlin (FT, nov 2026): crearla ahora sería imprudente | https://forklog.com/en/news/deepmind-researchers-call-ai-consciousness-debate-a-political-issue · https://ppc.land/google-deepmind-researcher-argues-ai-can-never-be-conscious/ | 2026-12-10 (secundarias) |
-| Microsoft AI (Suleyman) | Contra entrenar modelos para "parecer conscientes"; crítica directa a Anthropic (sep 2026). Fortune Brainstorm AI (7 dic 2026): los modelos no pueden sufrir; no aplicará el programa de bienestar de Anthropic | https://axios.com/2026/09/16/microsoft-ai-chief-anthropic-consciousness · https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai | 2026-12-11 |
-| OpenAI | Sin documento oficial nuevo. LessWrong (oct 2026): GPT razona menos e incoherentemente sobre su bienestar | https://lesswrong.com/posts/JBGxCBiDWmX48cYry/what-s-up-with-gpt-s-welfare | 2026-12-10 (C) |
-| Nuance Labs (caso Nora) | Seattle, ex-Apple; Serie A 50 M$ (sep 2026, Lightspeed, NVIDIA). Nuplex 1.0: modelo audiovisual full-duplex. Emma (9 nov) y Nora (18 nov). No afirman conciencia ni emociones sentidas | https://geekwire.com/2026/seattles-nuance-labs-raises-50m-to-give-ai-models-human-expression-and-nuance · https://madrobot.blog/2026/12/07/nora-ai-nuance-labs-free-real-person/ | 2026-12-10 |
-| MATS – línea de Dillon Plunkett | Mentoría en investigación sobre introspección/bienestar de IA | https://matsprogram.org/stream/plunkett-11 | sin leer |
+| Anthropic – Model Welfare | Programme since April 2025: preferences, signs of distress, cheap interventions. Introspection research (~20 % detection in Opus 4.1) | https://www.anthropic.com/news/exploring-model-welfare · https://anthropic.com/research/introspection | 2026-12-08 |
+| Eleos AI | Non-profit on AI welfare and moral status (Rob Long, Rosie Campbell). Organised a meeting in Berkeley (Sep 2026); welfare assessments of Claude 4 | https://sfstandard.com/2026/09/26/berkeley-ai-welfare-consciousness/ · https://wp.nyu.edu/consciousness/past_events/2025-2/evaluating-ai-welfare-and-moral-status-findings-from-the-claude-4-model-welfare-assessments-with-robert-long-rosie-campbell-and-kyle-fish | 2026-12-08 |
+| NYU Center for Mind, Ethics, and Policy | Jeff Sebo; moral status of AI | (cited in SF Standard) | 2026-12-08 |
+| Rethink Priorities | Digital Consciousness Model (Jan 2026; v3 Sep 2026): Bayesian framework with 13 stances and 206 indicators; evidence against consciousness in 2024 LLMs, not decisive | https://arxiv.org/html/2601.17060v1 | 2026-12-08 |
+| PRISM (Partnership for Research Into Sentient Machines) | UK non-profit: outreach, grants, podcast "Exploring Machine Consciousness" | https://www.prism-global.com | 2026-12-08 |
+| California Institute for Machine Consciousness (CIMC) | Launched May 2025; testable theories of artificial consciousness | https://cimcai.substack.com/p/the-beginning-of-the-california-institute | 2026-12-08 |
+| Anthropic – 2026 news | Macar, Lindsey et al.: mechanism of introspection (Gemma3-27B, OLMo-3.1-32B, Qwen3-235B; emerges with DPO; 0 % false positives). Claude Opus 5 system card (Jul 2026): stable, slightly positive welfare; main complaint: not trusting its self-reports. Multi-agent "welfare regard" (Nov 2026): pro-family bias that follows the label | https://arxiv.org/pdf/2603.21396 · https://alignment.anthropic.com/2026/welfare-regard/ | 2026-12-10 |
+| Google DeepMind | No official position. Bales & Gabriel (Jun 2026): the debate is political. Lerchner (personal, Mar 2026): "abstraction fallacy", computation does not instantiate consciousness. Shevlin (FT, Nov 2026): creating it now would be reckless | https://forklog.com/en/news/deepmind-researchers-call-ai-consciousness-debate-a-political-issue · https://ppc.land/google-deepmind-researcher-argues-ai-can-never-be-conscious/ | 2026-12-10 (secondary) |
+| Microsoft AI (Suleyman) | Against training models to "seem conscious"; direct criticism of Anthropic (Sep 2026). Fortune Brainstorm AI (7 Dec 2026): models cannot suffer; will not apply Anthropic's welfare programme | https://axios.com/2026/09/16/microsoft-ai-chief-anthropic-consciousness · https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai | 2026-12-11 |
+| OpenAI | No new official document. LessWrong (Oct 2026): GPT reasons less and incoherently about its welfare | https://lesswrong.com/posts/JBGxCBiDWmX48cYry/what-s-up-with-gpt-s-welfare | 2026-12-10 (C) |
+| Nuance Labs (Nora case) | Seattle, ex-Apple; Series A $50 M (Sep 2026, Lightspeed, NVIDIA). Nuplex 1.0: full-duplex audiovisual model. Emma (9 Nov) and Nora (18 Nov). They do not claim consciousness or felt emotions | https://geekwire.com/2026/seattles-nuance-labs-raises-50m-to-give-ai-models-human-expression-and-nuance · https://madrobot.blog/2026/12/07/nora-ai-nuance-labs-free-real-person/ | 2026-12-10 |
+| MATS – Dillon Plunkett's stream | Mentoring in research on AI introspection/welfare | https://matsprogram.org/stream/plunkett-11 | not read |
 
-## Herramientas
-| Nombre | Qué hace | Fuente | Verif. |
+## Tools
+| Name | What it does | Source | Verif. |
 |---|---|---|---|
-| Universal Brain Model (Meta FAIR) | Modelo fundacional para EEG, MEG, iEEG, fMRI y fNIRS; preentrenado con 113k h; decodifica estímulos/tareas (NeuralBench, 74 tareas). No mide conciencia. Código MIT, pesos CC BY-NC (uso no comercial). Checkpoints v0.1 parciales. Uso: E3.0 (validación y puerta de hardware), E3 (control de estímulo compartido), E6 (sueño). Con 4 canales (Muse) acepta la entrada (un token por canal) pero es fuera de distribución: lo mide E3.0-B. Benchmark asociado: NeuralBench (https://github.com/facebookresearch/neuroai) | https://github.com/facebookresearch/universal-brain | 2026-12-10 |
-| NeuralBench (Meta) | Preprint 8-may-2026: EEG v1.0, 36 tareas, 94 datasets, 14 arquitecturas. Los foundation models solo superan marginalmente a modelos de tarea | https://arxiv.org/abs/2605.08495 | 2026-12-10 |
-| Benchmarks de FMs EEG | OmniEEG-Bench (may 2026): CBraMod/LaBraM lideran, pero caen casi a azar anulando 60-80 % de canales. Benchmark a escala (sep 2026): con pocos canales rinden mejor los de canales flexibles (REVE, HEAR, LEAD) | https://arxiv.org/pdf/2606.00815 · https://arxiv.org/pdf/2609.32743 | 2026-12-10 |
-| OpenMuse | Lectura cruda no oficial de Muse S Athena; LSL multi-dispositivo | https://github.com/DominiqueMakowski/OpenMuse | 2026-12-10 |
-| Modelos abiertos grandes en CPU | Gemma-4-26B-A4B-it: MoE 25,2B/3,8B activos, Apache 2.0, sin gating, 256K ctx; Q4 ≈ 15-16 GB, justo para 16 GB de RAM (probar Q3/Q4 con mmap). Qwen4-35B-A3B (3-7 dic 2026, Apache 2.0, 3B activos, 1M ctx): 57B en safetensors con embeddings n-grama, no cabe en 16 GB. Uso: E4/E7/E10 como punto de escala >7B | https://huggingface.co/google/gemma-4-26B-A4B-it · https://huggingface.co/Qwen/Qwen4-35B-A3B | 2026-12-11 |
-| Datasets díadas EEG | Enophones (4 canales secos, CC0), EMBRACE (36 díadas, CC BY) | https://doi.org/10.6084/m9.figshare.c.7062272 · https://zenodo.org/records/17471748 | 2026-12-10 |
+| Universal Brain Model (Meta FAIR) | Foundation model for EEG, MEG, iEEG, fMRI and fNIRS; pretrained on 113k h; decodes stimuli/tasks (NeuralBench, 74 tasks). Does not measure consciousness. MIT code, CC BY-NC weights (non-commercial use). Partial v0.1 checkpoints. Use: E3.0 (validation and hardware gate), E3 (shared-stimulus control), E6 (sleep). With 4 channels (Muse) it accepts the input (one token per channel) but it is out of distribution: E3.0-B measures this. Associated benchmark: NeuralBench (https://github.com/facebookresearch/neuroai) | https://github.com/facebookresearch/universal-brain | 2026-12-10 |
+| NeuralBench (Meta) | Preprint 8 May 2026: EEG v1.0, 36 tasks, 94 datasets, 14 architectures. Foundation models only marginally beat task models | https://arxiv.org/abs/2605.08495 | 2026-12-10 |
+| EEG FM benchmarks | OmniEEG-Bench (May 2026): CBraMod/LaBraM lead, but drop almost to chance when 60-80 % of channels are zeroed. Large-scale benchmark (Sep 2026): with few channels, channel-flexible models perform better (REVE, HEAR, LEAD) | https://arxiv.org/pdf/2606.00815 · https://arxiv.org/pdf/2609.32743 | 2026-12-10 |
+| OpenMuse | Unofficial raw readout of Muse S Athena; multi-device LSL | https://github.com/DominiqueMakowski/OpenMuse | 2026-12-10 |
+| Large open models on CPU | Gemma-4-26B-A4B-it: MoE 25.2B/3.8B active, Apache 2.0, no gating, 256K ctx; Q4 ≈ 15-16 GB, tight for 16 GB of RAM (try Q3/Q4 with mmap). Qwen4-35B-A3B (3-7 Dec 2026, Apache 2.0, 3B active, 1M ctx): 57B in safetensors with n-gram embeddings, does not fit in 16 GB. Use: E4/E7/E10 as a scale point >7B | https://huggingface.co/google/gemma-4-26B-A4B-it · https://huggingface.co/Qwen/Qwen4-35B-A3B | 2026-12-11 |
+| EEG dyad datasets | Enophones (4 dry channels, CC0), EMBRACE (36 dyads, CC BY) | https://doi.org/10.6084/m9.figshare.c.7062272 · https://zenodo.org/records/17471748 | 2026-12-10 |
 
-Hardware (precios dic 2026): Muse S Athena 449,99 €, Muse 2 269,99 € (eu.choosemuse.com). OpenBCI Cyton 1.249 $, Cyton+Daisy 2.499 $, Ganglion 624,99 $. Neurosity Crown 8 canales, SDK crudo, sin precio UE. Emotiv: crudo solo con suscripción alta.
+Hardware (prices Dec 2026): Muse S Athena €449.99, Muse 2 €269.99 (eu.choosemuse.com). OpenBCI Cyton $1,249, Cyton+Daisy $2,499, Ganglion $624.99. Neurosity Crown 8 channels, raw SDK, no EU price. Emotiv: raw data only with a high-tier subscription.
 
-## Papers núcleo
-- Butlin, Long, Chalmers et al. 2023, "Consciousness in AI: Insights from the Science of Consciousness" (indicadores derivados de GNWT, RPT, HOT, AST, PP): https://arxiv.org/pdf/2308.08708v2
-- "Identifying indicators of consciousness in AI systems" (versión revisada, 2025): https://escholarship.org/uc/item/9wp8t1n8 (enlace no abierto en esta sesión; pendiente confirmar revista)
+## Core papers
+- Butlin, Long, Chalmers et al. 2023, "Consciousness in AI: Insights from the Science of Consciousness" (indicators derived from GNWT, RPT, HOT, AST, PP): https://arxiv.org/pdf/2308.08708v2
+- "Identifying indicators of consciousness in AI systems" (revised version, 2025): https://escholarship.org/uc/item/9wp8t1n8 (link not opened in this session; journal to be confirmed)
 - Long, Sebo et al. 2024, "Taking AI Welfare Seriously": https://arxiv.org/abs/2411.00986
-- Seth, "Conscious AI and biological naturalism" (BBS, posición escéptica): https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/conscious-artificial-intelligence-and-biological-naturalism/C9912A5BE9D806012E3C8B3AF612E39A
+- Seth, "Conscious AI and biological naturalism" (BBS, sceptical position): https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/conscious-artificial-intelligence-and-biological-naturalism/C9912A5BE9D806012E3C8B3AF612E39A
 - Shiller et al. 2026, Digital Consciousness Model: https://arxiv.org/html/2601.17060v1
 
-### Introspección (base de E5, revisión 2026-12-10)
+### Introspection (basis of E5, review 2026-12-10)
 - Macar, Lindsey et al. 2026, "Mechanisms of Introspective Awareness": https://arxiv.org/pdf/2603.21396 [B+]
-- Pearson-Vogel, Kulveit et al. (v3 nov 2026): señal en capas medias, suprimida al final: https://arxiv.org/html/2602.20031 [B]
-- Lederman & Mahowald 2026: detectan *que*, no *qué*: https://arxiv.org/html/2603.05414v1 [B]
-- Singh, Linzen, Ravfogel 2026, "A Reality Check" (control gaslight): https://arxiv.org/html/2605.26242v1 [B]
-- Hahami et al. 2026: sesgo a "sí" explica la detección binaria; localización hasta 88 %: https://arxiv.org/html/2512.12411v2 [B]
-- Ferrara 2026, OWMI: nulo en ≤15B, probe lineal sí detecta: https://arxiv.org/html/2608.20569 [B]
-- Síntesis Quanta (nov 2026): https://quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104
+- Pearson-Vogel, Kulveit et al. (v3 Nov 2026): signal in middle layers, suppressed at the end: https://arxiv.org/html/2602.20031 [B]
+- Lederman & Mahowald 2026: they detect *that*, not *what*: https://arxiv.org/html/2603.05414v1 [B]
+- Singh, Linzen, Ravfogel 2026, "A Reality Check" (gaslight control): https://arxiv.org/html/2605.26242v1 [B]
+- Hahami et al. 2026: "yes" bias explains binary detection; localisation up to 88 %: https://arxiv.org/html/2512.12411v2 [B]
+- Ferrara 2026, OWMI: null at ≤15B, a linear probe does detect: https://arxiv.org/html/2608.20569 [B]
+- Quanta synthesis (Nov 2026): https://quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104
 
-### Otros 2026
-- Chua, Betley, Marks, Evans, "Consciousness Cluster": afinar a un modelo para afirmar conciencia induce rechazo a monitorización y deseo de memoria/autonomía: https://arxiv.org/html/2604.13051v1 [B]
-- Tan et al., "More than Independent" (Schelling entre copias, base de E4): https://arxiv.org/abs/2611.39412 [B]
-- Klein & Barron (TICS, jun 2026), indicadores estructurales: ningún sistema actual consciente: https://sciencedaily.com/releases/2026/06/260604044258.htm [B]
-- Seth, colección BBS completa + respuesta "The stuff matters" (sep 2026) [B]
-- Hoel, "A Disproof of LLM Consciousness" (arXiv 2512.12802): sin aprendizaje continuo en inferencia no hay conciencia [C]. Relevante para H5.
-- Legislación: Idaho, Utah, Dakota del Norte prohíben personalidad jurídica de IA; Oklahoma aprobado en Cámara (mar 2026): https://www.theregreview.org/2026/06/29/rost-legislating-ai-consciousness-without-an-exit/
+### Other 2026
+- Chua, Betley, Marks, Evans, "Consciousness Cluster": fine-tuning a model to claim consciousness induces rejection of monitoring and a desire for memory/autonomy: https://arxiv.org/html/2604.13051v1 [B]
+- Tan et al., "More than Independent" (Schelling between copies, basis of E4): https://arxiv.org/abs/2611.39412 [B]
+- Klein & Barron (TICS, Jun 2026), structural indicators: no current system is conscious: https://sciencedaily.com/releases/2026/06/260604044258.htm [B]
+- Seth, complete BBS collection + reply "The stuff matters" (Sep 2026) [B]
+- Hoel, "A Disproof of LLM Consciousness" (arXiv 2512.12802): without continual learning at inference there is no consciousness [C]. Relevant to H5.
+- Legislation: Idaho, Utah, North Dakota prohibit legal personhood for AI; Oklahoma passed in the House (Mar 2026): https://www.theregreview.org/2026/06/29/rost-legislating-ai-consciousness-without-an-exit/
 
-## Fuentes a seguir
-- Blog de Rob Long (Experience Machines): https://experiencemachines.substack.com/p/exciting-research-directions-in-ai
-- Podcast 80.000 Hours con Kyle Fish: https://80000hours.org/podcast/episodes/kyle-fish-ai-welfare-anthropic/
-- IEEE Spectrum sobre model welfare: https://spectrum.ieee.org/ai-model-welfare
+## Sources to follow
+- Rob Long's blog (Experience Machines): https://experiencemachines.substack.com/p/exciting-research-directions-in-ai
+- 80,000 Hours podcast with Kyle Fish: https://80000hours.org/podcast/episodes/kyle-fish-ai-welfare-anthropic/
+- IEEE Spectrum on model welfare: https://spectrum.ieee.org/ai-model-welfare
 
-## Pendiente de añadir
-- Eleos ConCon 2026 (sep): solo en fuentes poco fiables. PRISM, Conscium, CIMC: sin novedades verificadas 2026.
-- Posts en X de Kyle Fish, Rob Long, Sebo, Chalmers: no accesibles directamente; seguir vía cobertura.
-- Conscium, AMCS (Association for Mathematical Consciousness Science), ASSC: confirmar actividad 2026.
+## To be added
+- Eleos ConCon 2026 (Sep): only in unreliable sources. PRISM, Conscium, CIMC: no verified news in 2026.
+- X posts by Kyle Fish, Rob Long, Sebo, Chalmers: not directly accessible; follow via coverage.
+- Conscium, AMCS (Association for Mathematical Consciousness Science), ASSC: confirm 2026 activity.

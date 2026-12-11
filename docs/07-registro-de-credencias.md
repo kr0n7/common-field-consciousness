@@ -1,41 +1,42 @@
 ---
-tipo: registro
-proyecto: Consciencia - Campo común
-creado: 2026-12-08
+type: log
+project: Consciousness - Common field
+created: 2026-12-08
 ---
-# Registro de credencias
+# Credence log
 
-Cada contribuidor humano rellena sus valores iniciales (0-100 %) antes de leer el resto, en una columna propia o un fichero aparte. Columna IA = propuesta inicial de la interfaz AI, justificada en [03 Resumen inicial](03-resumen-inicial.md).
+Each human contributor fills in their initial values (0-100 %) before reading the rest, in their own column or a separate file. AI column = initial proposal of the AI interface, justified in [03 Initial summary](03-resumen-inicial.md).
 
-| Hipótesis | Humano (inicio) | IA (inicio) | Fecha | Cambio y motivo |
+| Hypothesis | Human (start) | AI (start) | Date | Change and rationale |
 |---|---|---|---|---|
-| H1 Campo común fuerte (correlación entre mentes sin canal) | | 2-5 % | 2026-12-08 | 2026-12-11 E1 enmienda 1 (GCP 1, 14 eventos preregistrados): p 0,16, BF10 1,47, no concluyente. Se mantiene 2-5 % |
-| H2 Campo común débil (acoplamiento por canales conocidos) | | >95 % | 2026-12-08 | |
-| H3 La conciencia es fundamental (panpsiquismo/idealismo) | | 15-30 % (no testable) | 2026-12-08 | |
-| H4 Algún LLM actual tiene alguna forma de experiencia | | 5-20 % | 2026-12-08 | |
-| H5 Puede existir conciencia "discreta" sin continuidad temporal | | 40-60 % (conceptualmente coherente; sin método de prueba) | 2026-12-08 | |
-| H6 LLMs grandes (≥27B) tienen acceso funcional parcial y causal a sus propios estados internos | | 50-65 % | 2026-12-11 | Baja por E5 propio: en Gemma3-27B Q3 la detección se explica entera por sesgo a "sí" (corregida p = 0,35; identificación 6 %). Se mantiene >50 % por Macar 2026 y réplicas en bf16; el nuestro es 3 bits y una sola capa/fuerza |
-| H7 Mentes de sustratos distintos comparten la geometría relacional de cualidades (alineación no supervisada > azar, crece con escala) | | 60-70 % → 65-75 % → 70-80 % → 65-75 % | 2026-12-11 | E7: Qwen2.5 3B/7B instruct alinean > azar (top-1 15 %/5 %, p 0,02); RSA con humanos sube monótona con escala (0 → 0,70). ≤1,5B en azar. Enmienda 1: sobrevive a CIELAB, RGB, red aleatoria y nombres de color (parcial 0,27-0,34); DINOv2 sin lenguaje también (0,36-0,40); CLIP < DINOv2. Enmienda 2 (otros dominios): RSA parcial > 0 en objetos, olores y Morse, nulo en consonantes; GW uno a uno solo en objetos con Qwen 7B (p Holm 0,01); D3 de generalización no se cumple (1 de 4) |
-| H8 Toda correlación sin canal entre mentes cumple \|S\| ≤ 2 (CHSH) | | >99,5 % | 2026-12-10 | Nueva. Equivale a H1 ≤0,5 % en su forma no local fuerte |
-| H9a Sinergia entre cerebros en interacción > pseudo-díadas | | 40-50 % | 2026-12-10 | Nueva |
-| H9b Integración de la díada supera la individual (sujeto de grupo IIT) | | <2 % | 2026-12-10 | Nueva |
-| H10 Enjambres de agentes LLM con pizarra limitada muestran ignición colectiva | | 45-55 % → 40-50 % | 2026-12-10 | E10 con 0,36-0,5B: sin umbral (0/18 celdas); los agentes pequeños no responden a la confianza ajena. Nulo poco informativo a esta escala. 2026-12-11 extensión 3-4B: 1/3 familias cumple H10a (Qwen), umbral mecánico (competición por la pizarra) y sube con N; H10b contradicha. Se mantiene 40-50 % |
-| H11 Acoplamiento EM directo entre cerebros | | <0,1 % | 2026-12-10 | Nueva. Descartada por cálculo de órdenes de magnitud |
-| H12 Conductores exógenos producen sincronía detectable entre cerebros separados en EEG doméstico | | 5-15 % | 2026-12-10 | Nueva. Valor principal: control |
-| H13 Physarum cumple criterios UAL | | 5-10 % (anticipación replica: ~50 %) | 2026-12-10 | Nueva |
+| H1 Strong common field (correlation between minds without a channel) | | 2-5 % | 2026-12-08 | 2026-12-11 E1 amendment 1 (GCP 1, 14 preregistered events): p 0.16, BF10 1.47, inconclusive. Stays at 2-5 % |
+| H2 Weak common field (coupling through known channels) | | >95 % | 2026-12-08 | |
+| H3 Consciousness is fundamental (panpsychism/idealism) | | 15-30 % (not testable) | 2026-12-08 | |
+| H4 Some current LLM has some form of experience | | 5-20 % | 2026-12-08 | |
+| H5 "Discrete" consciousness without temporal continuity can exist | | 40-60 % (conceptually coherent; no method of testing) | 2026-12-08 | |
+| H6 Large LLMs (≥27B) have partial, causal functional access to their own internal states | | 50-65 % | 2026-12-11 | Lowered by our own E5: in Gemma3-27B Q3 detection is fully explained by "yes" bias (corrected p = 0.35; identification 6 %). Kept >50 % because of Macar 2026 and bf16 replications; ours is 3-bit and a single layer/strength |
+| H7 Minds on different substrates share the relational geometry of qualities (unsupervised alignment > chance, grows with scale) | | 60-70 % → 65-75 % → 70-80 % → 65-75 % | 2026-12-11 | E7: Qwen2.5 3B/7B instruct align > chance (top-1 15 %/5 %, p 0.02); RSA with humans rises monotonically with scale (0 → 0.70). ≤1.5B at chance. Amendment 1: survives CIELAB, RGB, random network and colour names (partial 0.27-0.34); language-free DINOv2 too (0.36-0.40); CLIP < DINOv2. Amendment 2 (other domains): partial RSA > 0 in objects, odours and Morse, null in consonants; one-to-one GW only for objects with Qwen 7B (Holm p 0.01); generalisation rule D3 not met (1 of 4) |
+| H8 Every channel-free correlation between minds satisfies \|S\| ≤ 2 (CHSH) | | >99.5 % | 2026-12-10 | New. Equivalent to H1 ≤0.5 % in its strong non-local form |
+| H9a Synergy between interacting brains > pseudo-dyads | | 40-50 % | 2026-12-10 | New |
+| H9b Dyad integration exceeds the individual one (IIT group subject) | | <2 % | 2026-12-10 | New |
+| H10 Swarms of LLM agents with a limited board show collective ignition | | 45-55 % → 40-50 % | 2026-12-10 | E10 with 0.36-0.5B: no threshold (0/18 cells); small agents do not respond to others' confidence. Uninformative null at this scale. 2026-12-11 3-4B extension: 1/3 families meets H10a (Qwen), mechanical threshold (competition for the board) and it rises with N; H10b contradicted. Stays at 40-50 % |
+| H11 Direct EM coupling between brains | | <0.1 % | 2026-12-10 | New. Ruled out by order-of-magnitude calculation |
+| H12 Exogenous drivers produce detectable synchrony between separated brains in home EEG | | 5-15 % | 2026-12-10 | New. Main value: as a control |
+| H13 Physarum meets UAL criteria | | 5-10 % (anticipation replicates: ~50 %) | 2026-12-10 | New |
 
-## Revisión 2026-12-10
-- H1: sin cambio (2-5 %). Ningún positivo nuevo preregistrado; los de 2025-2026 son post hoc. Revisar al publicarse el Ganzfeld multisitio.
-- H2: sin cambio. Añade matiz: más sincronía ≠ mejor interacción.
-- H4: sin cambio (5-20 %). Introspección funcional real pero estrecha; posiciones escépticas reforzadas (Seth BBS, Klein & Barron, Lerchner).
-- H5: sin cambio (40-60 %). El sueño como bifurcación abrupta da un modelo empírico de discontinuidad (E6); Hoel argumenta contra la versión sin aprendizaje continuo.
+## Review 2026-12-10
+- H1: no change (2-5 %). No new preregistered positive; the 2025-2026 ones are post hoc. Review when the multisite Ganzfeld is published.
+- H2: no change. Adds a nuance: more synchrony ≠ better interaction.
+- H4: no change (5-20 %). Functional introspection is real but narrow; sceptical positions reinforced (Seth BBS, Klein & Barron, Lerchner).
+- H5: no change (40-60 %). Sleep as an abrupt bifurcation gives an empirical model of discontinuity (E6); Hoel argues against the version without continual learning.
 
-Nota: las cifras de la IA son juicio propio, no datos. Sirven para tener un punto de partida explícito que se pueda corregir.
-- H8: E8-A (simulación) valida el pipeline; credencia sin cambios hasta E8-B.
-- H1: reformulada con H8. Si E8-B da \|S\| ≤ 2, el campo fuerte solo sobrevive como correlación clásica, explicable por origen común.
-- H1 (vía E4, datos 2026-12-10): sin cambio (2-5 %). La coincidencia entre copias de modelos de 1B es origen común (T=0 = 1) y depende del contexto (la etiqueta del compañero la cambia), no del compañero real.
-- H8 (vía E8-A con LLM real, 2026-12-10): sin cambio (>99,5 %). S = −0,38 con 10.000 ensayos; era el resultado esperado del control.
-- H8 (vía E8-B sin participantes, 2026-12-11): sin cambio (>99,5 %). Agentes con reglas y pacto: 0/20 > 75 %. La fase B humana solo tiene potencia sin lapsos (enmienda 1).
-- H2/H12 (vía E3.0, 2026-12-10): sin cambio. Enophones da AEC real ≫ pseudo solo con análisis exploratorio y explicable por artefacto técnico compartido (canales de oreja correlacionados entre personas, más en reposo y online): ejemplo directo de conductor exógeno (H12) que imita sincronía.
-- H9a (vía E3.0 enmienda 1, 2026-12-10): de 40-50 % a 35-45 %. En Enophones, una vez quitado el artefacto común, la AEC alfa real no supera a las pseudo-díadas en interacción (4 canales secos: poca sensibilidad, sin descartar). H12: sin cambio en la cifra; el artefacto confirma su papel de control.
-- H5 (vía E6, 2026-12-11): sin cambio (40-60 %). La caída en el sueño tiene un punto de giro minutos antes del sueño puntuado, pero sin ralentización crítica y sin firma EEG de "experiencia vs nada" decodificable antes del despertar (Tononi + Zhang, nulo). La discontinuidad existe como transición de estado; su contenido no se ve en el EEG de cuero cabelludo.
+Note: the AI's figures are its own judgement, not data. They provide an explicit starting point that can be corrected.
+- H8: E8-A (simulation) validates the pipeline; credence unchanged until E8-B.
+- H1: reformulated with H8. If E8-B gives \|S\| ≤ 2, the strong field only survives as classical correlation, explainable by common origin.
+- H1 (via E4, data 2026-12-10): no change (2-5 %). Agreement between copies of 1B models is common origin (T=0 = 1) and depends on context (the partner label changes it), not on the real partner.
+- H8 (via E8-A with a real LLM, 2026-12-10): no change (>99.5 %). S = −0.38 with 10,000 trials; it was the expected result of the control.
+- H8 (via E8-B without participants, 2026-12-11): no change (>99.5 %). Agents with rules and a pact: 0/20 > 75 %. The human phase B only has power without lapses (amendment 1).
+- H2/H12 (via E3.0, 2026-12-10): no change. Enophones gives real AEC ≫ pseudo only with exploratory analysis and explainable by a shared technical artifact (ear channels correlated between people, more at rest and online): a direct example of an exogenous driver (H12) mimicking synchrony.
+- H9a (via E3.0 amendment 1, 2026-12-10): from 40-50 % to 35-45 %. In Enophones, once the common artifact is removed, real alpha AEC does not exceed pseudo-dyads during interaction (4 dry channels: low sensitivity, not ruled out). H12: no change in the figure; the artifact confirms its role as a control.
+- H5 (via E6, 2026-12-11): no change (40-60 %). Falling asleep has a turning point minutes before scored sleep, but without critical slowing and without a decodable EEG signature of "experience vs nothing" before waking (Tononi + Zhang, null). The discontinuity exists as a state transition; its content is not visible in scalp EEG.
+- H1/H3 (via Burgos-Salcedo 2026, Zenodo 19984346, 2026-12-11): no change. Theoretical framework without data; one of its pillars (Strømme 2025) is retracted. Its prediction closest to this project (microtubule correlations in paired meditators) cannot be measured with EEG. Nothing to preregister with public data.
