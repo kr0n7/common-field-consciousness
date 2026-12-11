@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# E10, extensión de escala (3-4 B). Mismo diseño que run.sh. ~2 h por modelo en 4 núcleos (bf16).
-# Uso: bash code/E10/run_scale3b.sh [reps]
+# E10, scale extension (3-4 B). Same design as run.sh. ~2 h per model on 4 cores (bf16).
+# Usage: bash code/E10/run_scale3b.sh [reps]
 set -euo pipefail
 export HF_HUB_DISABLE_XET=1
 REPS=${1:-5}

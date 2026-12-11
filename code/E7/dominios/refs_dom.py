@@ -1,6 +1,6 @@
-"""Matrices de referencia por dominio (E7 enmienda 2). Uso: python refs_dom.py [dir_salida=data]
-objetos: GloVe y word2vec de los nombres; olores: Tanimoto Morgan r2 2048 bits;
-consonantes: Hamming de rasgos Miller-Nicely (lugar categórico); morse: Levenshtein entre códigos.
+"""Reference matrices per domain (E7 amendment 2). Usage: python refs_dom.py [output_dir=data]
+objetos (objects): GloVe and word2vec of the names; olores (odours): Morgan r2 2048-bit Tanimoto;
+consonantes (consonants): Hamming over Miller-Nicely features (categorical place); morse: Levenshtein between codes.
 """
 import os, sys, json, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))

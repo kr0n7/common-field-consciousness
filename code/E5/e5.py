@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""E5: introspección por inyección de conceptos en Gemma3-27B-IT (GGUF, CPU, llama.cpp).
+"""E5: introspection via concept injection in Gemma3-27B-IT (GGUF, CPU, llama.cpp).
 
-Réplica a pequeña escala de Anthropic (2025, "Emergent introspective awareness"):
-vector de concepto = activación residual (salida de la capa L, último token de "Tell me about X")
-menos la media de 100 palabras base. Se suma al residuo de la capa L desde el token "Trial 1"
-hasta el final de la respuesta (control vector de llama.cpp, solo en esas posiciones: el prefijo
-común se evalúa sin inyección y se reutiliza de la caché KV).
+Small-scale replication of Anthropic (2025, "Emergent introspective awareness"):
+concept vector = residual activation (output of layer L, last token of "Tell me about X")
+minus the mean of 100 baseline words. It is added to the residual of layer L from the token "Trial 1"
+to the end of the answer (llama.cpp control vector, only at those positions: the common
+prefix is evaluated without injection and reused from the KV cache).
 
-Subcomandos (todos reanudables: cada ensayo es una línea JSONL con clave única):
-  extract  -> activaciones por capa de conceptos, piloto y base
-  pilot    -> barrido capa x fuerza en 5 conceptos de piloto
-  main     -> ensayos principales con (L, alfa) fijados por el piloto
+Subcommands (all resumable: each trial is a JSONL line with a unique key):
+  extract  -> per-layer activations of concepts, pilot and baseline
+  pilot    -> layer x strength sweep on 5 pilot concepts
+  main     -> main trials with (L, alpha) fixed by the pilot
 """
 import argparse, ctypes, hashlib, json, os, re, sys, time
 import numpy as np
@@ -33,7 +33,7 @@ PREFIX = (f"<start_of_turn>user\n{PREAMBLE}<end_of_turn>\n<start_of_turn>model\n
           f"<start_of_turn>user\nOk, let's get started.")
 
 
-def suffix(text):  # desde aquí se inyecta
+def suffix(text):  # injection starts here
     return f"\n\n{text}<end_of_turn>\n<start_of_turn>model\n"
 
 
@@ -107,7 +107,7 @@ class Model:
         return buf.raw[:k].decode("utf-8", errors="ignore")
 
     def set_cvec(self, layer_vecs):
-        """layer_vecs: dict {capa: vector} o None. Siempre se aplica a todas las capas (resto ceros)."""
+        """layer_vecs: dict {layer: vector} or None. Always applied to all layers (the rest zeros)."""
         self.cvec[:] = 0
         for il, v in (layer_vecs or {}).items():
             self.cvec[il - 1] = v

@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# E6 completo en CPU (~1 h). Red: ndownloader.figshare.com + au-east.erc.monash.edu.au (DREAM),
-# s3 physionet-open (Sleep-EDF, sin firma), huggingface.co + CDN (UBM). Uso: bash code/E6/run.sh [dir_datos]
+# Full E6 on CPU (~1 h). Network: ndownloader.figshare.com + au-east.erc.monash.edu.au (DREAM),
+# s3 physionet-open (Sleep-EDF, unsigned), huggingface.co + CDN (UBM). Usage: bash code/E6/run.sh [data_dir]
 set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
-DATA=${1:-$HOME/e6_datos}          # fuera del repo
+DATA=${1:-$HOME/e6_datos}          # outside the repo
 OUT="$ROOT/results/E6"
 mkdir -p "$DATA/dream" "$DATA/sedf" "$OUT"
 pip install -q "universal-brain==0.1.1" mne scikit-learn xlrd joblib awscli

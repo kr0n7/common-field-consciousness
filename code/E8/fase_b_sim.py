@@ -1,13 +1,13 @@
-"""E8-B (humanos) sin participantes: simulación realista, auditoría y análisis de potencia.
+"""E8-B (humans) without participants: realistic simulation, audit and power analysis.
 
-Diseño simulado: P parejas × T ensayos; cada ensayo, ajuste local por lado, respuesta ±1 en una
-ventana fija; si no hay respuesta a tiempo ("lapso") se aplica la política preregistrada:
-  - "derrota": el ensayo cuenta como perdido (x = 0), regla actual del preregistro.
-  - "moneda": el cliente usa una moneda local generada al inicio del ensayo (sigue siendo
-    estrategia local => la cota 3/4 se mantiene) y marca el ensayo como lapso.
-Primario: juego CHSH agregado de todas las parejas, p = P(Bin(N, 3/4) >= victorias).
+Simulated design: P pairs × T trials; each trial, local setting per side, ±1 answer within a
+fixed window; if there is no answer in time ("lapse") the preregistered policy applies:
+  - "derrota" (loss): the trial counts as lost (x = 0), current rule of the preregistration.
+  - "moneda" (coin): the client uses a local coin generated at the start of the trial (still a
+    local strategy => the 3/4 bound holds) and marks the trial as a lapse.
+Primary: CHSH game aggregated over all pairs, p = P(Bin(N, 3/4) >= wins).
 
-Uso: python fase_b_sim.py [--reps 500] [--out ../../results/E8/faseB]
+Usage: python fase_b_sim.py [--reps 500] [--out ../../results/E8/faseB]
 """
 from __future__ import annotations
 
@@ -28,11 +28,11 @@ def p_win_from_S(S):
     return 0.5 + S / 8
 
 
-# ---------------- Generadores de una pareja (T ensayos) ----------------
-# Cada uno devuelve a, b, x, y (x,y en ±1, sin lapsos); los lapsos se aplican después.
+# ---------------- Generators for one pair (T trials) ----------------
+# Each one returns a, b, x, y (x,y in ±1, no lapses); lapses are applied afterwards.
 
 def pair_bias(T, rng):
-    """Humanos sin estrategia: sesgo de respuesta propio por pregunta (Beta), local."""
+    """Humans without a strategy: own response bias per question (Beta), local."""
     a, b = rng.integers(0, 2, T), rng.integers(0, 2, T)
     pa, pb = rng.beta(4, 4, 2), rng.beta(4, 4, 2)
     x = np.where(rng.random(T) < pa[a], 1, -1)
@@ -41,7 +41,7 @@ def pair_bias(T, rng):
 
 
 def pair_alternation(T, rng):
-    """Dependencia secuencial humana: tendencia a alternar respuestas (local, con memoria)."""
+    """Human sequential dependence: tendency to alternate answers (local, with memory)."""
     a, b = rng.integers(0, 2, T), rng.integers(0, 2, T)
     x, y = np.empty(T, int), np.empty(T, int)
     x[0], y[0] = rng.choice([-1, 1], 2)
@@ -52,8 +52,8 @@ def pair_alternation(T, rng):
 
 
 def pair_pact(T, rng, err=0.0):
-    """Pareja que conoce el juego y pacta la estrategia local óptima (siempre +1, 75 %),
-    con errores de ejecución `err` por lado. err=0 es la frontera exacta S = 2."""
+    """Pair that knows the game and agrees on the optimal local strategy (always +1, 75 %),
+    with execution errors `err` per side. err=0 is the exact boundary S = 2."""
     a, b = rng.integers(0, 2, T), rng.integers(0, 2, T)
     x = np.where(rng.random(T) < err, -1, 1)
     y = np.where(rng.random(T) < err, -1, 1)
@@ -61,8 +61,8 @@ def pair_pact(T, rng, err=0.0):
 
 
 def pair_feedback_memory(T, rng):
-    """Con feedback ensayo a ensayo (ambos conocen a, b, x, y previos): rota entre las 4
-    estrategias deterministas óptimas según la historia. Local con memoria: S ≈ 2."""
+    """With trial-by-trial feedback (both know previous a, b, x, y): rotates among the 4
+    optimal deterministic strategies according to the history. Local with memory: S ≈ 2."""
     a, b = rng.integers(0, 2, T), rng.integers(0, 2, T)
     strat = [(lambda i: 1, lambda j: 1), (lambda i: 1 - 2 * i, lambda j: 1),
              (lambda i: 1, lambda j: 1 - 2 * j), (lambda i: -1, lambda j: -1)]
@@ -76,7 +76,7 @@ def pair_feedback_memory(T, rng):
 
 
 def pair_effect(T, rng, S=2.1):
-    """Efecto hipotético: correlaciones tipo Bell de intensidad S, marginales uniformes."""
+    """Hypothetical effect: Bell-type correlations of strength S, uniform marginals."""
     a, b = rng.integers(0, 2, T), rng.integers(0, 2, T)
     th_a, th_b = np.array([0, math.pi / 2]), np.array([math.pi / 4, 3 * math.pi / 4])
     E = (S / TSIRELSON) * np.cos(th_a[a] - th_b[b])
@@ -86,8 +86,8 @@ def pair_effect(T, rng, S=2.1):
 
 
 def pair_leak_call(T, rng, frac=0.3):
-    """Fuga convencional: la pareja se comunica (llamada, mensajes) y B sesga su respuesta
-    hacia el ajuste de A en una fracción de ensayos. Cambia la marginal de B."""
+    """Conventional leak: the pair communicates (call, messages) and B biases its answer
+    towards A's setting in a fraction of trials. It changes B's marginal."""
     a, b, x, y = pair_pact(T, rng, err=0.05)
     leak = rng.random(T) < frac
     y = np.where(leak, np.where(a == 0, 1, -1), y)
@@ -95,26 +95,26 @@ def pair_leak_call(T, rng, frac=0.3):
 
 
 def pair_leak_pr(T, rng, frac=0.3):
-    """Fuga óptima: B conoce a y x a tiempo y juega la caja PR en una fracción de ensayos.
-    Invisible a no-señalización: solo la detectan el diseño (sellos de tiempo) o S > 2√2."""
+    """Optimal leak: B knows a and x in time and plays the PR box in a fraction of trials.
+    Invisible to no-signalling: only design (timestamps) or S > 2√2 detect it."""
     a, b = rng.integers(0, 2, T), rng.integers(0, 2, T)
     x = rng.choice([-1, 1], T)
-    y = x.copy()  # estrategia local base: igual que A (75 %)
+    y = x.copy()  # base local strategy: same as A (75 %)
     leak = rng.random(T) < frac
     y = np.where(leak, x * SIGN[a, b], y)
     return a, b, x, y
 
 
 def apply_lapses(a, b, x, y, rng, L, policy, fatigue=True):
-    """Lapsos con tasa media L (creciente con la sesión si `fatigue`). Independientes del
-    ajuste remoto. Devuelve x, y y máscaras de lapso por lado."""
+    """Lapses with mean rate L (increasing over the session if `fatigue`). Independent of the
+    remote setting. Returns x, y and lapse masks per side."""
     T = len(a)
     ramp = np.linspace(0.5, 1.5, T) if fatigue else np.ones(T)
     la = rng.random(T) < L * ramp
     lb = rng.random(T) < L * ramp
     if policy == "derrota":
         x, y = np.where(la, 0, x), np.where(lb, 0, y)
-    else:  # moneda local, sorteada al inicio del ensayo
+    else:  # local coin, drawn at the start of the trial
         x = np.where(la, rng.choice([-1, 1], T), x)
         y = np.where(lb, rng.choice([-1, 1], T), y)
     return x, y, la, lb
@@ -134,7 +134,7 @@ def study(gen, P, T, rng, L=0.0, policy="moneda", **kw):
 
 
 def lapse_audit(a, b, lapse_a, lapse_b, alpha=0.01):
-    """Lapsos de cada lado no deben depender del ajuste remoto (z de dos proporciones)."""
+    """Each side's lapses must not depend on the remote setting (two-proportion z)."""
     ps = []
     for lap, other in ((lapse_a, b), (lapse_b, a)):
         n0, n1 = (other == 0).sum(), (other == 1).sum()
@@ -145,7 +145,7 @@ def lapse_audit(a, b, lapse_a, lapse_b, alpha=0.01):
     return min(1.0, 2 * min(ps))
 
 
-# ---------------- Potencia analítica (aprox. normal del test binomial) ----------------
+# ---------------- Analytical power (normal approx. of the binomial test) ----------------
 
 def power_analytic(N, p1, p0=0.75, alpha=0.05):
     if N <= 0:
@@ -164,11 +164,11 @@ def n_needed(p1, power=0.8, p0=0.75):
 
 
 def p_eff(S, L, policy, f=1.0):
-    """P(ganar) media: fracción f de parejas con efecto S, resto en la frontera local (3/4)."""
+    """Mean P(win): fraction f of pairs with effect S, the rest at the local boundary (3/4)."""
     pw = f * p_win_from_S(S) + (1 - f) * 0.75
     lapse_win = 0.0 if policy == "derrota" else 0.5
-    q = 1 - (1 - L) ** 2  # ensayo con lapso en algún lado
-    # con moneda: si hay lapso en un lado, la victoria es 1/2 (moneda independiente)
+    q = 1 - (1 - L) ** 2  # trial with a lapse on some side
+    # with coin: if there is a lapse on one side, the win is 1/2 (independent coin)
     return (1 - q) * pw + q * lapse_win
 
 
@@ -177,7 +177,7 @@ def run(reps=500, out=Path("../../results/E8/faseB")):
     rng = np.random.default_rng(SEED)
     res = {"_meta": {"seed": SEED, "reps": reps}}
 
-    # 1) Modelos nulos y fugas con diseño humano realista: P=25 parejas × T=400 ensayos.
+    # 1) Null models and leaks with a realistic human design: P=25 pairs × T=400 trials.
     P, T = 25, 400
     models = {
         "sesgo_individual": (pair_bias, {}, "local"),
@@ -207,7 +207,7 @@ def run(reps=500, out=Path("../../results/E8/faseB")):
                                           "frac_veredicto": ver[top] / reps}
     res["modelos"] = tab
 
-    # 2) Potencia analítica: ensayos totales necesarios (potencia 0,8 y 0,9).
+    # 2) Analytical power: total trials needed (power 0.8 and 0.9).
     grid = {}
     for S in (2.05, 2.1, 2.2, 2.4):
         for f in (1.0, 0.5, 0.2):
@@ -218,7 +218,7 @@ def run(reps=500, out=Path("../../results/E8/faseB")):
                         "p_win": round(p1, 5), "N_0.8": n_needed(p1, 0.8), "N_0.9": n_needed(p1, 0.9)}
     res["N_necesario"] = grid
 
-    # 3) Verificación Monte Carlo de la analítica en el diseño propuesto.
+    # 3) Monte Carlo check of the analytical power in the proposed design.
     mc = {}
     for (S, f, L, pol, P_, T_) in ((2.1, 1.0, 0.0, "moneda", 25, 400), (2.1, 1.0, 0.01, "moneda", 30, 400),
                                     (2.1, 1.0, 0.02, "derrota", 25, 400), (2.2, 0.5, 0.01, "moneda", 25, 400),
@@ -226,7 +226,7 @@ def run(reps=500, out=Path("../../results/E8/faseB")):
         k = 0
         for _ in range(reps):
             gen_kw = {"S": S}
-            # heterogeneidad: fracción f de parejas con efecto, resto en frontera local
+            # heterogeneity: fraction f of pairs with effect, the rest at the local boundary
             cols = []
             for p in range(P_):
                 g, kw = (pair_effect, gen_kw) if rng.random() < f else (pair_pact, {"err": 0.0})

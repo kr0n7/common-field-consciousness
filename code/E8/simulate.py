@@ -1,7 +1,7 @@
-"""E8-A: validación del pipeline CHSH con modelos simulados de verdad conocida.
+"""E8-A: validation of the CHSH pipeline with simulated ground-truth models.
 
-Ejecuta: python simulate.py [--reps R] [--out ../../results/E8]
-Escribe validacion.json y validacion.md. Semilla fija => reproducible.
+Run: python simulate.py [--reps R] [--out ../../results/E8]
+Writes validacion.json and validacion.md. Fixed seed => reproducible.
 """
 from __future__ import annotations
 
@@ -16,8 +16,8 @@ import numpy as np
 from chsh import SIGN, TSIRELSON, analyse, norm_sf
 
 SEED = 20261210
-N_COMBO = 2500  # preregistro: ~2.500 ensayos por combinación
-# Ángulos (rad) que maximizan S con la convención S = E00 - E01 + E10 + E11
+N_COMBO = 2500  # preregistration: ~2,500 trials per combination
+# Angles (rad) that maximise S with the convention S = E00 - E01 + E10 + E11
 TH_A = np.array([0.0, math.pi / 2])
 TH_B = np.array([math.pi / 4, 3 * math.pi / 4])
 
@@ -26,7 +26,7 @@ def settings(n, rng):
     return rng.integers(0, 2, n), rng.integers(0, 2, n)
 
 
-# ---------- Modelos. Cada uno: (n, rng) -> a, b, x, y ----------
+# ---------- Models. Each one: (n, rng) -> a, b, x, y ----------
 
 def m_independent(n, rng):
     a, b = settings(n, rng)
@@ -34,8 +34,8 @@ def m_independent(n, rng):
 
 
 def _lhv(a, b, rng, flip=0.0):
-    """Origen común (variable oculta λ compartida, análogo a pesos compartidos).
-    Modelo de Bell con ángulos óptimos: alcanza exactamente S = 2."""
+    """Common origin (shared hidden variable λ, analogous to shared weights).
+    Bell model with optimal angles: reaches exactly S = 2."""
     lam = rng.uniform(0, 2 * math.pi, len(a))
     x = np.where(np.cos(lam - TH_A[a]) >= 0, 1, -1)
     y = np.where(np.cos(lam - TH_B[b]) >= 0, 1, -1)
@@ -56,8 +56,8 @@ def m_lhv_noisy(n, rng):
 
 
 def m_lhv_memory(n, rng):
-    """Local con memoria: la estrategia del ensayo t depende de los ajustes previos
-    (ambos lados los conocen a posteriori). Ataque típico a tests i.i.d."""
+    """Local with memory: the strategy at trial t depends on previous settings
+    (both sides know them a posteriori). Typical attack on i.i.d. tests."""
     a, b = settings(n, rng)
     x, y = np.empty(n, int), np.empty(n, int)
     strategies = [(lambda i: 1, lambda j: 1), (lambda i: 1 - 2 * i, lambda j: 1),
@@ -71,8 +71,8 @@ def m_lhv_memory(n, rng):
 
 
 def _quantum(a, b, rng, v=1.0):
-    """Control positivo: correlaciones de un par de Bell (E = v·cos Δ), marginales
-    uniformes, sin señalización. Representa el techo físico sin canal."""
+    """Positive control: correlations of a Bell pair (E = v·cos Δ), uniform
+    marginals, no signalling. Represents the physical ceiling without a channel."""
     E = v * np.cos(TH_A[a] - TH_B[b])
     x = rng.choice([-1, 1], len(a))
     y = np.where(rng.random(len(a)) < (1 + E) / 2, x, -x)
@@ -90,8 +90,8 @@ def m_quantum_s21(n, rng):
 
 
 def m_leak_signaling(n, rng):
-    """Fuga ingenua: B ve el ajuste de A y se deja sesgar (como un LLM que lee el
-    prompt del otro). Cambia la marginal de B => detectable por no-señalización."""
+    """Naive leak: B sees A's setting and lets itself be biased (like an LLM that reads the
+    other's prompt). It changes B's marginal => detectable by no-signalling."""
     a, b = settings(n, rng)
     x, y = _lhv(a, b, rng)
     leak = rng.random(n) < 0.25
@@ -100,8 +100,8 @@ def m_leak_signaling(n, rng):
 
 
 def m_leak_prbox(n, rng):
-    """Fuga óptima: B ve a y x y juega la caja PR una fracción q. Marginales
-    intactas: el test de no-señalización NO la ve; solo S (q=1 => S=4)."""
+    """Optimal leak: B sees a and x and plays the PR box a fraction q. Marginals
+    intact: the no-signalling test does NOT see it; only S does (q=1 => S=4)."""
     a, b = settings(n, rng)
     x, y = _lhv(a, b, rng)
     leak = rng.random(n) < 0.5
@@ -110,7 +110,7 @@ def m_leak_prbox(n, rng):
 
 
 def m_leak_outcome(n, rng):
-    """B ve solo la respuesta x de A (no su ajuste): sigue siendo local, S <= 2."""
+    """B sees only A's answer x (not its setting): still local, S <= 2."""
     a, b = settings(n, rng)
     x = rng.choice([-1, 1], n)
     y = np.where(b == 0, x, -x)
@@ -118,15 +118,15 @@ def m_leak_outcome(n, rng):
 
 
 def m_rng_biased(n, rng):
-    """Ajustes no independientes (mismo RNG/semilla para ambos lados, sesgo)."""
+    """Non-independent settings (same RNG/seed for both sides, bias)."""
     a = (rng.random(n) < 0.55).astype(int)
     b = np.where(rng.random(n) < 0.6, a, 1 - a)
     return (a, b, *_lhv(a, b, rng))
 
 
 def m_superdeterminism(n, rng):
-    """La fuente conoce los ajustes antes de generarse (ajustes uniformes e
-    independientes en apariencia). Inapreciable en estadística; solo lo evita el diseño."""
+    """The source knows the settings before being generated (settings uniform and
+    apparently independent). Invisible to statistics; only design prevents it."""
     a, b = settings(n, rng)
     x, y = _lhv(a, b, rng)
     y = np.where(rng.random(n) < 0.3, x * SIGN[a, b], y)
@@ -134,7 +134,7 @@ def m_superdeterminism(n, rng):
 
 
 def m_postselection(n, rng):
-    """Local, pero se descartan ensayos desfavorables (marcados como perdidos)."""
+    """Local, but unfavourable trials are discarded (marked as lost)."""
     a, b = settings(n, rng)
     x, y = _lhv(a, b, rng)
     drop = (x * y != SIGN[a, b]) & (rng.random(n) < 0.3)
@@ -142,7 +142,7 @@ def m_postselection(n, rng):
 
 
 def m_postselection_silent(n, rng):
-    """Igual, pero los ensayos descartados desaparecen del fichero."""
+    """Same, but the discarded trials disappear from the file."""
     a, b = settings(n, rng)
     x, y = _lhv(a, b, rng)
     keep = ~((x * y != SIGN[a, b]) & (rng.random(n) < 0.3))
@@ -150,7 +150,7 @@ def m_postselection_silent(n, rng):
 
 
 MODELS = {
-    # nombre: (función, S teórico, ¿debe dar S>2?, flag esperado o None)
+    # name: (function, theoretical S, must it give S>2?, expected flag or None)
     "independiente": (m_independent, 0.0, False, None),
     "local_origen_comun": (m_lhv, 2.0, False, None),
     "local_ruido10": (m_lhv_noisy, 2.0 * 0.8 ** 2, False, None),
@@ -198,8 +198,8 @@ def run(reps=200, out=Path("../../results/E8")):
 
 
 def power_curve(rng, reps=1000):
-    """Potencia (z y juego) para S verdadero = 2,1 según ensayos por combinación,
-    y tasa de error tipo I en la frontera local S = 2."""
+    """Power (z and game) for true S = 2.1 by trials per combination,
+    and type I error rate at the local boundary S = 2."""
     res = {}
     for nc in (500, 1000, 1500, 2000, 2500, 3000, 4000):
         pz = pg = fz = fg = 0
@@ -210,7 +210,7 @@ def power_curve(rng, reps=1000):
             r0 = analyse(*m_lhv(4 * nc, rng), boot=False)
             fz += r0.p_one_sided < 0.05
             fg += r0.game["p_value"] < 0.05
-        # analítico: SE con E = v·cos(π/4) en las 4 combinaciones
+        # analytical: SE with E = v·cos(π/4) in the 4 combinations
         e = 2.1 / 4
         se = math.sqrt(4 * (1 - e * e) / nc)
         res[nc] = {"potencia_z": pz / reps, "potencia_juego": pg / reps,

@@ -1,5 +1,5 @@
-"""Prueba de ingesta.py con ficheros sintéticos (misma cadena de hashes que cliente.html).
-Uso: python test_ingesta.py"""
+"""Test of ingesta.py with synthetic files (same hash chain as cliente.html).
+Usage: python test_ingesta.py"""
 import csv, json, sys, tempfile
 from pathlib import Path
 import numpy as np
@@ -30,9 +30,9 @@ def main():
         for k in range(6):
             pair = f"P{k:02d}"
             a, b = rng.integers(0, 2, n), rng.integers(0, 2, n)
-            seals[pair] = {"A": write_side(d, pair, "A", a, np.ones(n, int)),   # pacto óptimo: 75 %
+            seals[pair] = {"A": write_side(d, pair, "A", a, np.ones(n, int)),   # optimal pact: 75 %
                            "B": write_side(d, pair, "B", b, np.ones(n, int))}
-        # pareja 5: B edita una respuesta tras enviar el sello
+        # pair 5: B edits an answer after sending the seal
         p = Path(d) / "E8B_P05_B.csv"
         lines = p.read_text().splitlines()
         cells = lines[10].split(",")

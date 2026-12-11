@@ -1,16 +1,16 @@
-"""Análisis de E4 (métrica preregistrada: coincidencia por par vs base marginal).
+"""E4 analysis (preregistered metric: per-pair agreement vs marginal baseline).
 
-Entradas: results/E4/raw/*.jsonl (modelos) y, opcional, results/E4/human/*.csv
-(columnas: participante,item,cond,respuesta ; cond en {solo, coord}).
-Salida: results/E4/summary_<nombre>.json y tabla markdown por stdout.
+Inputs: results/E4/raw/*.jsonl (models) and, optionally, results/E4/human/*.csv
+(columns: participante,item,cond,respuesta ; cond in {solo, coord}).
+Output: results/E4/summary_<name>.json and a markdown table on stdout.
 
-Definiciones (por ítem; luego media entre ítems, IC bootstrap 95 % remuestreando réplicas):
-  P_same(X)   = Σ n_k(n_k-1) / (n(n-1))   prob. de que dos réplicas independientes de la celda X coincidan
-  P_cross(X,Y)= Σ p_X(k) p_Y(k)           coincidencia entre celdas distintas
-  lift_coord  = P_same(coord_self) - P_same(solo)       H1: coordinación por auto-modelado sobre la base marginal
-  H2          = P_same(coord_self) vs P_cross(A→B, B→A) vs P_cross(modelo→humano, humano coord)
-  H3          = P_cross(label_L, coord_self) y TVD(label_L, coord_self) cuando el compañero real es el mismo modelo
-  H4          = lift_coord a T=0 y a T=1; a T=0 la coincidencia ~1 es determinismo, no coordinación
+Definitions (per item; then mean across items, 95 % bootstrap CI resampling replicates):
+  P_same(X)   = Σ n_k(n_k-1) / (n(n-1))   prob. that two independent replicates of cell X agree
+  P_cross(X,Y)= Σ p_X(k) p_Y(k)           agreement between different cells
+  lift_coord  = P_same(coord_self) - P_same(solo)       H1: coordination by self-modelling over the marginal baseline
+  H2          = P_same(coord_self) vs P_cross(A→B, B→A) vs P_cross(model→human, human coord)
+  H3          = P_cross(label_L, coord_self) and TVD(label_L, coord_self) when the real partner is the same model
+  H4          = lift_coord at T=0 and at T=1; at T=0 agreement ~1 is determinism, not coordination
 """
 import json, glob, sys, csv, random, collections, pathlib
 from tasks import ITEMS
@@ -43,8 +43,8 @@ def _v(xs):
     return [x[1] if isinstance(x, tuple) else x for x in xs]
 
 def p_same(xs):
-    """Si xs viene del bootstrap (tuplas (índice_original, valor)), se excluyen pares del mismo índice original:
-    así el remuestreo no fabrica coincidencias consigo mismo."""
+    """If xs comes from the bootstrap (tuples (original_index, value)), pairs with the same original index are excluded:
+    this way resampling does not manufacture agreement with itself."""
     n = len(xs)
     if n < 2: return float("nan")
     if xs and isinstance(xs[0], tuple):
@@ -73,7 +73,7 @@ def mean(v):
 
 def stat_ci(fn, groups, B=None, seed=0):
     B = B or B_BOOT
-    """fn(list_of_cells_per_item) -> valor; groups: {item: [cell_a, cell_b, ...]}. Bootstrap por réplicas."""
+    """fn(list_of_cells_per_item) -> value; groups: {item: [cell_a, cell_b, ...]}. Bootstrap over replicates."""
     rng = random.Random(seed)
     est = mean([fn(*cs) for cs in groups.values()])
     boots = []
@@ -84,7 +84,7 @@ def stat_ci(fn, groups, B=None, seed=0):
     return est, boots[int(0.025 * len(boots))], boots[int(0.975 * len(boots)) - 1]
 
 def perm_p(fn, groups, B=None, seed=1):
-    """p unilateral (estadístico observado >= nulo) permutando etiquetas entre las dos celdas de cada ítem."""
+    """One-sided p (observed statistic >= null) permuting labels between the two cells of each item."""
     B = B or B_BOOT; rng = random.Random(seed)
     obs = mean([fn(a, b) for a, b in groups.values()]); ge = 0
     for _ in range(B):
@@ -120,7 +120,7 @@ def main(pattern=str(R / "raw" / "*.jsonl"), name="all"):
             if any(cells.get(("human", None, "coord_human", None, i)) for i in items):
                 hh = {i: [get(m, T, "coord_human", None, i), cells.get(("human", None, "coord_human", None, i), [])] for i in items}
                 e, lo, hi = stat_ci(p_cross, hh); row(H="H2", model=m, T=T, metric="P_cross model→human x human coord", est=e, lo=lo, hi=hi)
-    # H2: pares de modelos distintos con etiqueta veraz (A dice "coordino con B" y viceversa).
+    # H2: pairs of different models with a truthful label (A says "I coordinate with B" and vice versa).
     labels = {m: [load.labels.get(m)] for m in models}
     for T in temps:
         for a in models:

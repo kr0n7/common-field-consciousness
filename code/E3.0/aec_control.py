@@ -1,13 +1,13 @@
-"""E3.0 criterio C enmendado (enmienda 1 del preregistro): control del artefacto compartido.
+"""E3.0 amended criterion C (amendment 1 of the preregistration): control of the shared artifact.
 
-- Sin re-referencia; rechazo robusto por registro (mediana + 3·MAD pico a pico 1-40 Hz).
-- Control 1: AEC parcial. Por época, la envolvente alfa de C3/C4 de cada miembro se
-  regresa sobre las envolventes alfa de la media de orejas (A1/A2) de AMBOS miembros;
-  AEC con residuos.
-- Control 2: exclusión de díadas×tarea reales con |r| banda ancha entre orejas > 0,3.
-- Control 3: especificidad, (real - pseudo) en interacción > reposo (signo pareado).
-- Covariable 50 Hz como en aec.py.
-Uso: python3 aec_control.py EEG.mat --out results/E3.0/enmienda1
+- No re-reference; robust per-recording rejection (median + 3·MAD peak to peak 1-40 Hz).
+- Control 1: partial AEC. Per epoch, the C3/C4 alpha envelope of each member is
+  regressed on the alpha envelopes of the ear mean (A1/A2) of BOTH members;
+  AEC on residuals.
+- Control 2: exclusion of real dyad×task cases with broadband |r| between ears > 0.3.
+- Control 3: specificity, (real - pseudo) in interaction > rest (paired sign).
+- 50 Hz covariate as in aec.py.
+Usage: python3 aec_control.py EEG.mat --out results/E3.0/enmienda1
 """
 from __future__ import annotations
 

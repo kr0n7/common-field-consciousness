@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Corrida E8 (piloto + CHSH) y E4 con modelos abiertos en CPU vía Ollama.
-# Requisitos: python3 + numpy, ollama en PATH (o OLLAMA_BIN). Reanudable: volver a lanzar continúa.
-# Uso: bash code/run_ollama.sh [N_E8]     (N_E8 = ensayos CHSH totales; por defecto 10000)
+# E8 run (pilot + CHSH) and E4 with open models on CPU via Ollama.
+# Requirements: python3 + numpy, ollama in PATH (or OLLAMA_BIN). Resumable: relaunching continues.
+# Usage: bash code/run_ollama.sh [N_E8]     (N_E8 = total CHSH trials; default 10000)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 OLLAMA_BIN=${OLLAMA_BIN:-ollama}
@@ -9,7 +9,7 @@ N_E8=${1:-10000}
 E8_MODEL=${E8_MODEL:-qwen2.5:1.5b}
 mkdir -p results/E4/raw results/E8 logs
 export OLLAMA_NUM_PARALLEL=1 OLLAMA_MAX_LOADED_MODELS=3
-# dos instancias independientes del servidor (procesos y puertos distintos) para E8
+# two independent server instances (different processes and ports) for E8
 for p in 11434 11435; do
   curl -s -m 2 http://127.0.0.1:$p/api/version >/dev/null || \
     (OLLAMA_HOST=127.0.0.1:$p OLLAMA_MODELS=${OLLAMA_MODELS:-$HOME/.ollama/models} nohup "$OLLAMA_BIN" serve > logs/ollama_$p.log 2>&1 &)
