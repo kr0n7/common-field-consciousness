@@ -39,7 +39,9 @@ La parcial \| CIELAB resultó poco específica: RGB y la red aleatoria también 
 | Matriz | top-1 | top-5 | permutaciones | p |
 |---|---|---|---|---|
 | CIELAB | 8,6 % | 43,0 % | 1000 (0 excedencias) | **0,001** |
-| Qwen 3B/7B instruct, DINOv2, CLIP, ResNet, aleatoria, nombres, RGB | en curso | | | |
+| Qwen2.5-3B instruct | 15,1 % | 54,8 % | 1000 (0) | **0,001** |
+| Qwen2.5-7B instruct | 5,4 % | 26,9 % | 1000 (1) | **0,002** |
+| DINOv2, CLIP, ResNet, aleatoria, nombres, RGB | en curso | | | |
 
 Azar top-1 = 1,1 %. El nulo tarda ~1,5 h por matriz alineada en 4 CPU; `gw_1000.csv` se actualiza al terminar cada una (reanudable: `null_<matriz>.npy`).
 
