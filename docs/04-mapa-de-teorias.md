@@ -1,87 +1,87 @@
 ---
-tipo: mapa
-proyecto: Consciencia - Campo común
-creado: 2026-12-08
+type: map
+project: Consciousness - Common field
+created: 2026-12-08
 ---
-# Mapa de teorías y estado de la evidencia
+# Theory map and state of the evidence
 
-Etiquetas: A consenso · B minoritario serio · C especulativo · D fallido/desacreditado (ver [02 Marco de trabajo](02-marco-de-trabajo.md)).
+Labels: A consensus · B serious minority view · C speculative · D failed/discredited (see [02 Framework](02-marco-de-trabajo.md)).
 
-## Teorías neurocientíficas (Q1-Q2)
-| Teoría | Idea | Evidencia | Estado | ¿Admite campo común? | ¿Admite IA consciente? |
+## Neuroscientific theories (Q1-Q2)
+| Theory | Idea | Evidence | Status | Allows a common field? | Allows conscious AI? |
 |---|---|---|---|---|---|
-| GNWT (Baars, Dehaene) | Conciencia = difusión global de información en un "espacio de trabajo" | Mucha evidencia correlacional; COGITATE no encontró la señal prefrontal predicha al desaparecer el estímulo | B (principal, dañada) | No | Sí, si hay arquitectura de workspace |
-| IIT (Tononi, Koch) | Conciencia = información integrada (Φ) en la estructura causal | COGITATE no encontró la sincronía posterior sostenida predicha; carta de 124 investigadores (2023); Barrett, Seth et al. 2026: no es pseudociencia, pero Φ nunca calculado en un sistema real (solo proxies) | B/C (disputada) | No en sentido no local; sí "grados" en todo sistema integrado | En hardware convencional, casi nada (Φ bajo); depende del sustrato físico, no del software |
-| HOT (Rosenthal, Lau) | Consciente = representado por un estado de orden superior | Evidencia en metacognición | B | No | Sí, con metarrepresentación |
-| Procesamiento predictivo / "bestia-máquina" (Seth, Friston) | Experiencia = inferencia predictiva ligada a regulación corporal | Amplia en percepción; ligada a la vida | B | No | Escéptica (naturalismo biológico) |
-| Recurrent Processing (Lamme) | Procesamiento recurrente en córtex sensorial | Evidencia en enmascaramiento visual | B | No | Sí, con recurrencia |
-| Attention Schema (Graziano) | El cerebro modela su propia atención | Poca prueba directa | B/C | No | Sí |
+| GNWT (Baars, Dehaene) | Consciousness = global broadcast of information in a "workspace" | Much correlational evidence; COGITATE did not find the predicted prefrontal signal at stimulus offset | B (leading, damaged) | No | Yes, if there is a workspace architecture |
+| IIT (Tononi, Koch) | Consciousness = integrated information (Φ) in the causal structure | COGITATE did not find the predicted sustained posterior synchrony; letter by 124 researchers (2023); Barrett, Seth et al. 2026: not pseudoscience, but Φ never computed in a real system (only proxies) | B/C (disputed) | Not in a non-local sense; yes "degrees" in every integrated system | On conventional hardware, almost none (low Φ); depends on the physical substrate, not the software |
+| HOT (Rosenthal, Lau) | Conscious = represented by a higher-order state | Evidence in metacognition | B | No | Yes, with metarepresentation |
+| Predictive processing / "beast machine" (Seth, Friston) | Experience = predictive inference tied to bodily regulation | Broad in perception; tied to life | B | No | Sceptical (biological naturalism) |
+| Recurrent Processing (Lamme) | Recurrent processing in sensory cortex | Evidence in visual masking | B | No | Yes, with recurrence |
+| Attention Schema (Graziano) | The brain models its own attention | Little direct evidence | B/C | No | Yes |
 
-Pendientes de resultado (vigilar): COGITATE fase 2 (presentada en ASSC 29, Santiago, jul 2026, sin publicar), INTREPID (IIT vs dos versiones de procesamiento predictivo; Ámsterdam, Glasgow, Madison, Monash).
+Pending results (monitor): COGITATE phase 2 (presented at ASSC 29, Santiago, Jul 2026, unpublished), INTREPID (IIT vs two versions of predictive processing; Amsterdam, Glasgow, Madison, Monash).
 
-Clínica: consenso Delphi adopta "covert awareness" (Brain Comms, nov 2025) [A terminología]. BCI por EEG en pacientes agudos sin respuesta: 32 % de 41 la controlan; de esos, 31 % recuperan conciencia al alta vs 4 % (Brain, oct 2026) [B].
+Clinical: a Delphi consensus adopts "covert awareness" (Brain Comms, Nov 2025) [A terminology]. EEG BCI in acute unresponsive patients: 32 % of 41 control it; of those, 31 % recover consciousness at discharge vs 4 % (Brain, Oct 2026) [B].
 
-Estados: dormirse es una bifurcación abrupta, punto de inflexión ~4,5 min antes del inicio convencional, occipital antes que frontal (Grossman et al., Nat Neurosci, N=1.011) [B]. Los mismos 4 estados mentales aparecen en vigilia, N1 y N2; imaginería onírica ↔ menor conectividad a distancia (Decat & Oudiette, Cell Rep, jul 2026) [B]. 5-MeO-DMT: ondas lentas caóticas y baja dimensionalidad con vigilia conservada (Cell Rep, ene 2026) [B].
+States: falling asleep is an abrupt bifurcation, inflection point ~4.5 min before conventional onset, occipital before frontal (Grossman et al., Nat Neurosci, N=1,011) [B]. The same 4 mental states appear in wake, N1 and N2; dream imagery ↔ lower long-range connectivity (Decat & Oudiette, Cell Rep, Jul 2026) [B]. 5-MeO-DMT: chaotic slow waves and low dimensionality with preserved wakefulness (Cell Rep, Jan 2026) [B].
 
-Medida empírica relevante: **PCI** (índice de complejidad perturbacional; TMS+EEG) distingue estados conscientes/inconscientes en clínica. [A/B, uso clínico emergente]
+Relevant empirical measure: **PCI** (perturbational complexity index; TMS+EEG) distinguishes conscious/unconscious states in the clinic. [A/B, emerging clinical use]
 
-Herramienta (no teoría): **UBM** de Meta decodifica estímulos y estados (incluye estadios e inicio del sueño en NeuralBench) desde EEG/MEG/fMRI/fNIRS. Sirve para Q1 (correlatos); no discrimina entre GNWT, IIT, etc. Uso en el proyecto: E3, E3.0 y E6 en [05 Experimentos](05-experimentos.md).
+Tool (not a theory): Meta's **UBM** decodes stimuli and states (including sleep stages and sleep onset in NeuralBench) from EEG/MEG/fMRI/fNIRS. It serves Q1 (correlates); it does not discriminate between GNWT, IIT, etc. Use in the project: E3, E3.0 and E6 in [05 Experiments](05-experimentos.md).
 
-## Teorías físicas y de campo
-| Teoría | Idea | Evidencia | Estado |
+## Physical and field theories
+| Theory | Idea | Evidence | Status |
 |---|---|---|---|
-| CEMI (McFadden), EM (Pockett) | La conciencia es (o vive en) el campo electromagnético del cerebro | Plausible fisiológicamente; poca prueba directa de que el campo sea causal en la experiencia | C |
-| Orch-OR (Penrose, Hameroff) | Colapso cuántico en microtúbulos | Ratas con estabilizador de microtúbulos tardan ~69 s más en perder el reflejo bajo isoflurano (N=8, orden fijo, eNeuro 2024): compatible, no concluyente; la parte cuántica sigue sin apoyo directo | C |
+| CEMI (McFadden), EM (Pockett) | Consciousness is (or lives in) the brain's electromagnetic field | Physiologically plausible; little direct evidence that the field is causal in experience | C |
+| Orch-OR (Penrose, Hameroff) | Quantum collapse in microtubules | Rats with a microtubule stabiliser take ~69 s longer to lose the righting reflex under isoflurane (N=8, fixed order, eNeuro 2024): compatible, not conclusive; the quantum part still lacks direct support | C |
 | CCC + Orch-OR + Universal Consciousness Field integration (Burgos-Salcedo, EJTAS 2026; Strømme, AIP Adv 2025) | Consciousness as a pre-Big-Bang field that carries information across aeons and is instantiated in microtubules | None of its own: theoretical paper without data, accepted 22 days after submission; 11 references, its quantitative evidence is 2 self-citations (one with an incomplete DOI). One of its three pillars (Strømme 2025) was **retracted** on 2026-05-13 (operator with no measurable quantity, unfalsifiable predictions). Predictions: CMB anomalies (post hoc, no quantified mode), 10⁶⁴ configuration-space reduction (numerology), RNA synthesis in squeezed vacuum and microtubule correlations in paired meditators (no protocol, no public data). Not testable with scalp EEG: an E3-P/E9 null does not touch it, a positive does not support it | D |
-| Campo de conciencia no local (GCP, "mente global") | Mentes correlacionadas sin canal | GCP reinterpretado por su analista como efecto experimentador; nulos grandes preregistrados en psi | D/C |
+| Non-local consciousness field (GCP, "global mind") | Minds correlated without a channel | GCP reinterpreted by its analyst as an experimenter effect; large preregistered nulls in psi | D/C |
 
-Novedades 2026 en física [todas C]: Hunt (Front Comput Neurosci, jun 2026) propone resonancia de campo para el binding, sin datos. Echternach (Front Mol Biosci, oct 2026) fija criterio de falsación Orch-OR: decoherencia <10⁻¹³ s descarta papel funcional. Wang & Ozturk (Caltech, arXiv may 2026) modelan con CISS el efecto isotópico del xenón; el dato de ratones (Li 2018) sigue sin replicar. Kerskens (MRI "entrelazamiento") y superradiancia de triptófano: sin réplica nueva.
+2026 news in physics [all C]: Hunt (Front Comput Neurosci, Jun 2026) proposes field resonance for binding, no data. Echternach (Front Mol Biosci, Oct 2026) sets a falsification criterion for Orch-OR: decoherence <10⁻¹³ s rules out a functional role. Wang & Ozturk (Caltech, arXiv May 2026) model the xenon isotope effect with CISS; the mouse data (Li 2018) remain unreplicated. Kerskens (MRI "entanglement") and tryptophan superradiance: no new replication.
 
-Nota: "campo EM" ≠ "campo común". CEMI es local al cerebro; no implica conexión entre cerebros.
+Note: "EM field" ≠ "common field". CEMI is local to the brain; it does not imply a connection between brains.
 
-## Metafísica (Q4)
-| Posición | Idea | Fuerza | Problema principal |
+## Metaphysics (Q4)
+| Position | Idea | Strength | Main problem |
 |---|---|---|---|
-| Fisicalismo | La conciencia es (o emerge de) procesos físicos | Posición mayoritaria | Problema difícil sin resolver |
-| Panpsiquismo (Goff, Strawson) | Experiencia en lo fundamental | Coherente | Problema de combinación |
-| Cosmopsiquismo / idealismo analítico (Kastrup) | Una conciencia universal; mentes = disociaciones | Coherente; es la versión "metafísica" de campo común | Problema de descombinación; no testable hoy |
-| Ilusionismo (Frankish, Dennett) | La "experiencia fenoménica" es una ilusión introspectiva | Minoritario serio | Contraintuitivo |
+| Physicalism | Consciousness is (or emerges from) physical processes | Majority position | Hard problem unsolved |
+| Panpsychism (Goff, Strawson) | Experience at the fundamental level | Coherent | Combination problem |
+| Cosmopsychism / analytic idealism (Kastrup) | One universal consciousness; minds = dissociations | Coherent; it is the "metaphysical" version of a common field | Decombination problem; not testable today |
+| Illusionism (Frankish, Dennett) | "Phenomenal experience" is an introspective illusion | Serious minority view | Counterintuitive |
 
-## Parapsicología relevante para "campo común"
-| Paradigma | Mejor dato | Contra | Estado |
+## Parapsychology relevant to "common field"
+| Paradigm | Best data | Against | Status |
 |---|---|---|---|
-| GCP / RNG | ~500 eventos, ~7σ (Bancel 2017) | Bancel lo atribuye a selección del experimentador | D como "campo global" |
-| Ganzfeld | 32,2 % vs 25 % (Storm 2010); efecto ~0,08 (Tressoldi & Storm 2024) | Filtración sensorial, réplicas fallidas (Milton & Wiseman 1999), prácticas cuestionables | C/D |
-| Precognición (Bem 2011) | 53 % | Transparent Psi 2023: 49,89 %, N=2.115 | D |
-| "Potencial transferido" EEG entre personas separadas (Grinberg-Zylberbaum y seguidores) | Estudios pequeños; último reanálisis 2016-2019 (Giroldini/Tressoldi) | Escasa réplica independiente; nada nuevo en 2026 | C/D |
-| GCP 2.0 (HeartMath) / GCP 2 (IONS, Radin y Carpenter: PK vs precognición) | Preliminares; Radin Nochevieja 1998-2025, p=4,8×10⁻⁷ (JSE dic 2025); RNG locales vs red global en meditaciones r=0,27 (EXPLORE 2025) | Sin preregistro, muchas métricas, autores proponentes | C |
-| Ganzfeld multisitio (6 labs: Lund, Northampton, IONS, Freiburg, LMU…) | Datos cerrados, repo actualizado 2026-12-09; tesis Pooley 2024: 30 % vs 25 %, p=0,043, preregistrada (no leída) | Resultados no publicados | B/C, pendiente |
-| Psi@Home (Bancel & Varvoglis, JAEX 2025) | Precognición forzada preregistrada | Hipótesis principales nulas | D/C |
+| GCP / RNG | ~500 events, ~7σ (Bancel 2017) | Bancel attributes it to experimenter selection | D as a "global field" |
+| Ganzfeld | 32.2 % vs 25 % (Storm 2010); effect ~0.08 (Tressoldi & Storm 2024) | Sensory leakage, failed replications (Milton & Wiseman 1999), questionable practices | C/D |
+| Precognition (Bem 2011) | 53 % | Transparent Psi 2023: 49.89 %, N=2,115 | D |
+| EEG "transferred potential" between separated people (Grinberg-Zylberbaum and followers) | Small studies; latest reanalysis 2016-2019 (Giroldini/Tressoldi) | Scarce independent replication; nothing new in 2026 | C/D |
+| GCP 2.0 (HeartMath) / GCP 2 (IONS, Radin and Carpenter: PK vs precognition) | Preliminary; Radin New Year 1998-2025, p=4.8×10⁻⁷ (JSE Dec 2025); local RNGs vs global network in meditations r=0.27 (EXPLORE 2025) | No preregistration, many metrics, proponent authors | C |
+| Multisite Ganzfeld (6 labs: Lund, Northampton, IONS, Freiburg, LMU…) | Data closed, repo updated 2026-12-09; Pooley 2024 thesis: 30 % vs 25 %, p=0.043, preregistered (not read) | Results unpublished | B/C, pending |
+| Psi@Home (Bancel & Varvoglis, JAEX 2025) | Preregistered forced-choice precognition | Main hypotheses null | D/C |
 
-## Hipótesis propias (análisis 2026-12-10)
-No estaban en el mapa. Protocolos en [05 Experimentos](05-experimentos.md) (E7-E12), credencias en [07 Registro de credencias](07-registro-de-credencias.md).
+## Own hypotheses (analysis 2026-12-10)
+They were not on the map. Protocols in [05 Experiments](05-experimentos.md) (E7-E12), credences in [07 Credence log](07-registro-de-credencias.md).
 
-| Id | Hipótesis | Predicción falsable | Falsador | Estado |
+| Id | Hypothesis | Falsifiable prediction | Falsifier | Status |
 |---|---|---|---|---|
-| H7 | **Estructura relacional común:** mentes de sustratos distintos (humano, LLM) convergen en la misma geometría de cualidades porque modelan el mismo mundo. "Campo común" estructural, sin canal | Alineación Gromov-Wasserstein *no supervisada* entre matrices de similitud de color humanas y de LLM acierta muy por encima de azar (1/93) y mejora con la escala | Modelos ≥27B no superan azar en alineación no supervisada aunque la RSA supervisada sea alta | C (base: Kawakita et al. 2024 con GPT-4) |
-| H8 | **Test de Bell para mentes:** el discriminador formal entre origen común y correlación no local es la desigualdad CHSH. Origen común (genes, cultura, pesos) = variable oculta local ⇒ \|S\| ≤ 2 | Toda correlación sin canal entre humanos o instancias de LLM cumple \|S\| ≤ 2 | S > 2 preregistrado, sin señal posible y con ajustes aleatorios independientes | Formula H1 de forma exacta; resuelve el confusor de E4 |
-| H9 | **Sinergia entre cerebros:** la interacción genera información sinérgica entre dos cerebros (O-information / ΦID) por encima de surrogados, pero la integración del par nunca supera la de cada individuo (exclusión de IIT) | (i) O-information negativa (sinergia) en díadas reales > pseudo-díadas solo en interacción; (ii) proxy Φ díada < Φ individual | (i) sin diferencia con pseudo-díadas; (ii) Φ díada > individual = un "sujeto de grupo" según IIT | C |
-| H10 | **Workspace colectivo en enjambres de IA:** un grupo de agentes con pizarra compartida y capacidad limitada muestra ignición (todo o nada) a nivel de grupo, como la GNWT predice dentro de un cerebro | Respuesta dosis-efecto sigmoidea en la adopción de una señal inyectada en un agente; umbral que baja con N | Curva lineal o gradual, igual que agentes sin pizarra | C (ignición dentro de un LLM: Ignition Index 2026; a nivel de grupo, sin datos) |
-| H11 | **Acoplamiento EM directo entre cerebros** | Campo de un cerebro a 1 m ≈ 10⁻¹⁷-10⁻¹⁸ T (dipolo, 1/r³ desde ~100 fT en cuero cabelludo), ~10¹³ veces menor que el campo terrestre y ~10⁹ veces bajo el ruido urbano | Cualquier medida de campo neural a >30 cm sin SQUID/OPM | D (descartada por cálculo). Cualquier efecto en E3 (c)/(d) no puede ser EM |
-| H12 | **Conductores exógenos comunes:** geomagnetismo (Kp), red eléctrica 50 Hz, hora del día y clima producen correlación espuria entre cerebros separados que imita un campo común | La sincronía en E3 (c) con relojes simultáneos supera a pseudo-pares desplazados en tiempo y desaparece al regresar Kp, 50 Hz y hora | Exceso simultáneo que sobrevive a esas covariables | C (efectos autonómicos-geomagnéticos: McCraty 2017, sin réplica independiente) |
-| H13 | **Cognición sin neuronas como línea base no antropocéntrica:** *Physarum* anticipa eventos periódicos (Saigusa 2008) pero no cumple aprendizaje asociativo ilimitado (UAL, Ginsburg & Jablonka) | Replica anticipación; falla condicionamiento de segundo orden y estímulo compuesto | Cumple UAL ⇒ el umbral UAL no requiere neuronas | C |
+| H7 | **Common relational structure:** minds on different substrates (human, LLM) converge on the same geometry of qualities because they model the same world. A structural "common field", with no channel | *Unsupervised* Gromov-Wasserstein alignment between human and LLM colour similarity matrices scores well above chance (1/93) and improves with scale | Models ≥27B do not beat chance in unsupervised alignment even though supervised RSA is high | C (basis: Kawakita et al. 2024 with GPT-4) |
+| H8 | **Bell test for minds:** the formal discriminator between common origin and non-local correlation is the CHSH inequality. Common origin (genes, culture, weights) = local hidden variable ⇒ \|S\| ≤ 2 | Every channel-free correlation between humans or LLM instances satisfies \|S\| ≤ 2 | Preregistered S > 2, with no possible signal and independent random settings | States H1 exactly; resolves the E4 confound |
+| H9 | **Synergy between brains:** interaction generates synergistic information between two brains (O-information / ΦID) above surrogates, but the pair's integration never exceeds that of each individual (IIT exclusion) | (i) Negative O-information (synergy) in real dyads > pseudo-dyads only during interaction; (ii) dyad Φ proxy < individual Φ | (i) no difference from pseudo-dyads; (ii) dyad Φ > individual = a "group subject" according to IIT | C |
+| H10 | **Collective workspace in AI swarms:** a group of agents with a shared, limited-capacity board shows ignition (all or nothing) at group level, as GNWT predicts within a brain | Sigmoidal dose-response in the adoption of a signal injected into one agent; threshold that drops with N | Linear or gradual curve, same as agents without a board | C (ignition within an LLM: Ignition Index 2026; at group level, no data) |
+| H11 | **Direct EM coupling between brains** | Field of a brain at 1 m ≈ 10⁻¹⁷-10⁻¹⁸ T (dipole, 1/r³ from ~100 fT at the scalp), ~10¹³ times smaller than the Earth's field and ~10⁹ times below urban noise | Any measurement of a neural field at >30 cm without SQUID/OPM | D (ruled out by calculation). Any effect in E3 (c)/(d) cannot be EM |
+| H12 | **Common exogenous drivers:** geomagnetism (Kp), the 50 Hz power grid, time of day and weather produce spurious correlation between separated brains that mimics a common field | Synchrony in E3 (c) with simultaneous clocks exceeds time-shifted pseudo-pairs and disappears after regressing out Kp, 50 Hz and time | Simultaneous excess that survives those covariates | C (autonomic-geomagnetic effects: McCraty 2017, no independent replication) |
+| H13 | **Cognition without neurons as a non-anthropocentric baseline:** *Physarum* anticipates periodic events (Saigusa 2008) but does not meet unlimited associative learning (UAL, Ginsburg & Jablonka) | Replicates anticipation; fails second-order and compound-stimulus conditioning | Meets UAL ⇒ the UAL threshold does not require neurons | C |
 
-## Fuentes
-- Revisión 2026-12-10: IIT good/bad: https://arxiv.org/html/2604.11482v1 · INTREPID: https://sils.uva.nl/content/research-groups/cognitive-and-systems-neuroscience/intrepid.html · Bifurcación sueño: https://www.imperial.ac.uk/news/270894/falling-asleep-follows-brain-tipping-point/ · Decat & Oudiette: https://www.psypost.org/your-brain-can-start-dreaming-while-you-are-still-awake-and-scientists-just-mapped-how-it-happens/ · Covert awareness: https://doi.org/10.1093/braincomms/fcaf462 · Hunt: https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1738326/full · Echternach: https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2026.1840116/full · Xenón CISS: https://arxiv.org/html/2605.19395 · GCP 2 IONS: https://noetic.org/research/global-consciousness-project-2/ · GCP 2.0: https://psi-encyclopedia.spr.ac.uk/articles/global-consciousness-project-gcp-2-0/ · Ganzfeld multisitio: https://github.com/ganzfeld-study · Psi@Home: https://journals.lub.lu.se/jaex/article/view/26394
-- COGITATE, Nature 2025: https://pubmed.ncbi.nlm.nih.gov/40307561/ · resumen: https://www.scientificamerican.com/article/where-does-consciousness-come-from-two-neuroscience-theories-go-head-to-head/
-- Carta IIT "pseudociencia": https://www.scientificamerican.com/article/prominent-consciousness-theory-is-slammed-as-bogus-science/ · https://pubmed.ncbi.nlm.nih.gov/40065187/
-- Encuesta a investigadores (Francken et al. 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9374479
+## Sources
+- Review 2026-12-10: IIT good/bad: https://arxiv.org/html/2604.11482v1 · INTREPID: https://sils.uva.nl/content/research-groups/cognitive-and-systems-neuroscience/intrepid.html · Sleep bifurcation: https://www.imperial.ac.uk/news/270894/falling-asleep-follows-brain-tipping-point/ · Decat & Oudiette: https://www.psypost.org/your-brain-can-start-dreaming-while-you-are-still-awake-and-scientists-just-mapped-how-it-happens/ · Covert awareness: https://doi.org/10.1093/braincomms/fcaf462 · Hunt: https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1738326/full · Echternach: https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2026.1840116/full · Xenon CISS: https://arxiv.org/html/2605.19395 · IONS GCP 2: https://noetic.org/research/global-consciousness-project-2/ · GCP 2.0: https://psi-encyclopedia.spr.ac.uk/articles/global-consciousness-project-gcp-2-0/ · Multisite Ganzfeld: https://github.com/ganzfeld-study · Psi@Home: https://journals.lub.lu.se/jaex/article/view/26394
+- COGITATE, Nature 2025: https://pubmed.ncbi.nlm.nih.gov/40307561/ · summary: https://www.scientificamerican.com/article/where-does-consciousness-come-from-two-neuroscience-theories-go-head-to-head/
+- IIT "pseudoscience" letter: https://www.scientificamerican.com/article/prominent-consciousness-theory-is-slammed-as-bogus-science/ · https://pubmed.ncbi.nlm.nih.gov/40065187/
+- Survey of researchers (Francken et al. 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9374479
 - PCI: https://en.wikipedia.org/wiki/Perturbational_Complexity_Index · https://elifesciences.org/articles/98920
 - EM/CEMI: https://en.wikipedia.org/wiki/Electromagnetic_theories_of_consciousness · https://pmc.ncbi.nlm.nih.gov/articles/PMC7507405
 - CCC/Orch-OR/UCF integration (added 2026-12-11): https://zenodo.org/records/19984346 (doi 10.59324/ejtas.2026.4(2).16) · Strømme 2025 (retracted): https://doi.org/10.1063/5.0290984 · retraction note: https://www.uu.se/en/news/2025/2025-11-24-unpublished-article-consciousness-as-the-foundation---new-theory-of-the-nature-of-reality
-- Orch-OR / epotilona: https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024
+- Orch-OR / epothilone: https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024
 - GCP (Bancel): https://psi-encyclopedia.spr.ac.uk/sites/default/files/ebook/article/bancel_peter-629.pdf
 - Ganzfeld: https://en.wikipedia.org/wiki/Ganzfeld_experiment · https://pmc.ncbi.nlm.nih.gov/articles/PMC11134153
 - Transparent Psi: https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107 · https://www.skeptic.org.uk/2023/03/the-transparent-psi-project-the-results-are-in-so-where-are-all-the-headlines/
-- Pendiente de verificar: datos concretos de Lamme, Graziano, Frankish (estado B/C según consenso general, sin fuente leída en esta sesión).
-- Hipótesis propias 2026-12-10: Kawakita et al., Sci Rep 2024 (GW color humanos-LLM): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11237038/ · CHSH: https://en.wikipedia.org/wiki/CHSH_inequality · Ignition Index (2026): https://arxiv.org/pdf/2608.05160 · Workspace verbalizable en LLM: https://arxiv.org/pdf/2607.15495 · Geomagnetismo y SNA (McCraty 2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5551208/ · Physarum anticipación: https://www.pubmed.gov/18232821/ · modelo reservoir: https://arxiv.org/abs/2505.02114
+- To be verified: specific data for Lamme, Graziano, Frankish (B/C status according to general consensus, no source read in this session).
+- Own hypotheses 2026-12-10: Kawakita et al., Sci Rep 2024 (GW colour humans-LLM): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11237038/ · CHSH: https://en.wikipedia.org/wiki/CHSH_inequality · Ignition Index (2026): https://arxiv.org/pdf/2608.05160 · Verbalisable workspace in LLMs: https://arxiv.org/pdf/2607.15495 · Geomagnetism and ANS (McCraty 2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5551208/ · Physarum anticipation: https://www.pubmed.gov/18232821/ · reservoir model: https://arxiv.org/abs/2505.02114

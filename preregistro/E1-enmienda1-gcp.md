@@ -5,7 +5,7 @@
 Amendment to [E1-rng-intencion.md](E1-rng-intencion.md). It replaces our own RNG with the public data of the Global Consciousness Project RNG network (GCP 1, `global-mind.org/data/eggsummary/`). It is fixed in full before downloading any data.
 
 - **Status:** fixed 2026-12-11, before downloading data. The SHA-256 hash of this file is published with the results.
-- **Reference protocol:** [docs/05-experimentos.md](../docs/05-experimentos.md#e1-rng--intención-mini-gcp-casero)
+- **Reference protocol:** [docs/05-experimentos.md](../docs/05-experimentos.md#e1-rng--intention-home-mini-gcp)
 - **Data seen before fixing:** only the directory index (which days exist: GCP 1 has daily files `basketdata-YYYY-MM-DD.csv.gz` up to 2025-10-31) and the size of one file. No egg value.
 
 ## 1. Hypotheses

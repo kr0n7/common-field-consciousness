@@ -1,51 +1,51 @@
 ---
-tipo: plan
-proyecto: Consciencia - Campo común
-creado: 2026-12-08
+type: plan
+project: Consciousness - Common field
+created: 2026-12-08
 ---
-# Plan de acción
+# Action plan
 
-Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fenomenológico, decisiones). IA = interfaz AI (búsqueda, síntesis, estadística, diseño de protocolos, vigilancia de literatura).
+Roles: human researcher = human interface (embodied experiments, phenomenological judgement, decisions). AI = AI interface (search, synthesis, statistics, protocol design, literature monitoring).
 
-## Fase 0. Base (semana 1-2)
-- [ ] Revisar [02 Marco de trabajo](02-marco-de-trabajo.md) y fijar credencias iniciales en [07 Registro de credencias](07-registro-de-credencias.md) (antes de leer más, para medir el propio sesgo).
-- [ ] Crear cuenta en OSF (osf.io) para preregistros.
-- [ ] Leer 3 textos núcleo: Seth & Bayne 2022 (revisión de teorías), COGITATE 2025 (Nature), Butlin et al. 2023 (indicadores en IA).
+## Phase 0. Foundations (weeks 1-2)
+- [ ] Review [02 Framework](02-marco-de-trabajo.md) and set initial credences in [07 Credence log](07-registro-de-credencias.md) (before reading more, to measure one's own bias).
+- [ ] Create an OSF account (osf.io) for preregistrations.
+- [ ] Read 3 core texts: Seth & Bayne 2022 (review of theories), COGITATE 2025 (Nature), Butlin et al. 2023 (indicators in AI).
 
-## Fase 1. Experimentos baratos y con control fuerte (mes 1-2)
-- [x] E4 (IA, multi-instancia): demuestra cómo el "origen común" fabrica correlaciones que parecen campo. Coste 0 €. Es el control conceptual de todo lo demás. Corrido 2026-12-10 con Qwen 1.5B, Llama 1B y Gemma 1B (5.544 llamadas, CPU): sin auto-modelado general (lift solo en Gemma, +0,09; Qwen −0,23), la etiqueta del compañero sí cambia la respuesta (H3), T=0 todo coincide (H4). Pendiente: modelos ≥27B y condición humana.
-- [x] E1 (RNG + intención): enmienda 1 hecha 2026-12-11 sobre datos públicos del GCP 1 (22 eventos preregistrados, 14 válidos): p empírico 0,16, BF10 1,47, no concluyente. GCP 2 no evaluable sin datos crudos (pedir a IONS). El RNG casero queda como opcional.
+## Phase 1. Cheap experiments with strong controls (months 1-2)
+- [x] E4 (AI, multi-instance): shows how "common origin" manufactures correlations that look like a field. Cost €0. It is the conceptual control for everything else. Run 2026-12-10 with Qwen 1.5B, Llama 1B and Gemma 1B (5,544 calls, CPU): no general self-modelling (lift only in Gemma, +0.09; Qwen −0.23), the partner label does change the answer (H3), at T=0 everything agrees (H4). Pending: models ≥27B and human condition.
+- [x] E1 (RNG + intention): amendment 1 done 2026-12-11 on public GCP 1 data (22 preregistered events, 14 valid): empirical p 0.16, BF10 1.47, inconclusive. GCP 2 not evaluable without raw data (ask IONS). The home RNG remains optional.
 
-## Fase 1b. Validación con datos públicos (mes 2, 0 €, CPU)
-- [ ] E3.0-A: pipeline de sincronía con UBM en díadas fNIRS públicas, pares reales vs falsos.
-- [x] E3.0-A2: Enophones corrido (2026-12-10). Criterio C preregistrado no evaluable. Con la enmienda 1 (control de artefacto común validado) NO CUMPLE: no hay sincronía alfa más allá del artefacto. E3 usará la AEC parcial y dispositivos independientes.
-- [x] E3.0-B: puerta de hardware cerrada (2026-12-10): muse4 VALE → 2× Muse S Athena.
+## Phase 1b. Validation with public data (month 2, €0, CPU)
+- [ ] E3.0-A: synchrony pipeline with UBM on public fNIRS dyads, real vs fake pairs.
+- [x] E3.0-A2: Enophones run (2026-12-10). Preregistered criterion C not evaluable. With amendment 1 (validated common-artifact control) NOT MET: there is no alpha synchrony beyond the artifact. E3 will use partial AEC and independent devices.
+- [x] E3.0-B: hardware gate closed (2026-12-10): muse4 ADEQUATE → 2× Muse S Athena.
 
-## Fase 2. Experimentos con hardware (mes 2-4)
-- [ ] E3 (sincronía interneuronal con 2 diademas EEG): solo si E1/E4 están cerrados y E3.0 da pipeline y hardware. Usa la capa UBM de [05 Experimentos](05-experimentos.md).
-- [x] E6 con datos públicos (2026-12-11): inflexión del inicio del sueño ~7 min antes (cumple), sin ralentización crítica; experiencia vs nada no decodificable (nulo). Noches propias con Muse S: solo para vigilia/sueño e inflexión.
-- [ ] E2 (Ganzfeld casero): requiere ~250 sesiones para tener potencia; decidir si merece la pena tras la fase 1.
+## Phase 2. Hardware experiments (months 2-4)
+- [ ] E3 (inter-brain synchrony with 2 EEG headbands): only if E1/E4 are closed and E3.0 delivers pipeline and hardware. Uses the UBM layer from [05 Experiments](05-experimentos.md).
+- [x] E6 with public data (2026-12-11): sleep-onset inflection ~7 min before (met), no critical slowing; experience vs nothing not decodable (null). Own nights with Muse S: only for wake/sleep and inflection.
+- [ ] E2 (home Ganzfeld): needs ~250 sessions to have power; decide whether it is worth it after phase 1.
 
-## Fase 3. IA como laboratorio (continuo)
-- [x] E5: replicar a pequeña escala el test de introspección por inyección de conceptos en un modelo de pesos abiertos. Hecho 2026-12-11 en Gemma3-27B Q3 en CPU: detección explicada por sesgo a "sí" (nulo corregido). Pendiente: barrido fino de α, probe y H2 con OLMo.
-- [ ] Mantener [06 Índice vivo IA y labs](06-indice-vivo-ia-y-labs.md) (revisión mensual).
+## Phase 3. AI as a laboratory (ongoing)
+- [x] E5: replicate at small scale the introspection test via concept injection in an open-weights model. Done 2026-12-11 on Gemma3-27B Q3 on CPU: detection explained by "yes" bias (corrected null). Pending: fine α sweep, probe and H2 with OLMo.
+- [ ] Maintain [06 Living index: AI and labs](06-indice-vivo-ia-y-labs.md) (monthly review).
 
-## Fase 3b. Hipótesis propias (H7-H13, desde 2026-12-10)
-- [x] E8-A (CHSH con LLM): auditoría de pipeline, 0 €. Simulación hecha 2026-12-10: pipeline validado (repo `code/E8/`, `results/E8/`). Corrida real 2026-12-10: dos instancias de Qwen 1.5B, 10.000 ensayos, S = −0,38, juego 45 % (límite 75 %), auditoría limpia.
-- [x] E7 (alineación de color por escala): hecho 2026-12-10 con Qwen2.5 0,5B-7B; alineación > azar desde 3B instruct, RSA crece con escala. Enmienda 1: el positivo sobrevive a controles de colorimetría, píxel y nombres de color; DINOv2 sin lenguaje también comparte estructura humana. GW 1000 permutaciones: CIELAB, Qwen 3B y 7B p ≤ 0,002. Enmienda 2 (2026-12-11): la geometría gradual se generaliza a objetos, olores y Morse (RSA parcial 0,23-0,39), no a consonantes; GW uno a uno solo en objetos con Qwen 7B. Pendiente: GW de controles de visión; siguiente, Gemma-4-26B-A4B en CPU y VLM.
-- [x] E10 (ignición colectiva en agentes): hecho 2026-12-10 con modelos de 0,36-0,5B; nulo (0/18 celdas con umbral). Extensión 3-4B (2026-12-11): Qwen2.5-3B cumple H10a, Llama-3.2-3B no, Gemma-3-4B falla control; umbral en 95-100 % y sube con N (H10b no). Siguiente si hay cómputo: ≥ 7B o variar k.
-- [ ] E9 (sinergia en díadas públicas).
-- [x] E8-B sin participantes (2026-12-11): simulación humana, potencia, cliente offline con sellos e ingesta listos; enmienda 1 (ensayos sin límite de tiempo). Variante con agentes LLM 3B/7B que conocen el juego: 0/20 pactos > 75 %. Falta: piloto de preguntas y 25 parejas.
-- [ ] E11 dentro de E3; E12 opcional.
+## Phase 3b. Own hypotheses (H7-H13, since 2026-12-10)
+- [x] E8-A (CHSH with LLMs): pipeline audit, €0. Simulation done 2026-12-10: pipeline validated (repo `code/E8/`, `results/E8/`). Real run 2026-12-10: two instances of Qwen 1.5B, 10,000 trials, S = −0.38, game 45 % (bound 75 %), clean audit.
+- [x] E7 (colour alignment by scale): done 2026-12-10 with Qwen2.5 0.5B-7B; alignment > chance from 3B instruct, RSA grows with scale. Amendment 1: the positive survives colorimetry, pixel and colour-name controls; language-free DINOv2 also shares human structure. GW 1000 permutations: CIELAB, Qwen 3B and 7B p ≤ 0.002. Amendment 2 (2026-12-11): the graded geometry generalises to objects, odours and Morse (partial RSA 0.23-0.39), not to consonants; one-to-one GW only for objects with Qwen 7B. Pending: GW of vision controls; next, Gemma-4-26B-A4B on CPU and VLMs.
+- [x] E10 (collective ignition in agents): done 2026-12-10 with 0.36-0.5B models; null (0/18 cells with a threshold). 3-4B extension (2026-12-11): Qwen2.5-3B meets H10a, Llama-3.2-3B does not, Gemma-3-4B fails a control; threshold at 95-100 % and it rises with N (H10b not). Next if compute allows: ≥ 7B or vary k.
+- [ ] E9 (synergy in public dyads).
+- [x] E8-B without participants (2026-12-11): human simulation, power, offline client with seals and ingestion ready; amendment 1 (untimed trials). Variant with 3B/7B LLM agents that know the game: 0/20 pacts > 75 %. Missing: question pilot and 25 pairs.
+- [ ] E11 inside E3; E12 optional.
 
-## Fase 4. Síntesis (trimestral)
-- [ ] Actualizar credencias con lo aprendido; escribir nota de síntesis por trimestre.
+## Phase 4. Synthesis (quarterly)
+- [ ] Update credences with what was learned; write a synthesis note each quarter.
 
-## Siguientes pasos inmediatos
-1. Fijar credencias iniciales (10 min).
-2. Elegir primer experimento: recomiendo E4 (gratis, rápido, enseña la trampa principal).
-3. Hardware para E3: lo decide E3.0-B con un criterio fijado de antemano, no la preferencia.
-4. Hardware por defecto si E3.0-B pasa: 2× Muse S Athena (~900 €) + OpenMuse (lectura cruda, LSL multi-dispositivo). Antes de E3: prueba de sincronía temporal entre diademas.
-5. E5 necesita modelo ≥27B (Gemma3-27B-IT): corre en CPU con GGUF de 3 bits (4 CPU, 15 GB, ~22 s por ensayo). En ≤7B el resultado es nulo de forma consistente. Para E4/E7/E10 el siguiente punto de escala en CPU es Gemma-4-26B-A4B (3,8B activos; ver [06 Índice vivo IA y labs](06-indice-vivo-ia-y-labs.md)).
-6. Vigilar (revisión mensual): resultados Ganzfeld multisitio (6 labs, datos cerrados dic 2026), COGITATE fase 2, INTREPID, GCP 2 de IONS.
-7. Dependencias de E3.0: Python 3.12, `pip install universal-brain`, ~2 GB de datos; corre en CPU o Colab. Pesos CC BY-NC: solo uso no comercial.
+## Immediate next steps
+1. Set initial credences (10 min).
+2. Choose the first experiment: I recommend E4 (free, fast, teaches the main trap).
+3. Hardware for E3: decided by E3.0-B with a criterion fixed in advance, not by preference.
+4. Default hardware if E3.0-B passes: 2× Muse S Athena (~€900) + OpenMuse (raw readout, multi-device LSL). Before E3: time-synchrony test between headbands.
+5. E5 needs a model ≥27B (Gemma3-27B-IT): runs on CPU with a 3-bit GGUF (4 CPUs, 15 GB, ~22 s per trial). At ≤7B the result is consistently null. For E4/E7/E10 the next scale point on CPU is Gemma-4-26B-A4B (3.8B active; see [06 Living index: AI and labs](06-indice-vivo-ia-y-labs.md)).
+6. Monitor (monthly review): results of the multisite Ganzfeld (6 labs, data closed Dec 2026), COGITATE phase 2, INTREPID, IONS GCP 2.
+7. E3.0 dependencies: Python 3.12, `pip install universal-brain`, ~2 GB of data; runs on CPU or Colab. CC BY-NC weights: non-commercial use only.
