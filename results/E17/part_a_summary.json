@@ -1,0 +1,143 @@
+{
+ "by_n": [
+  {
+   "n": 3,
+   "networks": 40,
+   "phi_positive": 5,
+   "strongly_connected": 20,
+   "time_mean_s": 0.009729822725057602,
+   "time_max_s": 0.12016463279724121,
+   "timeouts": 0
+  },
+  {
+   "n": 4,
+   "networks": 40,
+   "phi_positive": 3,
+   "strongly_connected": 19,
+   "time_mean_s": 0.024688863009214402,
+   "time_max_s": 0.2883636951446533,
+   "timeouts": 0
+  },
+  {
+   "n": 5,
+   "networks": 40,
+   "phi_positive": 0,
+   "strongly_connected": 10,
+   "time_mean_s": 0.06012958437204361,
+   "time_max_s": 2.0568642616271973,
+   "timeouts": 0
+  },
+  {
+   "n": 6,
+   "networks": 40,
+   "phi_positive": 1,
+   "strongly_connected": 7,
+   "time_mean_s": 0.21125212535262108,
+   "time_max_s": 17.961278200149536,
+   "timeouts": 0
+  }
+ ],
+ "A1": {
+  "fits": {
+   "n": {
+    "slope": 0.13867988289528005,
+    "intercept": -5.365171115859464,
+    "r2": 0.010412424259029388
+   },
+   "n2": {
+    "slope": 0.01461277772979062,
+    "intercept": -5.055286364021202,
+    "r2": 0.009456790833152923
+   }
+  },
+  "best": "n",
+  "extrapolated_seconds": {
+   "20": 0.07490209202404748,
+   "100": 4928.634118941832
+  },
+  "note": "dominated by reducible networks (phi_s = 0 found fast); see part_a_xor_timing.json"
+ },
+ "A2": {
+  "tdmi_uniform": {
+   "pooled": -0.07662732470209532,
+   "n3": 0.4377277646200957,
+   "n4": 0.2657965882046242,
+   "n5": null,
+   "n6": 0.25662904986688456,
+   "pooled_ci95": [
+    -0.19068723824354286,
+    0.06706636993389341
+   ],
+   "adequate": false
+  },
+  "phi_wms_uniform": {
+   "pooled": 0.15127914003677326,
+   "n3": 0.5526414352007339,
+   "n4": 0.44815590555434764,
+   "n5": null,
+   "n6": 0.2705008904002297,
+   "pooled_ci95": [
+    0.05188166449336124,
+    0.2489015748653182
+   ],
+   "adequate": false
+  },
+  "phi_r_uniform": {
+   "pooled": 0.39539182544948603,
+   "n3": 0.5743616807331506,
+   "n4": 0.455528494077532,
+   "n5": null,
+   "n6": 0.2705008904002297,
+   "pooled_ci95": [
+    0.26434274238835453,
+    0.5007407032034031
+   ],
+   "adequate": false
+  },
+  "tdmi_stationary": {
+   "pooled": -0.03523403136586797,
+   "n3": 0.09958645481499073,
+   "n4": 0.1692315054643311,
+   "n5": null,
+   "n6": 0.25662904986688456,
+   "pooled_ci95": [
+    -0.17430022341732462,
+    0.12425251826223499
+   ],
+   "adequate": false
+  },
+  "phi_wms_stationary": {
+   "pooled": 0.1957682613229328,
+   "n3": 0.40257160415183824,
+   "n4": 0.3852892041882101,
+   "n5": null,
+   "n6": 0.2705008904002297,
+   "pooled_ci95": [
+    0.05795582425779322,
+    0.31639009807816654
+   ],
+   "adequate": false
+  },
+  "phi_r_stationary": {
+   "pooled": 0.367484367846873,
+   "n3": 0.44926076829921274,
+   "n4": 0.4563500062399802,
+   "n5": null,
+   "n6": 0.2705008904002297,
+   "pooled_ci95": [
+    0.2329408540360649,
+    0.4684072809873054
+   ],
+   "adequate": false
+  }
+ },
+ "any_proxy_adequate": false,
+ "exploratory_strongly_connected": {
+  "tdmi_uniform": -0.053413797445434126,
+  "phi_wms_uniform": 0.2539317985897095,
+  "phi_r_uniform": 0.6158813317275779,
+  "tdmi_stationary": 0.05152306267860399,
+  "phi_wms_stationary": 0.3211105400135402,
+  "phi_r_stationary": 0.5099928050614514
+ }
+}

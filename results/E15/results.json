@@ -1,0 +1,96 @@
+{
+  "n_raw": 589,
+  "n_used": 512,
+  "exclusions": {
+    "no_exp_year": 76,
+    "impossible_dates": 1,
+    "missing_post_year_imputed_median_delay": 403
+  },
+  "group_sizes": {
+    "pre1976": 123,
+    "pre1980": 164,
+    "non_english": 35,
+    "non_western": 45,
+    "country_known": 512
+  },
+  "T1_era": {
+    "omnibus_stat": 7.80808890301162,
+    "omnibus_p": 0.45715428457154283,
+    "reading": "inconclusive",
+    "holm_significant": [],
+    "n_equivalent": 9
+  },
+  "T2_language": {
+    "omnibus_stat": 7.1138138234809585,
+    "omnibus_p": 0.49005099490050996,
+    "reading": "inconclusive",
+    "holm_significant": [],
+    "n_equivalent": 3
+  },
+  "T3_culture": {
+    "omnibus_stat": 10.00772479871661,
+    "omnibus_p": 0.2512748725127487,
+    "reading": "inconclusive",
+    "holm_significant": [],
+    "n_equivalent": 3
+  },
+  "S1_era_validated": {
+    "omnibus_stat": 9.814064043059453,
+    "omnibus_p": 0.20787921207879212,
+    "reading": "inconclusive",
+    "holm_significant": [],
+    "n_equivalent": 2
+  },
+  "S2_era_1980": {
+    "omnibus_stat": 16.789654352817227,
+    "omnibus_p": 0.033996600339966,
+    "reading": "variation",
+    "holm_significant": [
+      "ai_obe"
+    ],
+    "n_equivalent": 8
+  },
+  "S3_delay_within_post": {
+    "ai_obe": {
+      "rho": 0.04490577590492199,
+      "p": 0.37708730089600334
+    },
+    "ai_unity": {
+      "rho": 0.006976483409753781,
+      "p": 0.890906996957513
+    },
+    "ai_hellish": {
+      "rho": 0.003868470614830041,
+      "p": 0.9393770008587247
+    },
+    "ai_clinical": {
+      "rho": -0.07884393880581579,
+      "p": 0.12055248886778612
+    },
+    "ai_esp": {
+      "rho": 0.06607958010259708,
+      "p": 0.19342257504222277
+    },
+    "ai_past_lives": {
+      "rho": -0.0028234349331331876,
+      "p": 0.9557339602749196
+    },
+    "ai_world_future": {
+      "rho": 0.06533951653001811,
+      "p": 0.1984695862004266
+    },
+    "ai_aliens": {
+      "rho": 0.01817353245021361,
+      "p": 0.7208566758807702
+    },
+    "validated": {
+      "rho": -0.012519350679769078,
+      "p": 0.8055775620428526
+    },
+    "greyson_score": {
+      "rho": 0.005073187071417861,
+      "p": 0.92055270551421
+    }
+  },
+  "H17": "not decided (inconclusive)"
+}
