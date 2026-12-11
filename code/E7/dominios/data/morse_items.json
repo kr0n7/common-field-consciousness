@@ -1,0 +1,182 @@
+[
+{
+"label": "A",
+"code": ".-",
+"text": "short long"
+},
+{
+"label": "B",
+"code": "-...",
+"text": "long short short short"
+},
+{
+"label": "C",
+"code": "-.-.",
+"text": "long short long short"
+},
+{
+"label": "D",
+"code": "-..",
+"text": "long short short"
+},
+{
+"label": "E",
+"code": ".",
+"text": "short"
+},
+{
+"label": "F",
+"code": "..-.",
+"text": "short short long short"
+},
+{
+"label": "G",
+"code": "--.",
+"text": "long long short"
+},
+{
+"label": "H",
+"code": "....",
+"text": "short short short short"
+},
+{
+"label": "I",
+"code": "..",
+"text": "short short"
+},
+{
+"label": "J",
+"code": ".---",
+"text": "short long long long"
+},
+{
+"label": "K",
+"code": "-.-",
+"text": "long short long"
+},
+{
+"label": "L",
+"code": ".-..",
+"text": "short long short short"
+},
+{
+"label": "M",
+"code": "--",
+"text": "long long"
+},
+{
+"label": "N",
+"code": "-.",
+"text": "long short"
+},
+{
+"label": "O",
+"code": "---",
+"text": "long long long"
+},
+{
+"label": "P",
+"code": ".--.",
+"text": "short long long short"
+},
+{
+"label": "Q",
+"code": "--.-",
+"text": "long long short long"
+},
+{
+"label": "R",
+"code": ".-.",
+"text": "short long short"
+},
+{
+"label": "S",
+"code": "...",
+"text": "short short short"
+},
+{
+"label": "T",
+"code": "-",
+"text": "long"
+},
+{
+"label": "U",
+"code": "..-",
+"text": "short short long"
+},
+{
+"label": "V",
+"code": "...-",
+"text": "short short short long"
+},
+{
+"label": "W",
+"code": ".--",
+"text": "short long long"
+},
+{
+"label": "X",
+"code": "-..-",
+"text": "long short short long"
+},
+{
+"label": "Y",
+"code": "-.--",
+"text": "long short long long"
+},
+{
+"label": "Z",
+"code": "--..",
+"text": "long long short short"
+},
+{
+"label": "1",
+"code": ".----",
+"text": "short long long long long"
+},
+{
+"label": "2",
+"code": "..---",
+"text": "short short long long long"
+},
+{
+"label": "3",
+"code": "...--",
+"text": "short short short long long"
+},
+{
+"label": "4",
+"code": "....-",
+"text": "short short short short long"
+},
+{
+"label": "5",
+"code": ".....",
+"text": "short short short short short"
+},
+{
+"label": "6",
+"code": "-....",
+"text": "long short short short short"
+},
+{
+"label": "7",
+"code": "--...",
+"text": "long long short short short"
+},
+{
+"label": "8",
+"code": "---..",
+"text": "long long long short short"
+},
+{
+"label": "9",
+"code": "----.",
+"text": "long long long long short"
+},
+{
+"label": "0",
+"code": "-----",
+"text": "long long long long long"
+}
+]

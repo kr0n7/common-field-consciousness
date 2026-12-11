@@ -1,0 +1,178 @@
+[
+{
+"label": "PA",
+"text": "\"pa\" (the consonant sound at the start of \"pat\")",
+"rasgos": [
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"label": "TA",
+"text": "\"ta\" (the consonant sound at the start of \"top\")",
+"rasgos": [
+0,
+0,
+0,
+0,
+1
+]
+},
+{
+"label": "KA",
+"text": "\"ka\" (the consonant sound at the start of \"cat\")",
+"rasgos": [
+0,
+0,
+0,
+0,
+2
+]
+},
+{
+"label": "FA",
+"text": "\"fa\" (the consonant sound at the start of \"fat\")",
+"rasgos": [
+0,
+0,
+1,
+0,
+0
+]
+},
+{
+"label": "THETA",
+"text": "\"tha\" (the consonant sound at the start of \"thin\")",
+"rasgos": [
+0,
+0,
+1,
+0,
+1
+]
+},
+{
+"label": "SA",
+"text": "\"sa\" (the consonant sound at the start of \"sat\")",
+"rasgos": [
+0,
+0,
+1,
+1,
+1
+]
+},
+{
+"label": "SHA",
+"text": "\"sha\" (the consonant sound at the start of \"shop\")",
+"rasgos": [
+0,
+0,
+1,
+1,
+2
+]
+},
+{
+"label": "BA",
+"text": "\"ba\" (the consonant sound at the start of \"bat\")",
+"rasgos": [
+1,
+0,
+0,
+0,
+0
+]
+},
+{
+"label": "DA",
+"text": "\"da\" (the consonant sound at the start of \"dog\")",
+"rasgos": [
+1,
+0,
+0,
+0,
+1
+]
+},
+{
+"label": "GA",
+"text": "\"ga\" (the consonant sound at the start of \"gap\")",
+"rasgos": [
+1,
+0,
+0,
+0,
+2
+]
+},
+{
+"label": "VA",
+"text": "\"va\" (the consonant sound at the start of \"van\")",
+"rasgos": [
+1,
+0,
+1,
+0,
+0
+]
+},
+{
+"label": "THAT",
+"text": "\"dha\" (the consonant sound at the start of \"this\")",
+"rasgos": [
+1,
+0,
+1,
+0,
+1
+]
+},
+{
+"label": "ZA",
+"text": "\"za\" (the consonant sound at the start of \"zoo\")",
+"rasgos": [
+1,
+0,
+1,
+1,
+1
+]
+},
+{
+"label": "ZHA",
+"text": "\"zha\" (the consonant sound at the start of \"measure\")",
+"rasgos": [
+1,
+0,
+1,
+1,
+2
+]
+},
+{
+"label": "MA",
+"text": "\"ma\" (the consonant sound at the start of \"mat\")",
+"rasgos": [
+1,
+1,
+0,
+0,
+0
+]
+},
+{
+"label": "NA",
+"text": "\"na\" (the consonant sound at the start of \"nap\")",
+"rasgos": [
+1,
+1,
+0,
+0,
+1
+]
+}
+]
