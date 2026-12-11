@@ -2,7 +2,7 @@
 
 Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md). Campos prefijados desde el protocolo; lo marcado **POR FIJAR** se decide antes de registrar.
 
-- **Estado:** borrador
+- **Estado:** borrador (diseño casero). Sustituido por la [enmienda 1](E1-enmienda1-gcp.md): análisis confirmatorio sobre datos públicos del GCP.
 
 ## Hipótesis
 - H1: la intención dirigida desplaza la media de un generador aleatorio físico (alta > baja).

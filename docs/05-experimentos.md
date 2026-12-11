@@ -16,6 +16,7 @@ Reglas comunes: [02 Marco de trabajo](02-marco-de-trabajo.md) §5. Todos se prer
 - **Trampa a evitar:** elegir ventanas o eventos a posteriori (justo lo que Bancel identifica en el GCP). Los positivos de 2025-2026 (Radin Nochevieja, HeartMath/Dispenza) son post hoc con muchas métricas: el contraejemplo exacto.
 - **Fijar en el preregistro:** una sola prueba (z acumulado), un criterio de parada, y declarar el efecto mínimo detectable (~0,0006 en proporción con 6,2 M bits). Publicar datos crudos y hash del preregistro.
 - **Expectativa realista:** nulo. Su valor es aprender a montar un pipeline limpio.
+- **Enmienda 1 (2026-12-11):** en vez de RNG propio, análisis confirmatorio sobre datos públicos del GCP 1 (2016-2025): 22 eventos programados fijados antes de mirar datos (10 años nuevos, 2 finales del Mundial, 5 inauguraciones olímpicas, 3 ceremonias de Estado/Iglesia, 2 eclipses totales), estadístico formal GCP (Stouffer Z² por segundo), prueba primaria contra 20 ventanas de control por evento (±7k días), BF con prior de replicación δ ~ N(0,33; 0,10). Potencia ≈ 0,46. Preregistro: `preregistro/E1-enmienda1-gcp.md`. GCP 2 solo si publica datos crudos.
 
 ## E2. Ganzfeld casero
 - **Hipótesis:** el receptor identifica el objetivo por encima del 25 % (4 opciones).
