@@ -139,7 +139,15 @@ Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered 
 - **Phase 2:** second-order and compound-stimulus conditioning (UAL criteria). Unpaired control plates.
 - **Value:** minimal marker without neurons and without language; contrasts the criteria applied to LLMs with a non-human organism.
 
-## E14. Analytic idealism, filter auxiliary: self-transcendence vs brain activity and complexity (H15, €0, public data)
+## E13. Habituation without neurons: reanalysis of public *Physarum* data (H14, €0, CPU) — DONE 2026-12-11
+- **Line:** B (basal cognition). Preregistration fixed before analysis ([preregistro/E13-physarum-habituation-reanalysis.md](../preregistro/E13-physarum-habituation-reanalysis.md), PR #35).
+- **Data:** Boisseau 2016 (quinine and caffeine, 3,662 rows, Zenodo 4943324) and Vogel & Dussutour 2016 (salt: 5-day habituation, recovery, transfer by fusion; Zenodo 4990580).
+- **Result:** H14 as preregistered is **not met**. With salt, decrement (−0.16 ln/day, p < 10⁻⁵⁰) and spontaneous recovery (day 9 equivalent to naive) replicate cleanly. With quinine there is decrement and recovery; caffeine is not a repellent on crossing time (crossed faster than agar from day 1). The preregistered specificity contrast was misspecified (it compared two different bridges); the correct contrast against naive plasmodia supports specificity only weakly (n = 18).
+- **H14b** (step vs gradual per individual): not evaluable; the test also labels the agar control as "step".
+- **H14c** (transfer by fusion): "mixed" by the rule, mostly graded: crossing time falls with the habituated fraction (38 → 26 min) and saturates around 2/3. Fits absorbed salt as the carrier (Boussard 2019).
+- **Results:** [results/E13/](../results/E13/README.md). Next useful step: raw *Stentor* (Rajan 2023) or anticipation (Saigusa) data if they appear in a reachable repository; E12 still needs an own culture.
+
+## E14. Analytic idealism, filter auxiliary: self-transcendence vs brain activity and complexity (H16, €0, public data)
 - **Line:** A (metaphysical level). Rationale: [10 Analytic idealism](10-analytic-idealism-testability.md).
 - **Data:** open EEG of 35 people who inhaled DMT in natural settings, with 5D-ASC, NDE and MEQ scales (Zenodo 3992359).
 - **Test:** between-person rank correlation of a self-transcendence composite with the DMT-vs-baseline change in broadband power (activity) and Lempel-Ziv complexity. Filter account: negative/non-positive; entropic physicalism: positive on complexity.

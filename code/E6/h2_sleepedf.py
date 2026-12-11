@@ -1,7 +1,7 @@
-"""E6 · H2: inflexión y ralentización crítica antes del inicio del sueño (Sleep-EDF cassette).
+"""E6 · H2: inflection and critical slowing before sleep onset (Sleep-EDF cassette).
 
-Implementa el análisis fijado en preregistro/E6-sueno-discontinuidad.md (2026-12-11).
-Uso: python h2_sleepedf.py DIR_SC SC-subjects.xls --out results/E6
+Implements the analysis fixed in preregistro/E6-sueno-discontinuidad.md (2026-12-11).
+Usage: python h2_sleepedf.py DIR_SC SC-subjects.xls --out results/E6
 """
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ from scipy.ndimage import gaussian_filter1d, uniform_filter1d
 from scipy.signal import butter, sosfiltfilt
 from scipy.stats import kendalltau, wilcoxon
 
-FS_IDX = 5.0          # s por punto del índice
+FS_IDX = 5.0          # s per index point
 SLEEP = {"Sleep stage 1", "Sleep stage 2", "Sleep stage 3", "Sleep stage 4", "Sleep stage R"}
 PRE, POST = 30 * 60, 10 * 60
 
@@ -33,7 +33,7 @@ def stages(annot_path, n_ep):
 
 
 def sleep_onset(lab, t_lights):
-    """Primera época de sueño tras apagar luces que abre ≥10 épocas seguidas de sueño."""
+    """First sleep epoch after lights off that opens ≥10 consecutive sleep epochs."""
     is_s = np.array([x in SLEEP for x in lab])
     for i in range(int(np.ceil(t_lights / 30)), len(lab) - 10):
         if is_s[i:i + 10].all():
@@ -42,7 +42,7 @@ def sleep_onset(lab, t_lights):
 
 
 def depth_index(x, fs):
-    """log(P 1-8 / P 8-30) en ventanas de 5 s (Hann)."""
+    """log(P 1-8 / P 8-30) in 5 s windows (Hann)."""
     n = int(FS_IDX * fs)
     m = len(x) // n
     seg = x[: m * n].reshape(m, n) * np.hanning(n)
@@ -65,7 +65,7 @@ def hinge(t, y, lo=-25 * 60, hi=5 * 60):
 
 
 def ews(y, w=36):
-    """Varianza y autocorrelación lag-1 en ventanas móviles de 3 min (36 puntos)."""
+    """Variance and lag-1 autocorrelation in 3 min moving windows (36 points)."""
     v, ac = np.full(len(y), np.nan), np.full(len(y), np.nan)
     for i in range(w - 1, len(y)):
         s = y[i - w + 1: i + 1]
@@ -103,7 +103,7 @@ def night(psg, hyp, lights, chans):
     for ch in chans:
         x = sosfiltfilt(sos, raw.get_data(picks=[ch])[0])
         idx = depth_index(x[int(a * fs): int((t_so + POST) * fs)], fs)
-        t = a - t_so + FS_IDX * (np.arange(len(idx)) + 1)       # fin de cada ventana, s rel. SO
+        t = a - t_so + FS_IDX * (np.arange(len(idx)) + 1)       # end of each window, s rel. SO
         sm = uniform_filter1d(idx, 12, mode="nearest")
         w = (t >= -PRE) & (t <= POST)
         t_star = hinge(t[w], sm[w])

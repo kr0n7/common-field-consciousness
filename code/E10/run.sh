@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Ejecuta E10 completo. Requiere acceso a huggingface.co.
-# Uso: bash code/E10/run.sh [reps]
+# Runs the full E10. Requires access to huggingface.co.
+# Usage: bash code/E10/run.sh [reps]
 set -euo pipefail
 export HF_HUB_DISABLE_XET=1
 REPS=${1:-10}

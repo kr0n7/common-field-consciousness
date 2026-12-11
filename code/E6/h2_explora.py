@@ -1,6 +1,6 @@
-"""E6 · H2 exploratorio (post hoc, no preregistrado): ¿la inflexión t* precede al primer
-sueño puntuado o solo a la racha de 5 min que define SO?
-Uso: python h2_explora.py DIR_SC SC-subjects.xls results/E6"""
+"""E6 · H2 exploratory (post hoc, not preregistered): does the inflection t* precede the first
+scored sleep or only the 5-min run that defines SO?
+Usage: python h2_explora.py DIR_SC SC-subjects.xls results/E6"""
 import datetime as dt
 import json
 import re

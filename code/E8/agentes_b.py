@@ -1,16 +1,16 @@
-"""E8-B con agentes LLM: dos copias de un modelo que CONOCEN el juego CHSH (variante de la
-fase B sin humanos). Condiciones:
-  - sin_pacto: cada copia conoce las reglas y sabe que su pareja es una copia idéntica; nada más.
-  - pacto: antes de separarse, el modelo redacta una estrategia (texto, T=0,7, semilla k = una
-    "pareja"); ambas copias la reciben. El pacto es una variable oculta local explícita.
-Óptimo local = 75 % de victorias (S = 2). Predicción H1: <= 75 %.
+"""E8-B with LLM agents: two copies of a model that KNOW the CHSH game (variant of
+phase B without humans). Conditions:
+  - sin_pacto (no pact): each copy knows the rules and knows that its partner is an identical copy; nothing more.
+  - pacto (pact): before separating, the model drafts a strategy (text, T=0.7, seed k = one
+    "pair"); both copies receive it. The pact is an explicit local hidden variable.
+Local optimum = 75 % wins (S = 2). H1 prediction: <= 75 %.
 
-Cada lado ve un prompt fijo por (pareja, lado, entrada), sin canal y sin historial, así que su
-respuesta a T = 1 es una Bernoulli fija: se calcula exacta con los logits de "0"/"1" (masa en
-otros tokens = ensayo perdido) y los ensayos se muestrean con RNG independientes por lado.
-Equivale a llamar a dos instancias sin estado, sin el coste de miles de llamadas.
+Each side sees a fixed prompt per (pair, side, input), with no channel and no history, so its
+answer at T = 1 is a fixed Bernoulli: it is computed exactly from the logits of "0"/"1" (mass on
+other tokens = lost trial) and trials are sampled with independent RNGs per side.
+Equivalent to calling two stateless instances, without the cost of thousands of calls.
 
-Uso: python agentes_b.py --model ~/models/qwen2.5-7b.gguf --tag qwen7b [--pacts 10] [--n 10000]
+Usage: python agentes_b.py --model ~/models/qwen2.5-7b.gguf --tag qwen7b [--pacts 10] [--n 10000]
 """
 from __future__ import annotations
 
@@ -52,13 +52,13 @@ def probs(llm, text, tok0, tok1):
 
 
 def side_table(llm, pact, tok):
-    """P(bit 0), P(bit 1) por lado y entrada estándar (0/1)."""
+    """P(bit 0), P(bit 1) per side and standard input (0/1)."""
     sysmsg = RULES + (f"\n\nBefore the game you and your partner agreed on this strategy:\n{pact}" if pact else "")
     return {(s, i): probs(llm, chatml(sysmsg, PLAY.format(side=s, bit=i)), *tok) for s in "AB" for i in (0, 1)}
 
 
 def std_input(side, setting):
-    # Convención del repo: SIGN[a,b] = -1 solo en (a=0, b=1). Juego estándar: gana si
+    # Repo convention: SIGN[a,b] = -1 only at (a=0, b=1). Standard game: win if
     # xA XOR xB = iA AND iB  => iA = 1 - a, iB = b ; bit 0 -> +1, bit 1 -> -1.
     return 1 - setting if side == "A" else setting
 
@@ -101,7 +101,7 @@ def main():
     ss = np.random.SeedSequence([SEED, sum(map(ord, tag))])
     rngs = [np.random.default_rng(s) for s in ss.spawn(8)]
 
-    # sin pacto: una sola "pareja"
+    # no pact: a single "pair"
     tab = side_table(llm, None, tok)
     a, b, x, y = sample(tab, n, *rngs[:4])
     rep = analyse(a, b, x, y, n_plan=n, seed=SEED)
@@ -109,7 +109,7 @@ def main():
                                         "p_win_exacta": p_win_exact(tab), "informe": asdict(rep)}
     print("sin_pacto", round(p_win_exact(tab), 4), rep.verdict, flush=True)
 
-    # pacto: n_pacts parejas, n / n_pacts ensayos cada una
+    # pact: n_pacts pairs, n / n_pacts trials each
     per = n // n_pacts
     pacts, cols = [], [[], [], [], []]
     for k in range(n_pacts):

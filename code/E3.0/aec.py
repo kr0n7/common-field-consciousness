@@ -1,34 +1,34 @@
-"""E3.0 criterio C: AEC entre miembros de díadas reales vs pseudo-díadas (Enophones).
+"""E3.0 criterion C: AEC between members of real dyads vs pseudo-dyads (Enophones).
 
-Análisis fijado antes de ver datos (ver README):
-- Canales: C3 y C4 (A1/A2 son lóbulos de oreja, casi referencia). Par homólogo
-  C3-C3 y C4-C4, media de los dos.
-- Banda primaria: alfa 8-12 Hz (una sola banda). Filtro FIR de fase cero, Hilbert,
-  envolvente, épocas de 4 s sin solapar (>= 3 s), Pearson por época, Fisher z,
-  media por díada x tarea.
-- Épocas descartadas si algún canal supera 150 µV pico a pico en la banda ancha 1-40 Hz
-  (en cualquiera de los dos miembros).
-- Alineación de parejas reales: por sello UNIX (solape >= 50 % de la más corta). Si no
-  hay solape, por inicio relativo y se marca `align=relative`.
-- Nulo 1 (pseudo-díadas): P01 de la díada i con P02 de la díada j != i, misma
-  modalidad y tarea, alineados por inicio relativo. Estadístico: media de las díadas
-  reales - media de pseudo; p por permutación (10.000 emparejamientos aleatorios
-  sin díada real; unilateral).
-- Nulo 2 (desplazamiento): pareja real con P02 desplazado circularmente 30-60 s.
-- Controles H12: (a) red eléctrica: AEC en 48-52 Hz real vs pseudo; el efecto alfa se
-  recalcula con la AEC 50 Hz como covariable (residuo por regresión lineal a nivel de
-  díada-tarea). (b) hora: correlación de Spearman entre AEC de pseudo-díadas y
-  |diferencia de hora de inicio|; y nulo restringido a pseudo-díadas con inicio a
-  menos de 2 h. Si (b) no tiene sellos de tiempo, se marca no evaluable.
-- Criterio C se cumple si, en tareas de interacción (puzzle+dominó), diferencia
-  real - pseudo > 0 con p < 0,05 en el nulo 1 Y en el nulo 2, y sigue > 0 tras el
-  control de 50 Hz.
-Secundario: presencial vs online; interacción vs reposo; banda theta 4-7 y beta 13-30.
+Analysis fixed before seeing data (see README):
+- Channels: C3 and C4 (A1/A2 are earlobes, almost a reference). Homologous pair
+  C3-C3 and C4-C4, mean of the two.
+- Primary band: alpha 8-12 Hz (a single band). Zero-phase FIR filter, Hilbert,
+  envelope, non-overlapping 4 s epochs (>= 3 s), Pearson per epoch, Fisher z,
+  mean per dyad x task.
+- Epochs discarded if any channel exceeds 150 µV peak to peak in the 1-40 Hz broadband
+  (in either of the two members).
+- Alignment of real pairs: by UNIX timestamp (overlap >= 50 % of the shorter one). If there
+  is no overlap, by relative start, marked `align=relative`.
+- Null 1 (pseudo-dyads): P01 of dyad i with P02 of dyad j != i, same
+  modality and task, aligned by relative start. Statistic: mean of real dyads
+  - mean of pseudo; p by permutation (10,000 random pairings
+  without a real dyad; one-sided).
+- Null 2 (shift): real pair with P02 circularly shifted by 30-60 s.
+- H12 controls: (a) power grid: AEC at 48-52 Hz real vs pseudo; the alpha effect is
+  recomputed with the 50 Hz AEC as covariate (residual from linear regression at
+  dyad-task level). (b) time of day: Spearman correlation between pseudo-dyad AEC and
+  |difference in start time|; and a null restricted to pseudo-dyads starting less
+  than 2 h apart. If (b) has no timestamps, it is marked not evaluable.
+- Criterion C is met if, in interaction tasks (puzzle+dominoes), the difference
+  real - pseudo > 0 with p < 0.05 in null 1 AND in null 2, and it stays > 0 after the
+  50 Hz control.
+Secondary: in person vs online; interaction vs rest; theta band 4-7 and beta 13-30.
 
-EXPLORATORIO (añadido tras ver datos, 2026-12-10; NO preregistrado): con el umbral fijo
-de 150 µV no pasa ninguna época (señal cruda de electrodos secos, mediana pico a pico
-~900 µV). `--ref ears` re-referencia C3/C4 a la media A1/A2 y `--ptp robust` rechaza
-épocas con pico a pico > mediana + 3·MAD de cada registro.
+EXPLORATORY (added after seeing data, 2026-12-10; NOT preregistered): with the fixed threshold
+of 150 µV no epoch passes (raw signal from dry electrodes, median peak to peak
+~900 µV). `--ref ears` re-references C3/C4 to the A1/A2 mean and `--ptp robust` rejects
+epochs with peak to peak > median + 3·MAD of each recording.
 """
 from __future__ import annotations
 
@@ -88,11 +88,11 @@ def prep(rec: eno.Rec):
 
 
 def align(r1, r2, relative=False):
-    """Índices de inicio de cada registro y longitud común (muestras)."""
+    """Start indices of each recording and common length (samples)."""
     sr = r1.srate
     n1, n2 = r1.data.shape[1], r2.data.shape[1]
     if not relative and r1.t0 is not None and r2.t0 is not None and r1.t0 > 1e8:
-        d = int(round((r2.t0 - r1.t0) * sr))  # r2 empieza d muestras después
+        d = int(round((r2.t0 - r1.t0) * sr))  # r2 starts d samples later
         s1, s2 = (d, 0) if d > 0 else (0, -d)
         n = min(n1 - s1, n2 - s2)
         if n >= 0.5 * min(n1, n2):
@@ -199,7 +199,7 @@ def main():
 
         yr, yp = val(real), val(pseudo)
         obs = yr.mean() - yp.mean()
-        # permutación: conjuntos de pseudo-díadas del mismo tamaño que las reales
+        # permutation: sets of pseudo-dyads of the same size as the real ones
         null = np.array([rng.choice(yp, size=len(yr), replace=False).mean() - yp.mean()
                          for _ in range(a.nperm)]) if len(yp) >= len(yr) else np.array([np.nan])
         p_pseudo = float((np.sum(null >= obs) + 1) / (len(null) + 1))
@@ -208,7 +208,7 @@ def main():
         if shift:
             ys = np.array([r[f"aec_{band}"] for r in shift])
             d = yr.mean() - ys.mean()
-            # signo-permutación pareada real vs shift
+            # paired sign permutation real vs shift
             pairs = {(r["recording"], r["task"], r["d1"]): r[f"aec_{band}"] for r in shift}
             dd = np.array([r[f"aec_{band}"] - pairs[(r["recording"], r["task"], r["d1"])] for r in real
                            if (r["recording"], r["task"], r["d1"]) in pairs])

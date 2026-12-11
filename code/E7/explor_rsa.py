@@ -1,6 +1,6 @@
-"""E7 enmienda 1, EXPLORATORIO (no preregistrado): RSA parcial frente a geometría trivial del píxel.
-La parcial | CIELAB resultó poco específica (RGB y DINOv2 aleatorio también > 0), así que se controla
-además por RGB y por DINOv2 aleatorio. Salida: results/E7/enmienda1/rsa_parcial_exploratorio.csv"""
+"""E7 amendment 1, EXPLORATORY (not preregistered): partial RSA against trivial pixel geometry.
+The partial | CIELAB turned out to be not very specific (RGB and random DINOv2 also > 0), so we additionally
+control for RGB and random DINOv2. Output: results/E7/enmienda1/rsa_parcial_exploratorio.csv"""
 import os, glob, csv, numpy as np
 from controls_analysis import mantel, boot_ci, HERE, RES
 from colorspace import dist_matrix
@@ -20,7 +20,7 @@ for name, D in C.items():
         r, p = mantel(H, D, cv, 10000, rng); lo, hi = boot_ci(H, D, cv, 1000, rng)
         rows.append(dict(model=name, control=tag, rsa=round(r, 4), p_mantel=round(p, 5), ci_lo=round(lo, 4), ci_hi=round(hi, 4)))
         print(rows[-1], flush=True)
-# Qwen controlado además por DINOv2 entrenado (¿aporta algo que la visión sin lenguaje no tenga?)
+# Qwen additionally controlled for trained DINOv2 (does it add anything that language-free vision lacks?)
 for q in ('qwen2.5__3__instruct', 'qwen2.5__7__instruct'):
     cv = [LAB, RGB, RND, C['vis__dinov2s'], C['vis__dinov2b']]
     r, p = mantel(H, C[q], cv, 10000, rng); lo, hi = boot_ci(H, C[q], cv, 1000, rng)

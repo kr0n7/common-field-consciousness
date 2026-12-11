@@ -33,4 +33,4 @@ Testable content therefore lives only in the **auxiliary commitments** the theor
 - Re-read the E1, E3 and E8 results as constraints on "leaky" idealism (P5), alongside H1.
 
 ## Hypothesis
-H15 in [07 Credence log](07-registro-de-credencias.md): filter / impairment auxiliary of analytic idealism.
+H16 in [07 Credence log](07-registro-de-credencias.md): filter / impairment auxiliary of analytic idealism.

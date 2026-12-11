@@ -1,4 +1,4 @@
-# Preregistration: E14 Does self-transcendence track less brain activity and less complexity? Reanalysis of public DMT EEG (H15)
+# Preregistration: E14 Does self-transcendence track less brain activity and less complexity? Reanalysis of public DMT EEG (H16)
 
 - **Line:** A (common field; the metaphysical version, analytic idealism). No link to line B.
 - **Status:** fixed before any outcome value was analysed (2026-12-11). Registered in this repository by pull request before the analysis code is run.
@@ -36,7 +36,7 @@ The two accounts make opposite predictions about **neural complexity**, and only
 - **I (global intensity, secondary):** `5D-Total`.
 
 ## Hypotheses and tests
-**H15 (filter / impairment auxiliary of analytic idealism):** across participants, more self-transcendence goes with *less* brain activity and *not more* neural complexity.
+**H16 (filter / impairment auxiliary of analytic idealism):** across participants, more self-transcendence goes with *less* brain activity and *not more* neural complexity.
 
 - **T1 (discriminating, primary):** Spearman ρ(X, ΔC). Filter account: ρ ≤ 0. Entropic physicalism: ρ > 0.
 - **T2 (directional only for the filter account, primary):** Spearman ρ(X, ΔA). Filter account: ρ < 0. Physicalism: no constraint.
@@ -60,7 +60,7 @@ The two accounts make opposite predictions about **neural complexity**, and only
 - Exploratory: change in the beliefs scale `MBS-Idealismo` (post − pre) and its rank correlation with X. Sociological only; belief change is not evidence about the world.
 
 ## What would change credences
-- H15 (new, prior 10-20 %): rises with the "for the filter auxiliary" row; drops with either "against" row; unchanged when inconclusive.
+- H16 (new, prior 10-20 %): rises with the "for the filter auxiliary" row; drops with either "against" row; unchanged when inconclusive.
 - H3 (consciousness is fundamental): this test bears only on one auxiliary. Bare idealism survives any outcome; the doc records which versions are tested and which are not.
 
 ## Software
