@@ -138,3 +138,9 @@ Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered 
 - **Phase 1:** replicate Saigusa's anticipation (3 dry pulses at a fixed interval; measure spontaneous slowdown at the 4th).
 - **Phase 2:** second-order and compound-stimulus conditioning (UAL criteria). Unpaired control plates.
 - **Value:** minimal marker without neurons and without language; contrasts the criteria applied to LLMs with a non-human organism.
+
+## E14. Analytic idealism, filter auxiliary: self-transcendence vs brain activity and complexity (H15, €0, public data)
+- **Line:** A (metaphysical level). Rationale: [10 Analytic idealism](10-analytic-idealism-testability.md).
+- **Data:** open EEG of 35 people who inhaled DMT in natural settings, with 5D-ASC, NDE and MEQ scales (Zenodo 3992359).
+- **Test:** between-person rank correlation of a self-transcendence composite with the DMT-vs-baseline change in broadband power (activity) and Lempel-Ziv complexity. Filter account: negative/non-positive; entropic physicalism: positive on complexity.
+- **Preregistration:** [preregistro/E14-analytic-idealism-filter-dmt.md](../preregistro/E14-analytic-idealism-filter-dmt.md).

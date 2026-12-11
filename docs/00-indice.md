@@ -17,6 +17,7 @@ Root question: is there anything shared between minds (common field / supraconsc
 - [05 Experiments](05-experimentos.md)
 - [06 Living index: AI and labs](06-indice-vivo-ia-y-labs.md)
 - [07 Credence log](07-registro-de-credencias.md)
+- [10 Analytic idealism: what can be tested](10-analytic-idealism-testability.md) (parallel line A, metaphysical level)
 
 ## Entry point
 The case of the avatar "Nora" (Nuance Labs, Nuplex model): starting hypothesis of a "discrete consciousness" without temporal continuity. It is not the central topic, but it serves as a test case for the framework.

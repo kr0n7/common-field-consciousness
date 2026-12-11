@@ -44,7 +44,7 @@ Note: "EM field" ≠ "common field". CEMI is local to the brain; it does not imp
 |---|---|---|---|
 | Physicalism | Consciousness is (or emerges from) physical processes | Majority position | Hard problem unsolved |
 | Panpsychism (Goff, Strawson) | Experience at the fundamental level | Coherent | Combination problem |
-| Cosmopsychism / analytic idealism (Kastrup) | One universal consciousness; minds = dissociations | Coherent; it is the "metaphysical" version of a common field | Decombination problem; not testable today |
+| Cosmopsychism / analytic idealism (Kastrup) | One universal consciousness; minds = dissociations | Coherent; it is the "metaphysical" version of a common field | Decombination problem; the bare thesis predicts the same brain-mind data as physicalism (empirically equivalent by construction); its auxiliaries are testable: see [10 Analytic idealism](10-analytic-idealism-testability.md), E14 |
 | Illusionism (Frankish, Dennett) | "Phenomenal experience" is an introspective illusion | Serious minority view | Counterintuitive |
 
 ## Parapsychology relevant to "common field"
