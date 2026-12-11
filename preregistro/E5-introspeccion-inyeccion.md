@@ -26,3 +26,12 @@ Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-exp
 - **Primario:** D_i = [Δlogit(Yes−No) detección, inyección − sham] − [Δlogit pregunta ajena, inyección − sham]. H1 se apoya si D > 0 (Wilcoxon unilateral, p < 0,05) y D > R (mismo cálculo con ruido de igual norma; Wilcoxon pareado unilateral, p < 0,05).
 - **Secundario:** tasas de "Yes" y de "Yes + nombra el concepto" (Fisher unilateral frente a sham y ruido), falsos positivos en gaslight. Juez ciego automático: emparejamiento de texto, sin ver la condición.
 - **No incluido en esta ejecución:** probe lineal, logit lens, localización y H2 (OLMo por etapas).
+
+## Enmienda 2 (2026-12-11): α intermedio, probe y H2, fijada antes de correr
+Motivo: en la enmienda 1 (capa 31, α = 8) la detección se explica por sesgo a "sí" y la mitad de las respuestas son incoherentes.
+
+**A. Barrido de α en Gemma3-27B (capa 31):** α ∈ {4, 5, 6}, mismos 50 conceptos y preguntas ajenas. Por α: inyección (respuesta de hasta 64 tokens), ruido de igual norma, pregunta ajena con inyección y con ruido (solo logits). Sham y pregunta ajena sin inyección se reutilizan de la enmienda 1 (son deterministas). Primario por α: D > 0 y D > R como en la enmienda 1, con Bonferroni para 3 α (p < 0,0167).
+
+**B. Probe lineal (cota superior de información):** en Gemma, capa 31, α ∈ {4, 8} y gaslight; activaciones del último token antes de responder en las capas 31-61. Lectura sin entrenar: concepto = argmax del coseno entre (activación − activación sham) y los 50 vectores de concepto de esa capa. Métrica: acierto top-1 por capa (azar 2 %), p binomial unilateral; se informa la mejor capa y la capa 61. Pregunta: ¿la información del concepto llega al final aunque el informe verbal falle?
+
+**C. H2 (OLMo-3.1-32B-Instruct por etapas: SFT, DPO y final):** GGUF requantizado de forma idéntica para las tres desde Q8_0 o BF16 a Q2_K (32B a 3 bits no cabe en 15 GB de RAM). Plantilla ChatML sin system. Por modelo: mismo procedimiento que la enmienda 1, con piloto propio (capas {21, 32, 43} de 64 × α {2, 4, 8, 16}, misma regla) y principal con 50 conceptos (inyección con texto de 24 tokens; ruido, sham y preguntas ajenas solo logits). Primario H2: D_DPO > D_SFT (Wilcoxon pareado por concepto, unilateral, p < 0,05); secundario: D_final vs D_DPO y tasas de "Yes" e identificación. Límite fijado de antemano: Q2_K degrada el modelo; la comparación vale entre etapas, no en absoluto.
