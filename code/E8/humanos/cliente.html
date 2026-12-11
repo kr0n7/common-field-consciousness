@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E8-B · cliente de un lado</title>
+<style>
+ body{font-family:system-ui,sans-serif;max-width:640px;margin:2rem auto;padding:0 1rem;color:#222}
+ button{font-size:1.4rem;padding:.8rem 1.6rem;margin:.5rem;border-radius:.5rem;border:1px solid #888;background:#f4f4f4;cursor:pointer}
+ #q{font-size:1.6rem;margin:2rem 0 1rem}
+ .muted{color:#777;font-size:.9rem} code{word-break:break-all}
+ .hide{display:none}
+</style>
+</head>
+<body>
+<h1>E8-B · un lado</h1>
+<div id="setup">
+ <p class="muted">Funciona sin conexión. Desconecta la red antes de empezar. No hay límite de tiempo por ensayo: responde cuando quieras, pero responde siempre.</p>
+ <p>Pareja <input id="pair" size="8" value="P01"> Lado <select id="side"><option>A</option><option>B</option></select>
+    Ensayos <input id="n" size="5" value="400"></p>
+ <button id="start">Empezar</button>
+</div>
+<div id="run" class="hide">
+ <p class="muted">Ensayo <span id="t"></span> / <span id="tn"></span></p>
+ <div id="q"></div>
+ <button id="bp"></button><button id="bm"></button>
+</div>
+<div id="end" class="hide">
+ <p><b>Sesión terminada.</b> Envía YA este sello al experimentador (antes de ver nada del otro lado):</p>
+ <p><code id="seal"></code></p>
+ <p><a id="dl" download>Descargar fichero de ensayos</a></p>
+</div>
+<script>
+// Preguntas: POR FIJAR con piloto humano aparte (regla en preregistro/E8-chsh-mentes.md).
+// Ajuste 0 = a/b, 1 = a'/b'. Respuesta +1 = primera palabra, -1 = segunda.
+const QUESTIONS = {
+  A: [["¿Luz o sombra?", "luz", "sombra"], ["¿Río o piedra?", "río", "piedra"]],
+  B: [["¿Día o noche?", "día", "noche"], ["¿Agua o roca?", "agua", "roca"]]
+};
+const enc = new TextEncoder();
+async function sha256(s){const h=await crypto.subtle.digest("SHA-256",enc.encode(s));return [...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,"0")).join("")}
+function localBit(){const u=new Uint8Array(1);crypto.getRandomValues(u);return u[0]&1}  // CSPRNG local del dispositivo
+let S={};
+document.getElementById("start").onclick=async()=>{
+  S={pair:pair.value.trim(),side:side.value,n:parseInt(n.value),t:0,rows:[],prev:await sha256("E8B|"+pair.value.trim()+"|"+side.value)};
+  S.head=S.prev; setup.classList.add("hide"); run.classList.remove("hide"); tn.textContent=S.n; next();
+};
+function next(){
+  if(S.t>=S.n) return finish();
+  S.setting=localBit(); S.shown=performance.now();     // el ajuste se genera aquí, al empezar el ensayo
+  const [qq,p,m]=QUESTIONS[S.side][S.setting];
+  t.textContent=S.t+1; q.textContent=qq; bp.textContent=p; bm.textContent=m;
+}
+async function answer(r){
+  const ts=new Date().toISOString(), rt=Math.round(performance.now()-S.shown);
+  const h=await sha256([S.prev,S.t,S.setting,r,ts,rt].join("|"));
+  S.rows.push([S.t,S.setting,r,ts,rt,h]); S.prev=h; S.t++; next();
+}
+bp.onclick=()=>answer(1); bm.onclick=()=>answer(-1);
+function finish(){
+  run.classList.add("hide"); end.classList.remove("hide"); seal.textContent=S.prev;
+  const csv="pair,side,t,setting,resp,ts,rt_ms,hash\n"+S.rows.map(r=>[S.pair,S.side,...r].join(",")).join("\n")+"\n";
+  dl.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"})); dl.download=`E8B_${S.pair}_${S.side}.csv`;
+}
+</script>
+</body>
+</html>

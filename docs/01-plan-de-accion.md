@@ -35,7 +35,8 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 - [x] E7 (alineación de color por escala): hecho 2026-12-10 con Qwen2.5 0,5B-7B; alineación > azar desde 3B instruct, RSA crece con escala. Enmienda 1: el positivo sobrevive a controles de colorimetría, píxel y nombres de color; DINOv2 sin lenguaje también comparte estructura humana. Pendiente: GW 1000 permutaciones de Qwen y visión; siguiente, modelo ≥ 27B y VLM.
 - [x] E10 (ignición colectiva en agentes): hecho 2026-12-10 con modelos de 0,36-0,5B; nulo (0/18 celdas con umbral). Extensión 3-4B (2026-12-11): Qwen2.5-3B cumple H10a, Llama-3.2-3B no, Gemma-3-4B falla control; umbral en 95-100 % y sube con N (H10b no). Siguiente si hay cómputo: ≥ 7B o variar k.
 - [ ] E9 (sinergia en díadas públicas).
-- [ ] E11 dentro de E3; E8-B y E12 opcionales.
+- [x] E8-B sin participantes (2026-12-11): simulación humana, potencia, cliente offline con sellos e ingesta listos; enmienda 1 (ensayos sin límite de tiempo). Variante con agentes LLM 3B/7B que conocen el juego: 0/20 pactos > 75 %. Falta: piloto de preguntas y 25 parejas.
+- [ ] E11 dentro de E3; E12 opcional.
 
 ## Fase 4. Síntesis (trimestral)
 - [ ] Actualizar credencias con lo aprendido; escribir nota de síntesis por trimestre.
