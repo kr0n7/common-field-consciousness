@@ -1,17 +1,19 @@
-# Preregistro OSF: E9 Sinergia e integración en díadas (H9)
+# OSF preregistration: E9 Synergy and integration in dyads (H9)
 
-Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md). Campos prefijados desde el protocolo; lo marcado **POR FIJAR** se decide antes de registrar.
+> English translation. The original (Spanish) is [es/E9-sinergia-diadas.md](es/E9-sinergia-diadas.md).
 
-- **Estado:** borrador
+Based on [plantilla-osf.md](plantilla-osf.md) and on the protocol in [docs/05-experimentos.md](../docs/05-experimentos.md). Fields prefilled from the protocol; anything marked **TO BE FIXED** is decided before registration.
 
-## Hipótesis
-- H9a: O-information (sinergia) entre miembros de díadas reales > pseudo-díadas, y en interacción > reposo.
-- H9b: Φ de la díada > máx(Φ individuales).
+- **Status:** draft
 
-## Datos existentes
-- Enophones y EMBRACE (públicos). Declarar que no se han analizado antes.
+## Hypotheses
+- H9a: O-information (synergy) between members of real dyads > pseudo-dyads, and in interaction > rest.
+- H9b: Φ of the dyad > max(individual Φ).
 
-## Análisis
-- O-information con estimador gaussiano sobre AEC por canal; ΦID/ΦR como proxy.
-- **POR FIJAR:** banda, ventana, estimador y número de pseudo-díadas.
-- Con 4 canales por persona, H9b es exploratoria.
+## Existing data
+- Enophones and EMBRACE (public). Declare that they have not been analysed before.
+
+## Analysis
+- O-information with a Gaussian estimator on per-channel AEC; ΦID/ΦR as proxy.
+- **TO BE FIXED:** band, window, estimator and number of pseudo-dyads.
+- With 4 channels per person, H9b is exploratory.
