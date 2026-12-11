@@ -1,7 +1,7 @@
-# Resultados E4
+# E4 results
 
-**Estado (2026-12-10): primera corrida real con modelos abiertos de 1-1,5B en CPU: [resultado_ollama_cpu.md](resultado_ollama_cpu.md). Pendiente: modelos grandes y condición humana.**
+**Status (2026-12-10): first real run with open 1-1.5B models on CPU: [resultado_ollama_cpu.md](resultado_ollama_cpu.md). Pending: large models and human condition.**
 
-Reproducir sin API de pago: `bash code/run_llamacpp.sh` (GGUF de Hugging Face + llama-cpp-python) o `bash code/run_ollama.sh` (Ollama).
+Reproduce without a paid API: `bash code/run_llamacpp.sh` (GGUF from Hugging Face + llama-cpp-python) or `bash code/run_ollama.sh` (Ollama).
 
-Para ejecutar: ver [code/E4/README.md](../../code/E4/README.md). Los JSONL van a `raw/`, el resumen a `summary_<nombre>.json` y los CSV humanos a `human/`.
+To run: see [code/E4/README.md](../../code/E4/README.md). JSONL files go to `raw/`, the summary to `summary_<name>.json` and the human CSVs to `human/`.

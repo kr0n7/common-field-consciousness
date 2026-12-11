@@ -135,7 +135,7 @@ def main(pattern=str(R / "raw" / "*.jsonl"), name="all"):
         e, lo, hi = stat_ci(p_same, h); row(H="H2", model="human", T=None, metric="P_same human coord", est=e, lo=lo, hi=hi)
     dest = pathlib.Path(os.environ.get("E4_OUT", R)); dest.mkdir(parents=True, exist_ok=True)
     json.dump(out, open(dest / f"summary_{name}.json", "w"), indent=1, default=str)
-    print(f"errores={errors} inválidas={invalid}")
+    print(f"errors={errors} invalid={invalid}")
 
 if __name__ == "__main__":
     main(*sys.argv[1:])
