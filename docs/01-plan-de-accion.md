@@ -14,7 +14,7 @@ Roles: investigador humano = interfaz humana (experimentos con cuerpo, juicio fe
 
 ## Fase 1. Experimentos baratos y con control fuerte (mes 1-2)
 - [x] E4 (IA, multi-instancia): demuestra cómo el "origen común" fabrica correlaciones que parecen campo. Coste 0 €. Es el control conceptual de todo lo demás. Corrido 2026-12-10 con Qwen 1.5B, Llama 1B y Gemma 1B (5.544 llamadas, CPU): sin auto-modelado general (lift solo en Gemma, +0,09; Qwen −0,23), la etiqueta del compañero sí cambia la respuesta (H3), T=0 todo coincide (H4). Pendiente: modelos ≥27B y condición humana.
-- [ ] E1 (RNG + intención): preregistrado, piloto corto para calibrar el pipeline; no esperar efecto.
+- [x] E1 (RNG + intención): enmienda 1 hecha 2026-12-11 sobre datos públicos del GCP 1 (22 eventos preregistrados, 14 válidos): p empírico 0,16, BF10 1,47, no concluyente. GCP 2 no evaluable sin datos crudos (pedir a IONS). El RNG casero queda como opcional.
 
 ## Fase 1b. Validación con datos públicos (mes 2, 0 €, CPU)
 - [ ] E3.0-A: pipeline de sincronía con UBM en díadas fNIRS públicas, pares reales vs falsos.

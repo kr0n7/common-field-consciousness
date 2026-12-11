@@ -29,12 +29,13 @@ Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 | [06 Índice vivo IA y labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, herramientas y papers sobre IA y consciencia |
 | [07 Registro de credencias](docs/07-registro-de-credencias.md) | Hipótesis H1-H13 y su probabilidad |
 | [preregistro/](preregistro/) | Plantilla OSF y borradores de preregistro por experimento |
-| [code/](code/) | Código por experimento (E3.0, E4, E7, E8, E10) |
+| [code/](code/) | Código por experimento (E1, E3.0, E4, E7, E8, E10) |
 | [results/](results/) | Resultados publicados, incluidos nulos |
 
 ## Estado (dic 2026)
 | Exp. | Estado |
 |---|---|
+| E1 | Enmienda 1 sobre datos públicos del GCP 1: 22 eventos preregistrados antes de descargar, 14 válidos. p empírico 0,16, BF10 1,47 (prior GCP), potencia real 0,38: no concluyente. GCP 2 no evaluable (no publica datos crudos). [Resultados](results/E1/README.md) |
 | E3.0 | Datos reales. Criterio B: 2× Muse S Athena vale. Criterio C (enmienda 1): no cumple; la sincronía AEC era un artefacto de adquisición compartido. [Resultados](results/E3.0/README.md) |
 | E4 | Primera corrida real con modelos abiertos de 1-1,5B en CPU; pendientes modelos grandes y condición humana. [Resultados](results/E4/README.md) |
 | E7 | Datos reales (Kawakita 2024, 426 participantes) frente a Qwen2.5 0,5B-7B. Alineación GW sin etiquetas > azar desde 3B instruct (top-1 15 %, 7B 5 %; p = 0,02); RSA con humanos crece con escala (0 a 0,70). Enmienda 1: sobrevive a controles de colorimetría, píxel y nombres de color (RSA parcial 0,27-0,34); DINOv2 sin lenguaje también comparte estructura (0,36-0,40). [Resultados](results/E7/README.md) · [Enmienda 1](results/E7/enmienda1/README.md) |
