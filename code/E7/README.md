@@ -3,7 +3,7 @@
 Protocolo: [docs/05-experimentos.md](../../docs/05-experimentos.md) · Preregistro: [preregistro/E7-alineacion-cualidades.md](../../preregistro/E7-alineacion-cualidades.md)
 
 ## Estado
-Ejecutado 2026-12-10: resultados en [results/E7](../../results/E7/README.md). Matriz humana ya construida en `data/`.
+Ejecutado 2026-12-10: resultados en [results/E7](../../results/E7/README.md). Matriz humana ya construida en `data/`. Enmienda 1 y 2 en `results/E7/enmienda1` y `enmienda2`.
 
 Para rehacer los datos humanos: bajar el proyecto entero de OSF (`https://files.osf.io/v1/resources/9xwr2/providers/osfstorage/?zip=`; api.osf.io no hace falta), descomprimir `data/data_final.zip` y
 `python build_human.py "<ruta>/data 2/color_neurotypical/participant_matrices" data`.
@@ -34,3 +34,12 @@ python controls.py data/colores.txt ../../results/E7/controls   # GloVe, word2ve
 python controls_analysis.py                                        # RSA parcial + GW 1000 (reanudable)
 python explor_rsa.py                                               # exploratorio
 ```
+
+## Enmienda 2 (otros dominios)
+```bash
+python dominios/build_domains.py <descargas> dominios/data   # THINGS-48, Dravnieks, Miller-Nicely, Rothkopf
+python dominios/refs_dom.py                                   # referencias: GloVe/word2vec, Morgan, rasgos, Levenshtein
+bash dominios/run_dominios.sh /tmp/modelos                    # 5 modelos x 4 dominios (~10 min por modelo de 3-4B)
+python dominios/analyze_dom.py /tmp/modelos --out ../../results/E7/enmienda2
+```
+Resultados: [results/E7/enmienda2](../../results/E7/enmienda2/README.md).

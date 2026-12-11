@@ -1,0 +1,82 @@
+dominio,matriz,control,rsa,p_mantel
+consonantes,ref_rasgos,ninguno,0.5559,0.0001
+consonantes,gemma-3-4b-it,ninguno,-0.2363,0.9887
+consonantes,gemma-3-4b-it,|ref_rasgos,-0.2241,0.9828
+consonantes,gemma-3-4b-it,RSA con ref_rasgos,-0.0913,
+consonantes,llama-3.2-3b-instruct,ninguno,-0.0011,0.49335
+consonantes,llama-3.2-3b-instruct,|ref_rasgos,-0.0372,0.61864
+consonantes,llama-3.2-3b-instruct,RSA con ref_rasgos,0.0536,
+consonantes,qwen2.5-1.5b-instruct,ninguno,-0.233,0.9834
+consonantes,qwen2.5-1.5b-instruct,|ref_rasgos,-0.1755,0.94541
+consonantes,qwen2.5-1.5b-instruct,RSA con ref_rasgos,-0.16,
+consonantes,qwen2.5-3b-instruct,ninguno,-0.0186,0.58214
+consonantes,qwen2.5-3b-instruct,|ref_rasgos,-0.0554,0.69743
+consonantes,qwen2.5-3b-instruct,RSA con ref_rasgos,0.0492,
+consonantes,qwen2.5-7b-instruct,ninguno,-0.1812,0.9507
+consonantes,qwen2.5-7b-instruct,|ref_rasgos,-0.2311,0.9785
+consonantes,qwen2.5-7b-instruct,RSA con ref_rasgos,0.0194,
+morse,ref_levenshtein,ninguno,0.5976,0.0001
+morse,gemma-3-4b-it,ninguno,0.3314,0.0001
+morse,gemma-3-4b-it,|ref_levenshtein,0.0713,0.15838
+morse,gemma-3-4b-it,RSA con ref_levenshtein,0.4701,
+morse,llama-3.2-3b-instruct,ninguno,0.0035,0.47985
+morse,llama-3.2-3b-instruct,|ref_levenshtein,-0.2517,0.9987
+morse,llama-3.2-3b-instruct,RSA con ref_levenshtein,0.3252,
+morse,qwen2.5-1.5b-instruct,ninguno,0.0722,0.16698
+morse,qwen2.5-1.5b-instruct,|ref_levenshtein,-0.166,0.9873
+morse,qwen2.5-1.5b-instruct,RSA con ref_levenshtein,0.3309,
+morse,qwen2.5-3b-instruct,ninguno,0.5493,0.0001
+morse,qwen2.5-3b-instruct,|ref_levenshtein,0.356,0.0001
+morse,qwen2.5-3b-instruct,RSA con ref_levenshtein,0.5076,
+morse,qwen2.5-7b-instruct,ninguno,0.6154,0.0001
+morse,qwen2.5-7b-instruct,|ref_levenshtein,0.3624,0.0001
+morse,qwen2.5-7b-instruct,RSA con ref_levenshtein,0.6679,
+olores,ref_morgan,ninguno,0.1385,0.0213
+olores,gemma-3-4b-it,ninguno,0.275,0.0003
+olores,gemma-3-4b-it,|ref_morgan,0.2425,0.0008
+olores,gemma-3-4b-it,RSA con ref_morgan,0.3855,
+olores,llama-3.2-3b-instruct,ninguno,0.1508,0.0499
+olores,llama-3.2-3b-instruct,|ref_morgan,0.1276,0.08159
+olores,llama-3.2-3b-instruct,RSA con ref_morgan,0.1934,
+olores,qwen2.5-1.5b-instruct,ninguno,0.1981,0.0092
+olores,qwen2.5-1.5b-instruct,|ref_morgan,0.1902,0.0104
+olores,qwen2.5-1.5b-instruct,RSA con ref_morgan,0.0741,
+olores,qwen2.5-3b-instruct,ninguno,0.2515,0.0009
+olores,qwen2.5-3b-instruct,|ref_morgan,0.2318,0.002
+olores,qwen2.5-3b-instruct,RSA con ref_morgan,0.1882,
+olores,qwen2.5-7b-instruct,ninguno,0.4031,0.0001
+olores,qwen2.5-7b-instruct,|ref_morgan,0.3858,0.0001
+olores,qwen2.5-7b-instruct,RSA con ref_morgan,0.2191,
+objetos,ref_glove,ninguno,0.2419,0.0001
+objetos,ref_word2vec,ninguno,0.276,0.0001
+objetos,gemma-3-4b-it,ninguno,0.3057,0.0001
+objetos,gemma-3-4b-it,|ref_glove,0.2592,0.0001
+objetos,gemma-3-4b-it,RSA con ref_glove,0.2596,
+objetos,gemma-3-4b-it,|ref_word2vec,0.2792,0.0001
+objetos,gemma-3-4b-it,RSA con ref_word2vec,0.1455,
+objetos,gemma-3-4b-it,|todas,0.2639,0.0001
+objetos,llama-3.2-3b-instruct,ninguno,0.1827,0.0042
+objetos,llama-3.2-3b-instruct,|ref_glove,0.1417,0.019
+objetos,llama-3.2-3b-instruct,RSA con ref_glove,0.1981,
+objetos,llama-3.2-3b-instruct,|ref_word2vec,0.1691,0.0075
+objetos,llama-3.2-3b-instruct,RSA con ref_word2vec,0.0748,
+objetos,llama-3.2-3b-instruct,|todas,0.1525,0.0125
+objetos,qwen2.5-1.5b-instruct,ninguno,0.0307,0.28227
+objetos,qwen2.5-1.5b-instruct,|ref_glove,0.0325,0.27347
+objetos,qwen2.5-1.5b-instruct,RSA con ref_glove,-0.0033,
+objetos,qwen2.5-1.5b-instruct,|ref_word2vec,0.0643,0.12679
+objetos,qwen2.5-1.5b-instruct,RSA con ref_word2vec,-0.1112,
+objetos,qwen2.5-1.5b-instruct,|todas,0.0569,0.15278
+objetos,qwen2.5-3b-instruct,ninguno,0.3623,0.0001
+objetos,qwen2.5-3b-instruct,|ref_glove,0.3304,0.0001
+objetos,qwen2.5-3b-instruct,RSA con ref_glove,0.1992,
+objetos,qwen2.5-3b-instruct,|ref_word2vec,0.3237,0.0001
+objetos,qwen2.5-3b-instruct,RSA con ref_word2vec,0.2106,
+objetos,qwen2.5-3b-instruct,|todas,0.3167,0.0001
+objetos,qwen2.5-7b-instruct,ninguno,0.3205,0.0001
+objetos,qwen2.5-7b-instruct,|ref_glove,0.2845,0.0001
+objetos,qwen2.5-7b-instruct,RSA con ref_glove,0.209,
+objetos,qwen2.5-7b-instruct,|ref_word2vec,0.2925,0.0001
+objetos,qwen2.5-7b-instruct,RSA con ref_word2vec,0.1553,
+objetos,qwen2.5-7b-instruct,|todas,0.2814,0.0001
+objetos,techo_mitades,ninguno,0.8954,0.0001
