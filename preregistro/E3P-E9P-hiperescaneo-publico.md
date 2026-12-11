@@ -1,66 +1,66 @@
-# Preregistro E3-P / E9-P: acoplamiento y sinergia entre cerebros en reposo, con hiperescaneo EEG público
+# Preregistration E3-P / E9-P: between-brain coupling and synergy at rest, using public EEG hyperscanning data
 
-Línea A (campo común). Fase pública de [E3](E3-sincronia-eeg.md) (H1 débil, condición (c) "sin estímulo") y [E9](E9-sinergia-diadas.md) (H9a). Sustituye el hardware propio por dos datasets públicos de hiperescaneo. Aplica los controles de artefacto aprendidos en [E3.0](../results/E3.0/README.md) (artefacto compartido que imitaba acoplamiento).
+Line A (common field). Public-data phase of [E3](E3-sincronia-eeg.md) (weak H1, condition (c) "no stimulus") and [E9](E9-sinergia-diadas.md) (H9a). Replaces own hardware with two public hyperscanning datasets. Applies the artifact controls learned in [E3.0](../results/E3.0/README.md) (a shared artifact that mimicked coupling).
 
-- **Estado:** fijado 2026-12-11, antes de descargar ningún fichero de EEG. El SHA-256 de este fichero se publica con los resultados.
-- **Datos vistos antes de fijar:** solo metadatos (README, `participants.tsv`, `*_eeg.json`, `*_channels.tsv`, un `events.tsv` de reposo de D2, listado de ficheros y tamaños). Ningún valor de EEG.
+- **Status:** fixed 2026-12-11, before downloading any EEG file. The SHA-256 of this file is published with the results. (English translation of the Spanish version committed in the same PR; content unchanged.)
+- **Data seen before fixing:** metadata only (README, `participants.tsv`, `*_eeg.json`, `*_channels.tsv`, one D2 rest `events.tsv`, file listings and sizes). No EEG values.
 
-## 1. Pregunta y lógica
-Si existe un acoplamiento entre mentes que no pasa por estímulos ni conducta (campo común), debería verse en personas que comparten espacio **en reposo**, sin tarea común: la actividad de los miembros de un grupo real debería parecerse más entre sí que la de miembros de grupos distintos (pseudo-grupos) y que la de la misma pareja desfasada en el tiempo. Un efecto así también lo producen fuentes comunes triviales (equipo de registro, red eléctrica, sala). Por eso cada resultado positivo debe sobrevivir a controles de artefacto fijados aquí, y se interpreta según el tipo de hardware.
+## 1. Question and logic
+If there is a coupling between minds that does not go through stimuli or behaviour (common field), it should show up in people sharing a space **at rest**, with no common task: activity of members of a real group should be more alike than that of members of different groups (pseudo-groups) and than that of the same pair with a time shift. Trivial common sources (recording hardware, mains, room) produce the same pattern. Therefore any positive result must survive the artifact controls fixed here, and is interpreted according to the hardware type.
 
-## 2. Datos
-| Código | Dataset | Grupos | Reposo | Hardware | Tarea (control positivo) |
+## 2. Data
+| Code | Dataset | Groups | Rest | Hardware | Task (positive control) |
 |---|---|---|---|---|---|
-| D1 | OpenNeuro ds008322 "Duorhythm" | 10 díadas (20 personas) | 2 min antes y 2 min después de la tarea, ojos abiertos, cruz de fijación | **un solo amplificador** BrainAmp para los dos gorros (64 + 64 canales, 1000 Hz, ref. FCz) | juego cooperativo rítmico, ensayos de 12 s "simultáneo", "alterno", "libre" |
-| D2 | OpenNeuro ds007822 tríadas dilema del prisionero | 11 tríadas (33 personas) | `pdrest`, 3 × 60 s | 19 canales 10-20, 300 Hz, dispositivos separados sincronizados (según el artículo) | `pddecision` |
+| D1 | OpenNeuro ds008322 "Duorhythm" | 10 dyads (20 people) | 2 min before and 2 min after the task, eyes open, fixation cross | **one shared** BrainAmp amplifier for both caps (64 + 64 channels, 1000 Hz, ref. FCz) | cooperative rhythmic game, 12 s trials "simultaneous", "alternating", "free" |
+| D2 | OpenNeuro ds007822 prisoner's dilemma triads | 11 triads (33 people) | `pdrest`, 3 × 60 s | 19 channels 10-20, 300 Hz, separate synchronized devices (per the paper) | `pddecision` |
 
-Lectura fijada de antemano: **D1 no puede dar evidencia de campo** aunque salga positivo (amplificador compartido); sirve para medir cuánto acoplamiento falso produce el hardware y para H-P2. **D2 es el test directo** (equipos separados), con el límite de que la sala sigue siendo común.
+Interpretation fixed in advance: **D1 cannot give evidence of a field** even if positive (shared amplifier); it measures how much spurious coupling the hardware produces, and tests HP2. **D2 is the direct test** (separate devices), with the limitation that the room is still shared.
 
-## 3. Hipótesis (unilaterales)
-- **HP1 (D1, reposo pre + post):** acoplamiento real > pseudo-díadas y > desfase temporal.
-- **HP2 (D1):** el exceso real (frente al desfase) es mayor en el reposo posterior a cooperar que en el previo.
-- **HP3 (D2, reposo, test directo):** acoplamiento real > pseudo-tríadas y > desfase temporal.
-- **HP4 (E9-P, sinergia):** la O-information entre personas de grupos reales es menor (más sinergia) que en pseudo-grupos, en reposo (D1 y D2 por separado).
-- **HP0 (control positivo de sensibilidad):** en la tarea (D1 ensayos "simultáneo"; D2 `pddecision`) real > pseudo. Si HP0 falla en un dataset, sus nulos en reposo se declaran **no informativos**.
+## 3. Hypotheses (one-sided)
+- **HP1 (D1, rest pre + post):** real coupling > pseudo-dyads and > time-shifted.
+- **HP2 (D1):** the real excess (over time shift) is larger in the rest after cooperating than before.
+- **HP3 (D2, rest, direct test):** real coupling > pseudo-triads and > time-shifted.
+- **HP4 (E9-P, synergy):** between-person O-information in real groups is lower (more synergy) than in pseudo-groups, at rest (D1 and D2 separately).
+- **HP0 (positive control, sensitivity):** in the task (D1 "simultaneous" trials; D2 `pddecision`) real > pseudo. If HP0 fails in a dataset, its rest nulls are declared **non-informative**.
 
-## 4. Preprocesado (igual en D1 y D2)
-- Canales: los 19 del sistema 10-20 presentes en ambos datasets (Fp1, Fp2, F7, F3, Fz, F4, F8, T7/T3, C3, Cz, C4, T8/T4, P7/T5, P3, Pz, P4, P8/T6, O1, O2). En D1 se separan los dos gorros según los metadatos.
-- D1 se remuestrea a 250 Hz con antialias; D2 se deja a 300 Hz.
-- Canal malo: |z robusto del log-varianza| > 5 frente a los canales de la persona; se interpola por la media de sus vecinos 10-20 (o se excluye si hay > 4 malos: persona excluida).
-- **Referencia media por persona** (quita todo lo que es común a todos los canales de una persona, incluida una referencia física compartida).
-- Filtro FIR de fase cero 1-45 Hz. Épocas de 4 s sin solape. Época rechazada si el máximo pico a pico entre canales supera mediana + 3·MAD (×1,4826) de ese registro (criterio robusto de E3.0). Una época de pareja se usa solo si es válida en ambos miembros.
-- Alineación temporal: D1 comparte reloj (alineación por muestra). D2: por inicio de registro; si las longitudes de los miembros de una tríada difieren > 1 s, por el primer evento común; si no se puede alinear, la tríada se excluye y se informa.
-- Reposo D1: pre y post por separado (HP2) y juntos (HP1). Tarea D1: ensayos de 12 s, épocas de 4 s dentro de cada ensayo. Tarea D2: registro `pddecision` entero.
+## 4. Preprocessing (same for D1 and D2)
+- Channels: the 19 10-20 channels present in both datasets (Fp1, Fp2, F7, F3, Fz, F4, F8, T7/T3, C3, Cz, C4, T8/T4, P7/T5, P3, Pz, P4, P8/T6, O1, O2). In D1 the two caps are separated per the metadata.
+- D1 is resampled to 250 Hz with anti-aliasing; D2 kept at 300 Hz.
+- Bad channel: |robust z of log-variance| > 5 relative to the person's channels; interpolated by the mean of its 10-20 neighbours (person excluded if > 4 bad).
+- **Average reference per person** (removes anything common to all channels of a person, including a shared physical reference).
+- Zero-phase FIR filter 1-45 Hz. Non-overlapping 4 s epochs. Epoch rejected if the maximum peak-to-peak across channels exceeds median + 3·MAD (×1.4826) of that recording (robust E3.0 criterion). A pair epoch is used only if valid in both members.
+- Time alignment: D1 shares a clock (sample alignment). D2: by recording start; if member lengths in a triad differ by > 1 s, by the first common event; if not alignable, the triad is excluded and reported.
+- D1 rest: pre and post separately (HP2) and pooled (HP1). D1 task: 12 s trials, 4 s epochs within each trial. D2 task: the whole `pddecision` recording.
 
-## 5. Métrica primaria
-- **AEC alfa** (8-13 Hz): envolvente de Hilbert, correlación de Pearson por época entre cada canal de A y cada canal de B (19 × 19 pares), Fisher z, media sobre pares y épocas = Z de la pareja. En tríadas, media de las 3 parejas.
-- Secundarias: theta 4-8, beta 13-30, gamma 30-45 Hz (informadas, sin decisión).
+## 5. Primary metric
+- **Alpha AEC** (8-13 Hz): Hilbert envelope, Pearson correlation per epoch between every channel of A and every channel of B (19 × 19 pairs), Fisher z, mean over pairs and epochs = pair Z. In triads, mean of the 3 pairs.
+- Secondary: theta 4-8, beta 13-30, gamma 30-45 Hz (reported, no decision).
 
-## 6. Nulos (ambos obligatorios)
-- **Pseudo-grupos:** miembros de grupos distintos, mismo dataset y misma condición, alineados por inicio y recortados a la longitud común. Estadístico: media real − media de pseudo. p por permutación: 10.000 emparejamientos aleatorios sin ningún grupo real (en D1, emparejamientos de "persona 1" con "persona 2" de otra díada; en D2, tríadas con una persona de cada posición S01/S02/S03 de tríadas distintas). p = (1 + nº ≥ real)/(1 + 10.000).
-- **Desfase temporal:** misma pareja con B desplazado circularmente en múltiplos de 4 s entre 12 s y longitud − 12 s; exceso de la pareja = real − media de desfases. Test: Wilcoxon de una muestra > 0 sobre grupos.
+## 6. Nulls (both required)
+- **Pseudo-groups:** members of different groups, same dataset and condition, aligned by start and cropped to common length. Statistic: real mean − pseudo mean. Permutation p: 10,000 random matchings with no real group (D1: "person 1" matched with "person 2" of another dyad; D2: triads with one person from each slot S01/S02/S03 from different triads). p = (1 + # ≥ real)/(1 + 10,000).
+- **Time shift:** same pair with B circularly shifted by multiples of 4 s between 12 s and length − 12 s; pair excess = real − mean of shifts. Test: one-sample Wilcoxon > 0 across groups.
 
-## 7. Controles de artefacto (puerta: el efecto solo cuenta si pasa los tres)
-- **C1 ortogonalizada:** AEC alfa ortogonalizada (Hipp 2012, simétrica) entre personas. Quita cualquier componente común con desfase cero (equipo, red, referencia). Debe seguir real > pseudo (p < 0,05).
-- **C2 forma de onda:** correlación de la señal cruda filtrada 1-45 Hz (no la envolvente) entre personas, media de |r| sobre pares canal-canal. Dos cerebros no comparten forma de onda a desfase cero; un artefacto sí.
-- **C3 red eléctrica:** AEC en 58-62 Hz (señal antes del filtro 1-45). Puerta: el exceso alfa real − pseudo debe seguir > 0 (p < 0,05 por permutación) tras regresar, a nivel de pareja, la AEC alfa sobre C2 y C3.
-- Se informa además la correlación entre el exceso alfa y C2/C3 por pareja.
+## 7. Artifact controls (gate: the effect counts only if it passes all three)
+- **C1 orthogonalized:** orthogonalized alpha AEC (Hipp 2012, symmetric) between people. Removes any common zero-lag component (hardware, mains, reference). Must remain real > pseudo (p < 0.05).
+- **C2 waveform:** correlation of the raw 1-45 Hz filtered signal (not the envelope) between people, mean |r| over channel pairs. Two brains do not share a zero-lag waveform; an artifact does.
+- **C3 mains:** AEC at 58-62 Hz (signal before the 1-45 filter). Gate: the alpha real − pseudo excess must remain > 0 (permutation p < 0.05) after regressing, at pair level, alpha AEC on C2 and C3.
+- The correlation between the alpha excess and C2/C3 per pair is also reported.
 
-## 8. E9-P: sinergia (HP4)
-- Variables: envolvente alfa media en 5 regiones por persona (frontal: Fp1 Fp2 F7 F3 Fz F4 F8; central: C3 Cz C4; temporal: T7 T8 P7 P8; parietal: P3 Pz P4; occipital: O1 O2), en log, submuestreada a 4 Hz, z por persona, solo épocas válidas.
-- O-information con estimador gaussiano (Rosas 2019). Estadístico del grupo: ΔO = O(todas) − Σ O(cada persona). ΔO < 0 = la unión añade sinergia.
-- Nulo: pseudo-grupos con el mismo esquema de permutación (unilateral, real < pseudo).
+## 8. E9-P: synergy (HP4)
+- Variables: mean alpha envelope in 5 regions per person (frontal: Fp1 Fp2 F7 F3 Fz F4 F8; central: C3 Cz C4; temporal: T7 T8 P7 P8; parietal: P3 Pz P4; occipital: O1 O2), log, downsampled to 4 Hz, z-scored per person, valid epochs only.
+- O-information with Gaussian estimator (Rosas 2019). Group statistic: ΔO = O(all) − Σ O(each person). ΔO < 0 = the union adds synergy.
+- Null: pseudo-groups with the same permutation scheme (one-sided, real < pseudo).
 
-## 9. Decisión
-- α = 0,05 unilateral por hipótesis; Holm sobre HP1-HP4 informado aparte.
-- **"Acoplamiento en reposo" en un dataset** = HP1/HP3 con p < 0,05 en los dos nulos **y** puerta C1-C3 superada.
-- **"Candidato a campo común"** = solo si se cumple en **D2** (equipos separados) y HP0 se cumple en D2. Aun así queda el confusor de sala compartida (luz, sonido, ventilación, movimiento visible); se declara y se pide replicación en E3 con personas en salas separadas.
-- Si HP3 sale nulo con HP0 positivo: dato en contra de un campo común detectable con EEG de superficie en reposo a esta escala (N pequeño: solo detecta efectos grandes; se informa el IC del exceso).
+## 9. Decision
+- α = 0.05 one-sided per hypothesis; Holm over HP1-HP4 reported separately.
+- **"Coupling at rest" in a dataset** = HP1/HP3 with p < 0.05 in both nulls **and** gate C1-C3 passed.
+- **"Common-field candidate"** = only if met in **D2** (separate devices) and HP0 holds in D2. Even then the shared-room confound remains (light, sound, ventilation, visible movement); declared, and replication in E3 with people in separate rooms is required.
+- If HP3 is null with HP0 positive: evidence against a common field detectable with scalp EEG at rest at this scale (small N: only large effects detectable; the CI of the excess is reported).
 
-## 10. Potencia y límites
-- D1 N = 10 díadas, D2 N = 11 tríadas. El test de permutación con 10-11 grupos tiene resolución p mínima ≈ 1/10.000 pero potencia solo para efectos grandes (d ≳ 0,8). Se informa tamaño del efecto e IC bootstrap (2.000) del exceso.
-- Reposo corto (D1 2 min, D2 3 min) → ~30-45 épocas por registro.
+## 10. Power and limits
+- D1 N = 10 dyads, D2 N = 11 triads. The permutation test with 10-11 groups has minimum p ≈ 1/10,000 but power only for large effects (d ≳ 0.8). Effect size and bootstrap CI (2,000) of the excess are reported.
+- Short rest (D1 2 min, D2 3 min) → ~30-45 epochs per recording.
 
-## 11. Exploratorio (declarado, sin decisión)
-- D1 tarea: "simultáneo" vs "alterno" vs "libre". Relación del exceso con `acquaintance_length` (D1).
-- Mismo análisis con covariables E11 (hora de registro si está en metadatos).
+## 11. Exploratory (declared, no decision)
+- D1 task: "simultaneous" vs "alternating" vs "free". Relation of the excess with `acquaintance_length` (D1).
+- Same analysis with E11 covariates (recording time if present in metadata).
