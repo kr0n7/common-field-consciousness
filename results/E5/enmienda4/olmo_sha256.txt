@@ -1,0 +1,2 @@
+c0b062ef33e207fddfa5a4cce7d57db152c21f602135b8fe65174cee3651b1f3  olmo-sft-Q4_K_M.gguf
+688d2d584f6e663ae7d80cad7b390f15c46d93f4a380c64f0709a0c85bf945b7  olmo-dpo-Q4_K_M.gguf

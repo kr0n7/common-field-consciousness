@@ -29,3 +29,4 @@ Files: [trials.jsonl](trials.jsonl) (one line per trial), [summary.json](summary
 Amendment 2 (α sweep, layer-wise probe, H2 with OLMo by stage): [enmienda2/README.md](enmienda2/README.md).
 
 Amendment 3 (SFT vs DPO at equal α): [enmienda3/README.md](enmienda3/README.md).
+Amendment 4 (4 bits, GPU; localisation): [enmienda4/README.md](enmienda4/README.md).
