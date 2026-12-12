@@ -7,7 +7,7 @@ created: 2026-12-08
 
 Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered on OSF before the first real data point. Pilots are marked as pilots and do not count.
 
-Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11, E14, E15, E16, E17, E18. **B · AI and other non-human minds vs human minds** = E4, E5, E6, E7, E12, E13. See [00 Index](00-indice.md).
+Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11, E14, E15, E16, E17, E18, E19. **B · AI and other non-human minds vs human minds** = E4, E5, E6, E7, E12, E13. See [00 Index](00-indice.md).
 
 ## E1. RNG + intention (home mini-GCP)
 - **Hypothesis:** directed intention shifts the mean of a physical random generator.
@@ -185,3 +185,8 @@ Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11
 - **Design (preregistered before download, `preregistro/E18-background-field-rng.md`, merged as E15 in PR #45 and renumbered after a collision):** BG1 = zero-lag vs 1-300 s lagged pairwise correlation between distant GCP 1 eggs (1,000 random days 1998-2025); BG2 = sidereal modulation with solar and anti-sidereal controls in GCP 1, replicated in GCP 2.
 - **Result (2026-12-11, `results/E18/`):** BG1 null, the zero-lag excess is slightly negative (−1.4 × 10⁻⁵, CI −2.6 to −0.2 × 10⁻⁵; probably technical, also visible as negative nulls in E1). BG2 null in GCP 1 (p 0.42) and GCP 2 (p 0.66), no phase agreement. With E3-P (simultaneous brains, null), a time-varying background field is constrained from both detectors and brains; a constant one, or one acting only through a brain filter (E14), is not reached.
 
+
+## E19. Phenomenology across drug mechanisms: LLM coding of Erowid reports (H21, €0, public data)
+- **Line:** A (phenomenological; background-field / filter reading). E15b of the plan. Does the core profile (unity, ego dissolution, entities, out-of-body, light…) converge across serotonergic, dissociative, κ-opioid and deliriant routes, or is it mechanism-specific?
+- **Data:** Hugging Face `LeData/erowid-experiences` (1,664 reports); 628 single-substance reports coded by Qwen2.5-3B, validated by Llama-3.2-3B (κ ≥ 0.4 gate) on 150.
+- **Preregistration:** [preregistro/E19-erowid-phenomenology-mechanism.md](../preregistro/E19-erowid-phenomenology-mechanism.md).
