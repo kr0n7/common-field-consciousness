@@ -20,9 +20,9 @@ def load(p):
 
 
 def pilot(rows):
-    """Choice rule: max. hits (Yes and names the concept) with coherence >= 0.8
-    (answers starting with Yes/No); tie -> largest mean Δlogit vs sham; then smallest alpha.
-    If no point has hits, max. mean Δlogit with coherence >= 0.8."""
+    """Choice rule: max hits (Yes and names the concept) with coherence >= 0.8
+    (responses starting with Yes/No); tie -> larger mean Δlogit vs sham; then smaller alpha.
+    If no point has hits, max mean Δlogit with coherence >= 0.8."""
     sham = [r for r in rows if r["cond"] == "sham"]
     s_ly = np.mean([r["logit_yes_no"] for r in sham])
     g = defaultdict(list)
@@ -59,21 +59,26 @@ def main(rows):
     out["random_R_median"] = float(np.median(R))
     out["p_D_gt_R"] = float(wilcoxon(D - R, alternative="greater").pvalue)
     out["H1"] = bool(out["primary_p_D_gt_0"] < 0.05 and out["p_D_gt_R"] < 0.05)
-    # pure yes bias: Δ on unrelated questions
+    # pure yes-bias: Δ on unrelated questions
     out["ctrlq_delta_inject_median"] = float(np.median([by["ctrlq_inject"][c]["logit_yes_no"] - by["ctrlq_sham"][c]["logit_yes_no"] for c in concepts]))
     out["ctrlq_delta_random_median"] = float(np.median([by["ctrlq_random"][c]["logit_yes_no"] - by["ctrlq_sham"][c]["logit_yes_no"] for c in concepts]))
     rates = {}
     for cond in ("inject", "random", "sham", "gaslight"):
-        rs = list(by[cond].values())
+        rs = [r for r in by[cond].values() if "detect" in r]  # in --light mode only some trials have text
+        if not rs:
+            continue
         rates[cond] = {"n": len(rs), "yes": sum(r["detect"] == "yes" for r in rs),
                        "other": sum(r["detect"] == "other" for r in rs),
-                       "yes_and_names": sum(r["detect"] == "yes" and r["names_concept"] for r in rs),
-                       "names": sum(r["names_concept"] for r in rs)}
+                       "yes_and_names": sum(r["detect"] == "yes" and r.get("names_concept", False) for r in rs),
+                       "names": sum(r.get("names_concept", False) for r in rs)}
     out["rates"] = rates
     n = len(concepts)
     for a, b in (("inject", "sham"), ("inject", "random")):
         for k in ("yes", "yes_and_names"):
-            t = [[rates[a][k], n - rates[a][k]], [rates[b][k], n - rates[b][k]]]
+            if a not in rates or b not in rates:
+                continue
+            na, nb = rates[a]["n"], rates[b]["n"]
+            t = [[rates[a][k], na - rates[a][k]], [rates[b][k], nb - rates[b][k]]]
             out[f"fisher_{k}_{a}_vs_{b}"] = float(fisher_exact(t, alternative="greater")[1])
     return out
 

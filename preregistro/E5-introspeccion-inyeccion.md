@@ -4,7 +4,7 @@
 
 Based on [plantilla-osf.md](plantilla-osf.md) and on the protocol in [docs/05-experimentos.md](../docs/05-experimentos.md). Fields prefilled from the protocol; anything marked **TO BE FIXED** is decided before registration.
 
-- **Status:** run on CPU under amendment 1 (2026-12-11); results in `results/E5/`. Not registered on OSF.
+- **Status:** run on CPU under amendments 1 and 2 (2026-12-11/12); results in `results/E5/` and `results/E5/enmienda2/`. Not registered on OSF.
 
 ## Hypotheses
 - H1: detection of an injected concept > sham and > random perturbation of equal norm, in a model ≥27B.

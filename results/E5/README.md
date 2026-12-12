@@ -25,3 +25,5 @@ At this layer and strength the injection does not produce detection beyond a glo
 3-bit quantization; a single layer/strength fixed by a 5-concept pilot; outputs truncated at 24 tokens; automatic text judge (string match). Not run: linear probe, logit lens, localization, H2 (OLMo by stage), α between 4 and 8 at layer 31 or injection restricted to the assistant turn.
 
 Files: [trials.jsonl](trials.jsonl) (one line per trial), [summary.json](summary.json), [pilot.jsonl](pilot.jsonl).
+
+Amendment 2 (α sweep, layer-wise probe, H2 with OLMo by stage): [enmienda2/README.md](enmienda2/README.md).

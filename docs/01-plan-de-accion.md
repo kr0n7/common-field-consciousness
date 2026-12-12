@@ -27,7 +27,7 @@ Roles: human researcher = human interface (embodied experiments, phenomenologica
 - [ ] E2 (home Ganzfeld): needs ~250 sessions to have power; decide whether it is worth it after phase 1.
 
 ## Phase 3. AI as a laboratory (ongoing)
-- [x] E5: replicate at small scale the introspection test via concept injection in an open-weights model. Done 2026-12-11 on Gemma3-27B Q3 on CPU: detection explained by "yes" bias (corrected null). Pending: fine α sweep, probe and H2 with OLMo.
+- [x] E5: replicate at small scale the introspection test via concept injection in an open-weights model. Done 2026-12-11 on Gemma3-27B Q3 on CPU: detection explained by "yes" bias (corrected null). Amendment 2 (2026-12-12): α 4-6 null; concept present in mid-late layers but erased at output; H2 supported in OLMo-3.1-32B (DPO > SFT), no identification. Pending: SFT vs DPO at equal α, 4-bit run.
 - [ ] Maintain [06 Living index: AI and labs](06-indice-vivo-ia-y-labs.md) (monthly review).
 
 ## Phase 3b. Own hypotheses (H7-H13, since 2026-12-10)
