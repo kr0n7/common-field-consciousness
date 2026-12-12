@@ -1,0 +1,38 @@
+256 ring_lattice {'phi_wms': 21.33, 'phi_r_mib': 0.514, 'integration_tc': 12.862}
+256 random_regular {'phi_wms': 20.278, 'phi_r_mib': 7.033, 'integration_tc': 2.474}
+256 erdos_renyi {'phi_wms': 14.262, 'phi_r_mib': 7.97, 'integration_tc': 1.835}
+256 modular {'phi_wms': 17.191, 'phi_r_mib': 4.391, 'integration_tc': 2.443}
+256 rgg3d {'phi_wms': 8.715, 'phi_r_mib': 3.286, 'integration_tc': 2.501}
+256 disconnected {'phi_wms': 0.0, 'phi_r_mib': 0.0, 'integration_tc': 0.0}
+512 ring_lattice {'phi_wms': 42.659, 'phi_r_mib': 0.514, 'integration_tc': 25.725}
+512 random_regular {'phi_wms': 40.284, 'phi_r_mib': 13.684, 'integration_tc': 4.055}
+512 erdos_renyi {'phi_wms': 27.481, 'phi_r_mib': 16.653, 'integration_tc': 2.668}
+512 modular {'phi_wms': 33.889, 'phi_r_mib': 8.312, 'integration_tc': 4.029}
+512 rgg3d {'phi_wms': 14.202, 'phi_r_mib': 5.243, 'integration_tc': 3.04}
+512 disconnected {'phi_wms': 0.0, 'phi_r_mib': 0.0, 'integration_tc': 0.0}
+     N              vs  modular_mean  other_mean       p  p_holm
+0   64    ring_lattice        1.3831      0.5135  0.0000  0.0003
+1   64  random_regular        1.3831      1.9188  0.9999  1.0000
+2  128    ring_lattice        2.3849      0.5135  0.0000  0.0003
+3  128  random_regular        2.3849      3.6655  0.9999  1.0000
+4  256    ring_lattice        4.3907      0.5135  0.0000  0.0003
+5  256  random_regular        4.3907      7.0329  0.9999  1.0000
+6  512    ring_lattice        8.3118      0.5135  0.0000  0.0003
+7  512  random_regular        8.3118     13.6836  0.9999  1.0000
+              topo         measure  slope  ci_lo  ci_hi
+0     ring_lattice         phi_wms  1.005  0.998  1.012
+1     ring_lattice       phi_r_mib  0.002 -0.001  0.006
+2     ring_lattice  integration_tc  0.960  0.898  1.021
+3   random_regular         phi_wms  0.974  0.967  0.981
+4   random_regular       phi_r_mib  0.911  0.863  0.958
+5   random_regular  integration_tc  0.414  0.274  0.554
+6      erdos_renyi         phi_wms  0.918  0.889  0.947
+7      erdos_renyi       phi_r_mib  0.986  0.881  1.091
+8      erdos_renyi  integration_tc  0.303  0.199  0.408
+9          modular         phi_wms  0.958  0.943  0.974
+10         modular       phi_r_mib  0.768  0.679  0.856
+11         modular  integration_tc  0.421  0.269  0.572
+12           rgg3d         phi_wms  0.796  0.744  0.848
+13           rgg3d       phi_r_mib  0.779  0.631  0.928
+14           rgg3d  integration_tc  0.360  0.269  0.451
+B1 met: False size-only growth: True

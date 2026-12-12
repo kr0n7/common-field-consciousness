@@ -7,7 +7,7 @@ created: 2026-12-08
 
 Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered on OSF before the first real data point. Pilots are marked as pilots and do not count.
 
-Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11, E14, E18. **B · AI and other non-human minds vs human minds** = E4, E5, E6, E7, E12, E13. See [00 Index](00-indice.md).
+Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11, E14, E15, E16, E17, E18. **B · AI and other non-human minds vs human minds** = E4, E5, E6, E7, E12, E13. See [00 Index](00-indice.md).
 
 ## E1. RNG + intention (home mini-GCP)
 - **Hypothesis:** directed intention shifts the mean of a physical random generator.
@@ -164,18 +164,21 @@ Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11
 - **Result:** H16 not supported. Self-transcendence does not track Δ power (ρ 0.10, BF10 0.25) or Δ complexity (ρ −0.03, BF10 0.22), n = 34; robust to every preregistered variant. Group level: more non-alpha power under DMT (27/34), not less. [results/E14/](../results/E14/README.md)
 - **Amendment 1 (meditation, ds001787, 24 people, 930 probes) — DONE:** deeper moments show less EEG power (β −0.12 SD per depth point, Holm p 5×10⁻⁵) and not less complexity (β +0.05, p 0.18). Consistent with the filter direction on activity but non-discriminating, as preregistered; mind wandering shows the mirror pattern. [Preregistration](../preregistro/E14-amendment1-meditation.md) · [results](../results/E14/amendment1/README.md)
 
-## E15. NDE profile invariance across language, culture and the pre-1976 template (H17, €0, public data)
+## E15. NDE profile invariance across language, culture and the pre-1976 template (H17, €0, public data) — DONE 2026-12-12
 - **Line:** A (phenomenological level). Do the "constants" of near-death experiences survive control for language, culture and exposure to Moody's 1975 template?
 - **Data:** TidyTuesday 2026-07-21 copy of NDERF metadata (589 records: experience and submission dates, language, AI-detected country, Greyson score, 8 AI-coded features; no narrative text).
 - **Preregistration:** [preregistro/E15-nde-phenomenology-invariance.md](../preregistro/E15-nde-phenomenology-invariance.md).
+- **Result:** n = 512. Era (123 pre-1976), language (35 non-English) and culture (45 non-Western) contrasts are all **inconclusive**: no Holm-significant difference, omnibus p 0.25-0.49; equivalence only for 9/10 outcomes on era (OBE +9 pp misses). Exploratory (cut at 1980): more OBE before 1980 (+14 pp, Holm p 0.04), the opposite of template inflation. Submission dates missing in 79 % and the Greyson field looks incomplete. H17 unchanged. Own LLM coding of narratives (E15b) needs the NDERF site, not reachable here. [results/E15/](../results/E15/README.md)
 
-## E16. Dreams before unforeseen global events (H18, €0, public data)
+## E16. Dreams before unforeseen global events (H18, €0, public data) — NOT EVALUABLE 2026-12-12
 - **Line:** A (precognition). 23 sudden events fixed in advance with descriptions; dated dream reports from the Sleep and Dream Database (Zenodo 18076716). Pre-event vs baseline semantic similarity, with post-event incorporation as positive control and a specificity contrast.
 - **Preregistration:** [preregistro/E16-dreams-before-unforeseen-events.md](../preregistro/E16-dreams-before-unforeseen-events.md).
+- **Result:** not evaluable. 30,837 usable reports, but SDDb dates cluster on survey days: only 1 of 23 events has ≥ 10 reports in the week before and ≥ 10 in the two weeks after. Windows were not widened. Needs a dense, independently time-stamped dream source. [results/E16/](../results/E16/README.md)
 
-## E17. Φ scalability and emergence criteria (H19, €0, simulation)
+## E17. Φ scalability and emergence criteria (H19, €0, simulation) — DONE 2026-12-12
 - **Line:** A (theoretical): can integration (Φ) or emergence (Ψ) license "this large system is one mind"? Exact IIT 4.0 Φ on small networks vs proxies; proxies on large lattice, expander, modular, random and spatial networks; Rosas' Ψ on Ising and majority-vote systems with positive and negative controls. Distinct from E10 (no LLMs; tests the criteria, not a swarm).
 - **Preregistration:** [preregistro/E17-phi-scalability-emergence.md](../preregistro/E17-phi-scalability-emergence.md).
+- **Result:** (A) exact IIT 4.0 Φ on 160 random networks (n 3-6): no proxy adequate (best Φ_R ρ 0.47); exact Φ grows ~×6 in time per unit (174 s at n = 7). (B) on 16-512-node networks, Φ_R ranks the random expander above the modular brain-like network at every size and grows ~linearly with N; total correlation is highest in the ring lattice. (C) Ψ validated with controls; not positive for Ising (no false positive), but 0 for minimal majority-vote collectives (frozen consensus). Against H19 for Φ: 10-20 % → 5-10 %. [results/E17/](../results/E17/README.md)
 
 ## E18. Background-field signatures in RNG networks (Line A, H20, €0)
 - **Model:** a background field independent of the number of minds ([11 Background field](11-background-field.md)). Testable only if it varies in time or has cosmic structure.

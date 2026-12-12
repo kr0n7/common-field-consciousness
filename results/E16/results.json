@@ -1,0 +1,43 @@
+{
+  "n_raw": 44556,
+  "n_used": 30837,
+  "date_range": [
+    "1968-03-24",
+    "2024-12-25"
+  ],
+  "S4_dropped_surveys": [
+    "melvin-dreams",
+    "Online Dreams 2015"
+  ],
+  "primary": {
+    "eligible_events": [
+      "Turkey-Syria earthquake"
+    ],
+    "status": "not evaluable (<5 eligible events)"
+  },
+  "lexical": {
+    "eligible_events": [
+      "Turkey-Syria earthquake"
+    ],
+    "status": "not evaluable (<5 eligible events)"
+  },
+  "S1_pre_incl_day_t": {
+    "eligible_events": [
+      "Paris attacks",
+      "Turkey-Syria earthquake"
+    ],
+    "status": "not evaluable (<5 eligible events)"
+  },
+  "S2_pre_3days": {
+    "eligible_events": [],
+    "status": "not evaluable (<5 eligible events)"
+  },
+  "S3_one_per_participant_day": {
+    "eligible_events": [],
+    "status": "not evaluable (<5 eligible events)"
+  },
+  "S4_drop_two_largest_surveys": {
+    "eligible_events": [],
+    "status": "not evaluable (<5 eligible events)"
+  }
+}
