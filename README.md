@@ -27,13 +27,13 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | [02 Framework](docs/02-marco-de-trabajo.md) | Question levels, evidence, method rules |
 | [03 Initial summary](docs/03-resumen-inicial.md) | State of the field (Dec 2026) |
 | [04 Theory map](docs/04-mapa-de-teorias.md) | Theories and evidence, with sources |
-| [05 Experiments](docs/05-experimentos.md) | Protocols E1-E18 and E3-P, by line |
+| [05 Experiments](docs/05-experimentos.md) | Protocols E1-E19 and E3-P, by line |
 | [06 Living index: AI and labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, tools and papers on AI and consciousness |
 | [10 Analytic idealism](docs/10-analytic-idealism-testability.md) | Parallel line: testable predictions of analytic idealism (E14) |
 | [11 Background field](docs/11-background-field.md) | Local vs background field: predictions and re-reading of Line A |
-| [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H20 and their probability |
+| [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H21 and their probability |
 | [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
-| [code/](code/) | Code per experiment (E1, E3.0, E3P, E4, E5, E6, E7, E8, E10, E13-E18) |
+| [code/](code/) | Code per experiment (E1, E3.0, E3P, E4, E5, E6, E7, E8, E10, E13-E19) |
 | [results/](results/) | Published results, nulls included |
 
 ## Status (Dec 2026)
@@ -56,6 +56,7 @@ Two models are separated: a *local/additive* field (grows with the number and pr
 | E16 | Dreams before 23 unforeseen global events (Sleep and Dream Database): not evaluable; dated reports are too sparse around the events (1 of 23 eligible). [Results](results/E16/README.md) |
 | E17 | Φ and emergence at scale (simulation): no cheap proxy tracks exact IIT 4.0 Φ (best ρ 0.47); on 16-512-node networks the proxies rank a random expander above a modular brain-like network and grow with size alone; Rosas' Ψ gives no false positive for the Ising model but is zero for minimal collective-decision systems. [Results](results/E17/README.md) |
 | E18 | Background-field model, no minds needed. Preregistered before download. Simultaneity between distant GCP 1 eggs (1,000 random days): zero-lag minus lagged correlation −1.4 × 10⁻⁵ (CI entirely below 0): **null**. Sidereal modulation: null in GCP 1 (p 0.42) and GCP 2 (p 0.66). [Results](results/E18/README.md) |
+| E19 | Altered-state phenomenology across drug mechanisms (628 Erowid reports coded by an open 3B model, second-model κ gate, preregistered before coding): profile is mechanism-specific (ego dissolution 32 % with salvia vs 5 % with deliriants, Holm p 0.0005), against the strong background-field reading. [Results](results/E19/README.md) |
 | E2, E3, E9 (interaction), E11 | Waiting: E2 for the 6-lab multisite Ganzfeld; E3/E9/E11 need own hardware (not planned for now). |
 
 ### Line B · AI and other non-human minds vs human minds (what kind of mind, if any, appears in artificial or basal systems; shared structure between substrates)
