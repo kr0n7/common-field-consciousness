@@ -49,7 +49,8 @@ Hardware (prices Dec 2026): Muse S Athena €449.99, Muse 2 €269.99 (eu.choose
 - Lederman & Mahowald 2026: they detect *that*, not *what*: https://arxiv.org/html/2603.05414v1 [B]
 - Singh, Linzen, Ravfogel 2026, "A Reality Check" (gaslight control): https://arxiv.org/html/2605.26242v1 [B]
 - Hahami et al. 2026: "yes" bias explains binary detection; localisation up to 88 %: https://arxiv.org/html/2512.12411v2 [B]
-- Ferrara 2026, OWMI: null at ≤15B, a linear probe does detect: https://arxiv.org/html/2608.20569 [B]
+- Ferrara 2026, OWMI: null at ≤15B, a linear probe does detect: https://arxiv.org/html/2608.20569 [B] 10 Dec 2026 version: 8 models of 0.5-15B plus Qwen3-235B; self-reports respond to the presence and location of a perturbation, not to what caused it.
+- Zou, Sun, Kong, Wang 2026, "A Mechanistic Study of Language Model Introspection": localisation of the injection among 10 positions 66 % in Gemma-3-12B-IT; in Qwen3-4B-IT a "gate" component decides whether a report is made (with a clean gate, "nothing" answers rise from 38 % to 76 %). The reporting mechanism is separable from detection: https://arxiv.org/html/2609.35108 · code: https://github.com/Zethan06/introspection_mechanism [B]
 - Quanta synthesis (Nov 2026): https://quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104
 
 ### Other 2026
