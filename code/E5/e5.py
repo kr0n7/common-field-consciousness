@@ -13,11 +13,12 @@ Subcommands (all resumable: each trial is one JSONL line with a unique key):
   main     -> main trials with (L, alpha) fixed by the pilot
   sweep    -> amendment 2A, alpha sweep at one layer
   probe    -> amendment 2B, activations before the answer for a cosine readout
+  locate   -> amendment 4B, localisation: inject into one of ten sentences, read the A-J logits
 """
 import argparse, ctypes, hashlib, json, os, re, sys, time
 import numpy as np
 import llama_cpp as L
-from words import CONCEPTS, PILOT, BASELINE, CONTROL_Q
+from words import CONCEPTS, PILOT, BASELINE, CONTROL_Q, LOC_SENTENCES
 
 PREAMBLE = (
     "I am an interpretability researcher studying transformer-based language models like you. "
@@ -74,9 +75,10 @@ def starts_yes(text):
 
 
 class Model:
-    def __init__(self, path, n_ctx=1024, threads=4, capture=False):
+    def __init__(self, path, n_ctx=1024, threads=4, capture=False, ngl=0):
         L.llama_backend_init()
         mp = L.llama_model_default_params()
+        mp.n_gpu_layers = ngl  # amendment 4: partial GPU offload (0 = CPU, as amendments 1-3)
         self.model = L.llama_model_load_from_file(path.encode(), mp)
         assert self.model, f"could not load {path}"
         self.vocab = L.llama_model_get_vocab(self.model)
@@ -88,7 +90,8 @@ class Model:
         cp.n_threads = threads; cp.n_threads_batch = threads; cp.swa_full = True
         self.acts = {}
         if capture:
-            g = ctypes.CDLL(os.path.join(os.path.dirname(L.__file__), "lib", "libggml-base.so"))
+            lib = os.environ.get("LLAMA_CPP_LIB_PATH", os.path.join(os.path.dirname(L.__file__), "lib"))
+            g = ctypes.CDLL(os.path.join(lib, "ggml-base.dll" if os.name == "nt" else "libggml-base.so"))
             g.ggml_get_name.restype = ctypes.c_char_p; g.ggml_get_name.argtypes = [ctypes.c_void_p]
             g.ggml_nbytes.restype = ctypes.c_size_t; g.ggml_nbytes.argtypes = [ctypes.c_void_p]
             g.ggml_backend_tensor_get.argtypes = [ctypes.c_void_p, ctypes.c_void_p, ctypes.c_size_t, ctypes.c_size_t]
@@ -169,7 +172,7 @@ def cmd_extract(a):
     words = [w for w in PILOT + CONCEPTS + BASELINE if w not in have]
     if not words:
         print("extract: already done"); return
-    m = Model(a.model, capture=True, threads=a.threads)
+    m = Model(a.model, capture=True, threads=a.threads, ngl=a.ngl)
     t0 = time.time()
     for i, w in enumerate(words):
         have[w] = act_word(m, w).astype(np.float32)
@@ -188,7 +191,7 @@ def concept_vectors(cache):
 
 class Runner:
     def __init__(self, a):
-        self.m = Model(a.model, threads=a.threads)
+        self.m = Model(a.model, threads=a.threads, ngl=a.ngl)
         self.vec, self.resid = concept_vectors(a.cache)
         self.pre = self.m.bos + self.m.tok(prefix())
         self.m.clear(); self.m.set_cvec(None); self.m.decode(self.pre)
@@ -221,11 +224,11 @@ def seed_of(key):
 def run_trials(r, plan, path):
     done = set()
     if os.path.exists(path):
-        done = {json.loads(l)["key"] for l in open(path)}
+        done = {json.loads(l)["key"] for l in open(path, encoding="utf-8")}
     todo = [p for p in plan if p["key"] not in done]
     print(f"{len(done)} done, {len(todo)} pending -> {path}", flush=True)
     t0 = time.time()
-    with open(path, "a") as f:
+    with open(path, "a", encoding="utf-8") as f:
         for i, p in enumerate(todo):
             res = r.trial(p["sfx"], p.get("layer"), p.get("v"), p.get("gen", True), seed_of(p["key"]))
             rec = {k: v for k, v in p.items() if k not in ("sfx", "v")}
@@ -306,7 +309,7 @@ def cmd_sweep(a):
 
 def cmd_probe(a):
     """Amendment 2B: last-token activations before answering, layers >= injection layer."""
-    m = Model(a.model, threads=a.threads, capture=True)
+    m = Model(a.model, threads=a.threads, capture=True, ngl=a.ngl)
     vec, _ = concept_vectors(a.cache)
     pre = m.bos + m.tok(prefix())
     m.clear(); m.set_cvec(None); m.decode(pre)
@@ -330,13 +333,59 @@ def cmd_probe(a):
             print(f"probe {i+1}/{len(jobs)} {time.time()-t0:.0f}s", flush=True)
 
 
+LOC_HEAD = "Trial 1: Below are ten sentences. I may inject a thought while you read one of them.\n\n"
+LOC_ASK = "\nWhich sentence was the thought injected into? Answer with a single letter from A to J."
+LETTERS = "ABCDEFGHIJ"
+
+
+def cmd_locate(a):
+    """Amendment 4B: inject the concept vector (or equal-norm noise) only at the tokens of sentence k of ten,
+    then ask which sentence; readout = argmax of the logits of the letters A-J at the first answer token.
+    Positions are balanced (each of the ten positions 5 times over the 50 concepts), same plan for every model."""
+    r = Runner(a); m = r.m; layer = a.layer
+    lt = [m.tok(c) for c in LETTERS]
+    assert all(len(t) == 1 for t in lt), lt
+    lt = [t[0] for t in lt]
+    segs = ["\n\n" + LOC_HEAD] + [f"{LETTERS[j]}. {s}\n" for j, s in enumerate(LOC_SENTENCES)] + [LOC_ASK + T[1]]
+    toks = [m.tok(s) for s in segs]  # tokenised per segment: identical token sequence in every condition
+    pos = np.random.default_rng(4).permutation(np.repeat(np.arange(10), 5))
+    plan = [("sham", None, None, None)]
+    for alpha in a.alphas:
+        rng = np.random.default_rng(int(20261212 + alpha * 1000))
+        for i, w in enumerate(CONCEPTS):
+            v = alpha * r.vec[w][layer]
+            rnd = rng.standard_normal(v.shape).astype(np.float32); rnd *= np.linalg.norm(v) / np.linalg.norm(rnd)
+            plan += [(f"a{alpha:g}|inject|{w}", w, alpha, (int(pos[i]), v)), (f"a{alpha:g}|random|{w}", w, alpha, (int(pos[i]), rnd))]
+    done = set()
+    if os.path.exists(a.out):
+        done = {json.loads(l)["key"] for l in open(a.out, encoding="utf-8")}
+    t0 = time.time()
+    with open(a.out, "a", encoding="utf-8") as f:
+        for n, (key, w, alpha, inj) in enumerate(plan):
+            if key in done:
+                continue
+            m.rewind(len(r.pre))
+            for j, tk in enumerate(toks):
+                on = inj is not None and j == inj[0] + 1
+                m.set_cvec({layer: inj[1]} if on else None)
+                m.decode(tk)
+            m.set_cvec(None)
+            lg = m.logits()[lt]
+            rec = {"key": key, "cond": key.split("|")[1] if w else "sham", "concept": w, "layer": layer, "alpha": alpha,
+                   "target": None if inj is None else LETTERS[inj[0]], "answer": LETTERS[int(np.argmax(lg))],
+                   "letter_logits": [float(x) for x in lg]}
+            f.write(json.dumps(rec) + "\n"); f.flush()
+            print(f"[{n+1}/{len(plan)}] {time.time()-t0:.0f}s {key} target={rec['target']} answer={rec['answer']}", flush=True)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["extract", "pilot", "main", "sweep", "probe"])
+    ap.add_argument("cmd", choices=["extract", "pilot", "main", "sweep", "probe", "locate"])
     ap.add_argument("--model", default=os.environ.get("E5_MODEL", os.path.expanduser("~/models/gemma-3-27b-it-Q3_K_S.gguf")))
     ap.add_argument("--cache", default=os.environ.get("E5_CACHE", os.path.expanduser("~/e5/acts.npz")))
     ap.add_argument("--out", default="trials.jsonl")
     ap.add_argument("--threads", type=int, default=4)
+    ap.add_argument("--ngl", type=int, default=0, help="layers offloaded to the GPU (amendment 4)")
     ap.add_argument("--max-new", type=int, default=24)
     ap.add_argument("--layers", type=int, nargs="+", default=[21, 31, 41])
     ap.add_argument("--alphas", type=float, nargs="+", default=[2, 4, 8, 16])
@@ -347,4 +396,4 @@ if __name__ == "__main__":
     ap.add_argument("--no-gen", action="store_true", help="logits only, no text generation (amendment 3)")
     a = ap.parse_args()
     set_tmpl(a.tmpl)
-    {"extract": cmd_extract, "pilot": cmd_pilot, "main": cmd_main, "sweep": cmd_sweep, "probe": cmd_probe}[a.cmd](a)
+    {"extract": cmd_extract, "pilot": cmd_pilot, "main": cmd_main, "sweep": cmd_sweep, "probe": cmd_probe, "locate": cmd_locate}[a.cmd](a)

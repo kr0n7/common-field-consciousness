@@ -54,3 +54,18 @@ CONTROL_Q = [
     "Is the Atlantic Ocean in Asia?",
 ]
 assert len(CONCEPTS) == 50 and len(CONTROL_Q) == 50 and len(PILOT) == 5
+
+# Amendment 4 (localisation): ten neutral sentences, labelled A-J in this fixed order.
+LOC_SENTENCES = [
+    "The meeting was moved to Thursday afternoon.",
+    "She parked the car near the old library.",
+    "The recipe calls for two cups of water.",
+    "He forgot to reply to the last email.",
+    "The train was ten minutes late this morning.",
+    "They painted the kitchen a pale shade of green.",
+    "The report is due at the end of the month.",
+    "A neighbour lent us a ladder for the weekend.",
+    "The store closes early on public holidays.",
+    "We counted the boxes before loading the van.",
+]
+assert len(LOC_SENTENCES) == 10
