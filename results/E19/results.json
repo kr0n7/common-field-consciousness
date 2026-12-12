@@ -1,0 +1,68 @@
+{
+  "n_coded": 628,
+  "n_parse_fail": 0,
+  "second_n": 150,
+  "kappa": {
+    "unity": NaN,
+    "ego_dissolution": 0.6960281005133748,
+    "obe": 0.5884773662551446,
+    "entities": 0.21686746987951822,
+    "light": 0.3434343434343434,
+    "tunnel": 0.43267776096823013,
+    "deceased": 0.0,
+    "death_feeling": 0.4100294985250746,
+    "noetic": 0.4117647058823529,
+    "ineffable": 0.38113948919449925,
+    "terror": 0.6288798920377866
+  },
+  "valid_features": [
+    "ego_dissolution",
+    "obe",
+    "tunnel",
+    "death_feeling",
+    "noetic",
+    "terror"
+  ],
+  "n_by_class": {
+    "serotonergic": 150,
+    "control": 150,
+    "dissociative": 148,
+    "deliriant": 93,
+    "kappa": 87
+  },
+  "T0_core_features_used": [
+    "ego_dissolution",
+    "noetic"
+  ],
+  "T0": {
+    "diff": 0.1410181311018131,
+    "p": 9.999000099990002e-05,
+    "hallucinogen": 0.14435146443514643,
+    "control": 0.0033333333333333335
+  },
+  "T1_omnibus": {
+    "stat": 50.559717687972835,
+    "p": 0.0004999500049995
+  },
+  "T1_specific_features": [
+    "ego_dissolution"
+  ],
+  "T1_reading": "mechanism-specific",
+  "exploratory_nde_like_by_class": {
+    "control": 0.006666666666666667,
+    "deliriant": 0.010752688172043012,
+    "dissociative": 0.04864864864864865,
+    "kappa": 0.027586206896551727,
+    "serotonergic": 0.025333333333333336
+  },
+  "exploratory_T1_without_deliriants": {
+    "stat": 21.72287302019485,
+    "p": 0.05269473052694731
+  },
+  "ego_dissolution": 0.03589906844164232,
+  "obe": 0.15374431014136883,
+  "tunnel": 0.20725318749492253,
+  "death_feeling": 0.3521598046881217,
+  "noetic": 0.6930181567551621,
+  "terror": 0.06871795250336107
+}

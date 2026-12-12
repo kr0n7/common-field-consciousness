@@ -1,0 +1,629 @@
+exp_id,substance,cls,second_subset
+6,morning glory seeds,serotonergic,False
+8,lsd,serotonergic,False
+13,salvia divinorum (5x extract),kappa,True
+14,dxm (with cpm),dissociative,False
+15,dimenhydrinate (dramamine),deliriant,False
+16,mushrooms,serotonergic,False
+22,belladonna,deliriant,True
+23,amt,serotonergic,False
+27,atropa belladonna,deliriant,False
+28,datura flowers,deliriant,False
+29,datura,deliriant,True
+30,datura,deliriant,False
+32,cocaine,control,False
+34,alcohol (whiskey),control,False
+41,ephedrine,control,False
+45,ghb,control,False
+46,gbl,control,True
+57,nitrous oxide,dissociative,False
+58,nitrous oxide,dissociative,False
+69,nitrous oxide,dissociative,False
+72,dxm,dissociative,False
+78,zolpidem (ambien),control,False
+80,cocaine,control,False
+87,cocaine (crack),control,True
+88,crack cocaine,control,False
+104,salvia divinorum,kappa,True
+109,heroin,control,True
+112,dxm,dissociative,False
+117,lsd,serotonergic,False
+130,gbl,control,False
+133,dxm,dissociative,False
+135,ketamine,dissociative,False
+138,salvia divinorum,kappa,False
+145,salvia divinorum,kappa,False
+163,ketamine,dissociative,False
+170,mandrake,deliriant,True
+174,5-meo-dipt,serotonergic,False
+175,salvia divinorum,kappa,True
+176,dxm (with cpm),dissociative,False
+180,dxm,dissociative,False
+186,salvia divinorum (5x extract),kappa,False
+196,h.b. woodrose seeds,serotonergic,True
+205,valerian,control,False
+211,ketamine,dissociative,True
+219,dxm,dissociative,True
+222,5-meo-dipt,serotonergic,False
+229,salvia divinorum (10x extract),kappa,True
+245,salvia divinorum,kappa,False
+254,cocaine,control,True
+260,cocaine,control,False
+264,salvia divinorum,kappa,False
+269,cocaine,control,False
+273,dxm,dissociative,False
+277,diphenhydramine,deliriant,False
+288,dxm,dissociative,True
+293,datura,deliriant,False
+296,codeine (tylenol 3),control,True
+297,ghb,control,False
+300,cocaine,control,True
+306,datura,deliriant,False
+307,salvia divinorum,kappa,False
+310,ketamine,dissociative,True
+315,cocaine,control,False
+316,cocaine,control,False
+320,lsd,serotonergic,False
+325,salvia divinorum (5x extract),kappa,False
+331,opium,control,False
+345,salvia divinorum,kappa,False
+350,methamphetamine,control,False
+355,methcathinone,control,False
+357,amphetamine (adderall),control,True
+359,salvia divinorum (6x extract),kappa,False
+382,lsd,serotonergic,False
+383,salvia divinorum (5x extract),kappa,True
+385,dxm,dissociative,False
+389,mushrooms,serotonergic,False
+395,lsd,serotonergic,False
+402,datura,deliriant,False
+409,dxm,dissociative,True
+418,ghb,control,True
+420,h.b. woodrose seeds,serotonergic,False
+424,dxm,dissociative,False
+425,4-ho-dipt hcl,serotonergic,False
+436,salvia divinorum (5x extract),kappa,False
+438,nitrous oxide,dissociative,False
+442,ketamine,dissociative,False
+448,salvia divinorum,kappa,False
+449,cocaine,control,False
+450,dimenhydrinate (dramamine),deliriant,False
+452,mushrooms,serotonergic,False
+458,codeine,control,False
+463,morning glory seeds,serotonergic,False
+469,ketamine (with vitamin b12),dissociative,False
+473,cocaine,control,False
+483,morning glory seeds,serotonergic,True
+488,h.b. woodrose,serotonergic,False
+492,dimenhydrinate,deliriant,False
+493,alcohol (rum),control,True
+498,salvia divinorum (5x extract),kappa,False
+499,dimenhydrinate (dramamine),deliriant,False
+501,salvia divinorum,kappa,False
+506,codeine,control,False
+509,mushrooms - p. subaeruginosa,serotonergic,False
+513,lsd,serotonergic,False
+514,2c-t-7,serotonergic,True
+519,methamphetamine,control,False
+523,dimenhydrinate (dramamine),deliriant,False
+524,dxm,dissociative,True
+528,peyote,serotonergic,False
+536,methamphetamine,control,False
+548,dimenhydrinate (dramamine),deliriant,True
+549,methamphetamine,control,False
+551,dimenhydrinate,deliriant,False
+554,salvia divinorum,kappa,False
+562,datura,deliriant,True
+570,codeine,control,True
+571,ketamine,dissociative,False
+572,dxm,dissociative,True
+574,dimenhydrinate (dramamine),deliriant,True
+575,caffeine,control,False
+587,dxm,dissociative,True
+594,dxm,dissociative,False
+598,mushrooms - p. cubensis,serotonergic,False
+604,brugmansia suaveolens,deliriant,False
+605,dxm,dissociative,True
+611,dxm,dissociative,True
+623,tobacco snuff,control,False
+631,codeine,control,True
+636,morning glory seeds,serotonergic,False
+656,dimenhydrinate,deliriant,False
+659,datura root,deliriant,False
+667,dxm,dissociative,False
+669,diphenhydramine,deliriant,False
+675,lsd,serotonergic,False
+682,brugmansia,deliriant,True
+684,mushrooms,serotonergic,True
+690,methamphetamine,control,False
+695,salvia divinorum,kappa,True
+702,2c-b,serotonergic,False
+705,cocaine,control,False
+708,dimenhydrinate (dramamine),deliriant,True
+710,morning glory seeds,serotonergic,True
+712,datura (flowers),deliriant,False
+713,cocaine,control,True
+714,lsd,serotonergic,False
+718,lsd,serotonergic,False
+723,salvia divinorum,kappa,False
+724,nitrous oxide,dissociative,False
+725,morning glory seeds,serotonergic,False
+727,salvia divinorum,kappa,False
+750,5-meo-dipt,serotonergic,False
+752,lsd,serotonergic,False
+753,salvia divinorum,kappa,True
+754,mushrooms,serotonergic,False
+757,datura,deliriant,True
+761,lsd,serotonergic,False
+767,mushrooms,serotonergic,False
+768,dimenhydrinate (dramamine),deliriant,True
+773,dxm,dissociative,True
+774,nitrous oxide,dissociative,False
+775,dxm,dissociative,False
+781,dimenhydrinate,deliriant,True
+783,codeine,control,False
+784,hydrocodone (with acetaminophen),control,False
+788,methamphetamine,control,True
+796,lsd,serotonergic,False
+800,dxm,dissociative,False
+801,dimenhydrinate (dramamine),deliriant,True
+803,codeine (tylenol 3),control,True
+807,datura,deliriant,False
+816,caffeine,control,True
+819,lsd,serotonergic,False
+820,nitrous oxide,dissociative,False
+828,dxm,dissociative,False
+845,caffeine,control,False
+850,datura,deliriant,False
+852,dxm,dissociative,True
+859,nitrous oxide,dissociative,False
+867,lsd,serotonergic,False
+873,caffeine,control,False
+875,salvia divinorum,kappa,False
+881,cocaine,control,False
+885,cocaine,control,False
+894,salvia divinorum,kappa,False
+895,dxm,dissociative,False
+897,dxm,dissociative,False
+898,salvia divinorum,kappa,False
+899,datura,deliriant,False
+907,dxm,dissociative,False
+909,caffeine,control,True
+913,mushrooms,serotonergic,False
+916,morning glory seeds,serotonergic,False
+917,dimenhydrinate (dramamine),deliriant,True
+924,diphenhydramine (benadryl),deliriant,False
+931,salvia divinorum (5x treated leaves),kappa,False
+936,mushrooms - p. cubensis,serotonergic,False
+939,salvia divinorum,kappa,False
+940,salvia divinorum,kappa,False
+941,valerian,control,False
+947,lsd,serotonergic,True
+949,lsd,serotonergic,False
+954,dimenhydrinate,deliriant,False
+957,nitrous oxide,dissociative,True
+959,salvia divinorum,kappa,False
+965,dxm,dissociative,False
+967,dimenhydrinate,deliriant,True
+968,dimenhydrinate,deliriant,False
+979,mushrooms - p. cubensis,serotonergic,False
+989,cocaine,control,False
+991,salvia divinorum,kappa,False
+992,ketamine,dissociative,False
+1009,mushrooms - p. cubensis,serotonergic,False
+1013,cocaine,control,False
+1017,cocaine,control,True
+1022,mushrooms - p. cubensis,serotonergic,False
+1039,methamphetamine,control,True
+1046,dimenhydrinate (dramamine),deliriant,True
+1047,5-meo-dipt,serotonergic,True
+1049,salvia divinorum,kappa,False
+1052,guarana,control,True
+1065,dxm,dissociative,False
+1068,dpt,serotonergic,False
+1084,lsd,serotonergic,True
+1105,salvia divinorum,kappa,True
+1112,salvia divinorum,kappa,False
+1115,ephedrine,control,False
+1120,lsd,serotonergic,False
+1133,salvia divinorum,kappa,False
+1135,dimenhydrinate,deliriant,False
+1137,dimenhydrinate (dramamine),deliriant,False
+1149,ketamine,dissociative,True
+1160,salvia divinorum (5x extract),kappa,False
+1179,ketamine,dissociative,False
+1196,caffeine,control,True
+1197,methamphetamine,control,False
+1201,dimenhydrinate,deliriant,False
+1204,meclizine hcl,deliriant,False
+1213,ketamine,dissociative,False
+1226,cocaine,control,False
+1231,cocaine,control,True
+1232,codeine,control,False
+1239,brugmansia,deliriant,False
+1261,salvia divinorum,kappa,False
+1275,5-meo-dipt,serotonergic,True
+1286,morning glory seeds,serotonergic,True
+1293,caffeine,control,True
+1294,caffeine,control,False
+1296,gbl (renewtrient),control,False
+1309,caffeine,control,True
+1316,mushrooms,serotonergic,False
+1317,dxm,dissociative,False
+1329,cocaine,control,False
+1334,pcp,dissociative,False
+1335,bzp,control,True
+1338,salvia divinorum,kappa,False
+1355,datura,deliriant,False
+1367,dxm,dissociative,False
+1371,dxm,dissociative,False
+1374,nitrous oxide,dissociative,True
+1375,ghb,control,False
+1380,methamphetamine,control,False
+1381,2c-t-7,serotonergic,False
+1387,dimenhydrinate (dramamine),deliriant,True
+1391,datura,deliriant,False
+1394,morning glory seeds,serotonergic,True
+1401,cocaine,control,True
+1426,lsd,serotonergic,True
+1435,methamphetamine,control,False
+1448,morning glory,serotonergic,False
+1449,hydrocodone,control,False
+1450,lsa,serotonergic,False
+1452,crack cocaine,control,False
+1475,pcp,dissociative,False
+1484,salvia divinorum,kappa,True
+1496,amphetamine (adderall),control,True
+1498,dxm,dissociative,False
+1500,salvia divinorum,kappa,False
+1505,morning glory,serotonergic,False
+1512,methamphetamine,control,False
+1513,pcp,dissociative,False
+1525,cacti (unknown var.),serotonergic,True
+1541,salvia divinorum,kappa,True
+1549,dxm,dissociative,False
+1556,nitrous oxide,dissociative,True
+1558,salvia divinorum,kappa,False
+1568,ghb,control,True
+1582,mushrooms,serotonergic,False
+1587,cocaine,control,False
+1597,salvia divinorum (5x extract),kappa,True
+1605,mushrooms - p. semilanceata or p. aucklandii,serotonergic,False
+1606,dxm,dissociative,False
+1610,nitrous oxide,dissociative,False
+1614,methamphetamine,control,False
+1621,methamphetamine,control,False
+1623,amphetamine (adderall),control,False
+1630,dxm,dissociative,False
+1634,kava kava,control,False
+1637,methamphetamine,control,False
+1638,salvia divinorum (extract),kappa,False
+1639,opium,control,False
+1643,cocaine,control,True
+1646,melatonin,control,False
+1666,salvia divinorum,kappa,False
+1670,hydrocodone,control,False
+1681,salvia divinorum,kappa,False
+1687,2c-t-7,serotonergic,True
+1693,lsd,serotonergic,False
+1695,lsd,serotonergic,True
+1705,nitrous oxide,dissociative,False
+1715,salvia divinorum (extract),kappa,False
+1718,brugmansia,deliriant,False
+1726,brugmansie candida,deliriant,False
+1731,dxm,dissociative,False
+1735,cocaine,control,True
+1739,morning glory seeds (heavenly blue),serotonergic,False
+1740,salvia divinorum,kappa,True
+1741,dxm,dissociative,True
+1747,dxm,dissociative,False
+1749,diphenhydramine,deliriant,False
+1750,morning glory seeds,serotonergic,False
+1778,atropa belladonna,deliriant,True
+1784,caffeine,control,False
+1785,caffeine,control,True
+1786,caffeine,control,False
+1792,methcathinone,control,True
+1798,cocaine,control,False
+1801,cocaine,control,True
+1802,cocaine,control,False
+1803,crack cocaine,control,False
+1804,crack cocaine,control,False
+1806,cocaine,control,False
+1807,cocaine,control,True
+1808,cocaine,control,False
+1811,datura seeds,deliriant,False
+1812,datura leaf,deliriant,True
+1813,datura seeds,deliriant,True
+1815,datura,deliriant,True
+1816,datura seeds,deliriant,True
+1817,datura stramonium,deliriant,False
+1818,datura,deliriant,True
+1819,datura,deliriant,False
+1820,datura,deliriant,False
+1821,datura,deliriant,False
+1822,datura seeds,deliriant,False
+1823,datura leaf,deliriant,True
+1825,datura,deliriant,False
+1827,datura seeds,deliriant,False
+1828,datura flowers,deliriant,False
+1829,datura seeds,deliriant,False
+1833,dimenhydrinate (dramamine),deliriant,False
+1835,dimenhydrinate (dramamine),deliriant,False
+1837,dimenhydrinate (dramamine),deliriant,False
+1838,dpt,serotonergic,True
+1839,dmt,serotonergic,False
+1840,dmt,serotonergic,False
+1841,dmt,serotonergic,False
+1847,dmt,serotonergic,False
+1851,dmt,serotonergic,False
+1855,dmt,serotonergic,False
+1860,dob,serotonergic,False
+1861,dob,serotonergic,False
+1863,dob,serotonergic,True
+1866,dpt,serotonergic,False
+1867,dpt,serotonergic,False
+1871,dpt,serotonergic,True
+1877,dxm,dissociative,False
+1878,dxm,dissociative,False
+1879,dxm,dissociative,True
+1880,dxm,dissociative,False
+1881,dxm,dissociative,False
+1882,dxm,dissociative,True
+1883,dxm,dissociative,True
+1884,dxm,dissociative,True
+1885,dxm,dissociative,False
+1886,dxm,dissociative,False
+1887,dxm,dissociative,True
+1888,dxm,dissociative,False
+1889,dxm,dissociative,False
+1890,dxm,dissociative,False
+1891,dxm,dissociative,False
+1892,dxm,dissociative,True
+1893,dxm,dissociative,False
+1894,dxm,dissociative,False
+1895,dxm,dissociative,False
+1896,dxm,dissociative,False
+1897,dxm,dissociative,False
+1898,dxm freebase,dissociative,False
+1899,dxm,dissociative,True
+1900,dxm,dissociative,False
+1903,dxm,dissociative,False
+1904,dxm,dissociative,False
+1905,dxm,dissociative,False
+1906,dxm,dissociative,False
+1918,gbl,control,False
+1919,ghb,control,False
+1922,ghb,control,True
+1923,ghb,control,False
+1926,ghb,control,False
+1928,ghb,control,True
+1935,h.b. woodrose seeds,serotonergic,False
+1941,h.b. woodrose seeds,serotonergic,False
+1945,large hawaiian woodrose,serotonergic,False
+1954,kava kava,control,False
+1955,kava kava,control,True
+1956,kava kava,control,False
+1957,kava kava,control,False
+1959,ketamine,dissociative,False
+1960,ketamine,dissociative,False
+1962,ketamine,dissociative,False
+1963,ketamine,dissociative,False
+1964,ketamine,dissociative,False
+1965,ketamine,dissociative,True
+1966,ketamine,dissociative,False
+1967,ketamine,dissociative,False
+1968,ketamine,dissociative,True
+1969,ketamine,dissociative,False
+1971,ketamine,dissociative,True
+1972,ketamine,dissociative,False
+1973,ketamine,dissociative,False
+1974,ketamine,dissociative,False
+1982,lsd,serotonergic,False
+1983,lsd,serotonergic,False
+1984,lsd,serotonergic,False
+1987,lsd,serotonergic,False
+1994,lsd,serotonergic,False
+1996,lsd,serotonergic,False
+2014,mandrake,deliriant,False
+2015,mandrake,deliriant,True
+2052,methamphetamine,control,False
+2053,methamphetamine,control,False
+2054,methamphetamine,control,False
+2060,morning glory seeds,serotonergic,False
+2065,morning glory seeds,serotonergic,True
+2067,morning glory seeds,serotonergic,False
+2069,morning glory seeds,serotonergic,False
+2074,morning glory seeds,serotonergic,False
+2075,morning glory seeds,serotonergic,False
+2076,mushrooms,serotonergic,False
+2087,mushrooms,serotonergic,False
+2090,mushrooms - p. cubensis,serotonergic,False
+2091,mushrooms,serotonergic,False
+2099,mushrooms,serotonergic,False
+2107,nitrous oxide,dissociative,False
+2108,nitrous oxide,dissociative,False
+2109,nitrous oxide,dissociative,False
+2110,nitrous oxide,dissociative,False
+2111,nitrous oxide,dissociative,False
+2112,nitrous oxide,dissociative,False
+2113,nitrous oxide,dissociative,True
+2114,nitrous oxide,dissociative,True
+2115,nitrous oxide,dissociative,True
+2134,peyote,serotonergic,False
+2138,salvia divinorum,kappa,False
+2139,salvia divinorum,kappa,False
+2140,salvia divinorum (extract),kappa,False
+2141,salvia divinorum,kappa,True
+2142,salvia divinorum,kappa,False
+2143,salvia divinorum,kappa,False
+2145,salvia divinorum,kappa,True
+2146,salvia divinorum,kappa,False
+2150,salvia divinorum (5x extract),kappa,True
+2152,salvia divinorum,kappa,False
+2155,salvia divinorum,kappa,False
+2156,salvia divinorum (10x extract),kappa,False
+2157,salvia divinorum (5x extract),kappa,False
+2158,salvia divinorum (extract),kappa,False
+2159,salvia divinorum,kappa,False
+2160,salvia divinorum,kappa,False
+2161,salvia divinorum,kappa,False
+2162,salvia divinorum (6x extract),kappa,True
+2164,salvia divinorum,kappa,False
+2165,salvia divinorum,kappa,False
+2166,salvia divinorum,kappa,True
+2174,toad venom,serotonergic,True
+2175,valerian,control,False
+2176,valerian,control,False
+2177,valerian,control,False
+2181,2c-b,serotonergic,False
+2186,2c-b,serotonergic,False
+2188,2c-b,serotonergic,False
+2189,2c-b,serotonergic,False
+2190,2c-b,serotonergic,False
+2192,2c-b,serotonergic,False
+2195,2c-t-2,serotonergic,False
+2198,2c-t-7,serotonergic,False
+2203,2c-t-7,serotonergic,False
+2204,2c-t-7,serotonergic,False
+2210,4-acetoxy-dipt,serotonergic,True
+2211,4-acetoxy-dipt,serotonergic,False
+2212,4-acetoxy-dipt,serotonergic,False
+2220,5-meo-dipt,serotonergic,True
+2223,5-meo-dipt,serotonergic,False
+2224,5-meo-dipt,serotonergic,True
+2227,5-meo-dipt,serotonergic,False
+2234,5-meo-dmt,serotonergic,False
+2235,5-meo-dmt,serotonergic,False
+2236,5-meo-dmt,serotonergic,False
+2248,methamphetamine,control,False
+2257,nitrous oxide,dissociative,False
+2258,nitrous oxide,dissociative,False
+2268,det,serotonergic,False
+2276,tobacco (n. rustica),control,False
+2289,dxm,dissociative,False
+2294,2c-t-7,serotonergic,False
+2297,lsd,serotonergic,False
+2299,ghb,control,False
+2300,5-meo-dmt (snorted),serotonergic,False
+2305,brugmansia,deliriant,False
+2307,5-meo-dipt,serotonergic,False
+2310,mushrooms,serotonergic,True
+2315,salvia divinorum,kappa,True
+2316,salvia divinorum,kappa,False
+2317,alcohol (rum),control,False
+2346,yohimbe,control,False
+2359,cocaine,control,False
+2380,dpt,serotonergic,True
+2382,ketamine,dissociative,False
+2384,dpt,serotonergic,False
+2415,ghb,control,False
+2422,alcohol (whiskey),control,False
+2433,salvia divinorum,kappa,False
+2471,betel nut,control,False
+2487,2c-t-7,serotonergic,False
+2488,4-acetoxy-dipt,serotonergic,False
+2496,brugmansia,deliriant,False
+2498,amt,serotonergic,False
+2505,amphetamine (adderall),control,False
+2517,dxm,dissociative,False
+2530,caffeine,control,False
+2531,caffeine,control,False
+2538,datura,deliriant,False
+2561,2c-t-7,serotonergic,False
+2564,coffee,control,False
+2565,dimenhydrinate (dramamine),deliriant,False
+2592,dxm,dissociative,False
+2594,cocaine,control,False
+2595,dimenhydrinate (dramamine),deliriant,False
+2600,nitrous oxide,dissociative,False
+2601,amphetamine (adderall),control,True
+2630,datura,deliriant,False
+2642,salvia divinorum (5x extract),kappa,False
+2643,pcp,dissociative,False
+2646,methamphetamine,control,False
+2652,dxm,dissociative,False
+2653,dxm (with cpm),dissociative,False
+2655,ghb,control,True
+2661,dimenhydrinate,deliriant,False
+2668,5-meo-dipt,serotonergic,False
+2671,salvia divinorum,kappa,False
+2679,salvia divinorum,kappa,False
+2682,dxm,dissociative,True
+2683,tobacco,control,True
+2694,salvia divinorum,kappa,True
+2695,dxm,dissociative,False
+2701,dimenhydrinate (dramamine),deliriant,False
+2708,dxm,dissociative,False
+2714,cocaine,control,False
+2726,salvia divinorum,kappa,False
+2731,ketamine,dissociative,False
+2736,salvia divinorum,kappa,False
+2738,morning glory seeds,serotonergic,False
+2742,morning glory seeds,serotonergic,False
+2743,brugmansia,deliriant,True
+2745,alcohol (vodka),control,True
+2746,caffeine,control,False
+2760,dxm,dissociative,False
+2764,datura,deliriant,True
+2765,lsd,serotonergic,False
+2770,yohimbe,control,False
+2783,diphenhydramine,deliriant,False
+2806,mushrooms - p. cubensis,serotonergic,False
+2809,pcp,dissociative,False
+2811,scopolamine,deliriant,False
+2819,datura,deliriant,True
+2820,gbl,control,True
+2839,5-meo-amt,serotonergic,False
+2847,dxm,dissociative,False
+2856,salvia divinorum,kappa,False
+2862,datura inoxia,deliriant,False
+2864,heroin,control,False
+2869,salvia divinorum,kappa,False
+2873,belladonna,deliriant,False
+2876,dxm,dissociative,False
+2890,nitrous oxide,dissociative,False
+2891,lsd,serotonergic,False
+2893,cocaine,control,False
+2894,dxm,dissociative,False
+2896,morning glory seeds,serotonergic,False
+2898,cocaine,control,False
+2911,dxm,dissociative,False
+2918,cocaine,control,False
+2929,5-meo-dipt,serotonergic,False
+2930,dipt,serotonergic,False
+2942,salvia divinorum,kappa,False
+2946,codeine,control,False
+2947,bzp,control,True
+2948,2c-t-7,serotonergic,False
+2950,dimenhydrinate (dramamine),deliriant,False
+2952,pcp,dissociative,False
+2955,diphenhydramine,deliriant,False
+2958,nitrous oxide,dissociative,True
+2960,dxm,dissociative,False
+2968,diphenhydramine,deliriant,False
+2969,dimenhydrinate (dramamine),deliriant,False
+2973,atropa belladonna,deliriant,False
+2974,methadone,control,True
+2979,h.b. woodrose seeds,serotonergic,False
+2981,dxm,dissociative,False
+2983,yohimbe,control,False
+2991,salvia divinorum,kappa,True
+2997,salvia divinorum (5x extract),kappa,False
+3003,salvia divinorum (5x extract),kappa,False
+3007,salvia divinorum,kappa,False
+3014,2c-t-7,serotonergic,False
+3016,dxm,dissociative,False
+3017,nitrous oxide,dissociative,False
+3018,ketamine,dissociative,True
+3019,2c-t-7,serotonergic,False
+3031,dxm,dissociative,False
+3033,codeine,control,False
+3037,salvia divinorum (10x extract),kappa,False
+3044,dxm (with cpm),dissociative,True
+3065,ghb,control,False
+3074,5-meo-dmt,serotonergic,False
+3075,dxm,dissociative,False
+3081,mandrake,deliriant,True
+3083,salvia divinorum,kappa,False
+3087,ghb,control,False
