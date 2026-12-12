@@ -1,0 +1,24 @@
+date,event,n_pre,n_day_t,n_post,n_baseline
+2001-09-11,9/11 attacks,3,0,3,472
+2003-02-01,Columbia shuttle,1,0,1,509
+2004-12-26,Indian Ocean tsunami,0,0,0,111
+2005-07-07,London bombings,0,0,0,790
+2005-08-29,Hurricane Katrina landfall,0,0,0,796
+2009-06-25,Michael Jackson's death,0,0,0,409
+2010-01-12,Haiti earthquake,2,0,3,1909
+2011-03-11,Tohoku earthquake and Fukushima,2,1,4,3695
+2012-12-14,Sandy Hook shooting,0,0,2,6461
+2013-04-15,Boston Marathon bombing,1,0,1,5969
+2014-03-08,MH370 disappearance,0,0,453,4256
+2015-11-13,Paris attacks,5,6,12,1164
+2016-06-12,Orlando nightclub shooting,5,0,12,7621
+2017-10-01,Las Vegas shooting,2,1,6,1984
+2019-03-15,Christchurch mosque shootings,0,0,0,1042
+2019-04-15,Notre-Dame fire,6,0,0,1061
+2020-01-26,Kobe Bryant helicopter crash,2,1,5,1288
+2020-08-04,Beirut port explosion,7,0,14,1297
+2021-01-06,US Capitol attack,7,1,19,2135
+2023-02-06,Turkey-Syria earthquake,12,0,14,1042
+2023-10-07,Hamas attack on Israel,0,1,4,939
+2024-07-13,Assassination attempt on Trump,0,0,3,238
+2025-04-28,Iberian blackout,0,0,0,132

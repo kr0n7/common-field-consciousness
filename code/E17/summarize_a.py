@@ -4,7 +4,9 @@ import numpy as np, pandas as pd
 from scipy import stats
 out = sys.argv[1]
 r = pd.DataFrame(json.load(open(f"{out}/part_a_raw.json")))
-r["phi_s"] = r.phi_s.where(r.phi_s > 1e-9, 0.0)  # values ~1e-16 are floating-point zeros
+# IIT 4.0 treats phi_s <= 0 as reducible (phi_s = 0); this PyPhi branch returns negative values in some states,
+# so each state value is clipped at 0 (and |x| < 1e-9 is a floating-point zero) before the mean over states.
+r["phi_s"] = [float(np.mean([p if p > 1e-9 else 0.0 for p in ph])) if ph else np.nan for ph in r.phis]
 res = {"by_n": r.groupby("n").agg(networks=("phi_s", "size"), phi_positive=("phi_s", lambda x: int((x > 0).sum())),
                                   strongly_connected=("strongly_connected", "sum"), time_mean_s=("time_mean", "mean"),
                                   time_max_s=("time_max", "max"), timeouts=("timeouts", "sum")).reset_index().to_dict("records")}

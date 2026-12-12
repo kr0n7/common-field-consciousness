@@ -1,0 +1,81 @@
+{
+ "independent_noise (neg. control)": {
+  "psi_mean": -2.986148973978153e-05,
+  "ci95": [
+   -6.177193881446406e-05,
+   2.048959334901013e-06
+  ],
+  "raw_mean": -0.0004822378633523441,
+  "macro_mean": 0.549534,
+  "positive": false,
+  "nonpositive": true
+ },
+ "parity (pos. control)": {
+  "psi_mean": 0.5305473657450738,
+  "ci95": [
+   0.5292953232321703,
+   0.5317994082579772
+  ],
+  "raw_mean": 0.5300932208631092,
+  "macro_mean": 0.4989815,
+  "positive": true,
+  "nonpositive": false
+ },
+ "ising_T1.5": {
+  "psi_mean": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "raw_mean": 0.0,
+  "macro_mean": 0.5,
+  "positive": false,
+  "nonpositive": true
+ },
+ "ising_Tc2.269": {
+  "psi_mean": -30.572282442584463,
+  "ci95": [
+   -30.71381388967327,
+   -30.430750995495657
+  ],
+  "raw_mean": -30.572727365086802,
+  "macro_mean": 0.500225,
+  "positive": false,
+  "nonpositive": true
+ },
+ "ising_T3.5": {
+  "psi_mean": -1.7423160057490912,
+  "ci95": [
+   -1.7554441271787118,
+   -1.7291878843194706
+  ],
+  "raw_mean": -1.7427676558674463,
+  "macro_mean": 0.518664,
+  "positive": false,
+  "nonpositive": true
+ },
+ "majority_modular": {
+  "psi_mean": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "raw_mean": 0.0,
+  "macro_mean": 0.5,
+  "positive": false,
+  "nonpositive": true
+ },
+ "majority_random_regular": {
+  "psi_mean": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "raw_mean": 0.0,
+  "macro_mean": 0.3,
+  "positive": false,
+  "nonpositive": true
+ },
+ "validation_ok": true,
+ "ising_positive_below_or_at_Tc": false
+}
