@@ -27,3 +27,5 @@ At this layer and strength the injection does not produce detection beyond a glo
 Files: [trials.jsonl](trials.jsonl) (one line per trial), [summary.json](summary.json), [pilot.jsonl](pilot.jsonl).
 
 Amendment 2 (α sweep, layer-wise probe, H2 with OLMo by stage): [enmienda2/README.md](enmienda2/README.md).
+
+Amendment 3 (SFT vs DPO at equal α): [enmienda3/README.md](enmienda3/README.md).
