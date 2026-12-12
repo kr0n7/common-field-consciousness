@@ -40,4 +40,4 @@ Same procedure as amendment 1 with a per-model pilot (fixed rule). SFT and final
 [h2_summary.json](h2_summary.json) · per-stage `olmo_*/` (pilot, trials, summary)
 
 ## Reading
-Gemma3-27B at 3 bits: no bias-corrected detection at any α in 4-8; the concept is present in mid-late layers and erased before output. OLMo-3.1-32B at 2 bits: a weak, concept-specific detection signal appears after DPO and is absent after SFT, as Macar, Lindsey et al. (2026) report, but with zero identification and an α confound. Next useful step: SFT and DPO at the same α (exploratory) and a 4-bit run on a machine with ≥ 24 GB of RAM.
+Gemma3-27B at 3 bits: no bias-corrected detection at any α in 4-8; the concept is present in mid-late layers and erased before output. OLMo-3.1-32B at 2 bits: a weak, concept-specific detection signal appears after DPO and is absent after SFT, as Macar, Lindsey et al. (2026) report, but with zero identification and an α confound. Amendment 3 removed the α confound: DPO > SFT holds at equal α, but SFT at α = 4 also beats noise, so DPO amplifies rather than creates the signal ([enmienda3](../enmienda3/README.md)).

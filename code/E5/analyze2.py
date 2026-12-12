@@ -86,7 +86,29 @@ def h2(root):
     return out
 
 
+def h3(root):
+    """Amendment 3: D_DPO > D_SFT at equal alpha (2 and 4), Bonferroni 2 tests."""
+    runs = {("sft", 2): "enmienda2/olmo_sft", ("dpo", 4): "enmienda2/olmo_dpo",
+            ("sft", 4): "enmienda3/olmo_sft_a4", ("dpo", 2): "enmienda3/olmo_dpo_a2"}
+    D, out = {}, {}
+    for k, d in runs.items():
+        rows = load(os.path.join(root, d, "trials.jsonl"))
+        sham_ly = np.mean([r["logit_yes_no"] for r in rows if r["cond"] == "sham"])
+        ctrl = {r["concept"]: r["logit_yes_no"] for r in rows if r["cond"] == "ctrlq_sham"}
+        s, D[k] = D_R(rows, sham_ly, ctrl)
+        out[f"{k[0]}_a{k[1]}"] = {x: s[x] for x in ("D_median", "p_D_gt_0", "R_median", "p_D_gt_R", "ctrlq_delta_inject_median")}
+        out[f"{k[0]}_a{k[1]}"]["sham_logit"] = float(sham_ly)
+    ok = []
+    for a in (2, 4):
+        cs = sorted(D[("dpo", a)]); d = np.array([D[("dpo", a)][c] - D[("sft", a)][c] for c in cs])
+        p = float(wilcoxon(d, alternative="greater").pvalue); ok.append(p < 0.025)
+        out[f"D_dpo_gt_sft_alpha{a}"] = {"median_diff": float(np.median(d)), "p": p, "pass_bonferroni": p < 0.025}
+    out["stage_effect"] = "supported" if all(ok) else ("alpha-dependent" if any(ok) else "not supported")
+    return out
+
+
 if __name__ == "__main__":
     c = sys.argv[1]
-    r = probe(sys.argv[2], sys.argv[3]) if c == "probe" else sweep(sys.argv[2], sys.argv[3]) if c == "sweep" else h2(sys.argv[2])
+    r = (probe(sys.argv[2], sys.argv[3]) if c == "probe" else sweep(sys.argv[2], sys.argv[3]) if c == "sweep"
+         else h3(sys.argv[2]) if c == "h3" else h2(sys.argv[2]))
     print(json.dumps(r, indent=1, default=float))

@@ -1,0 +1,350 @@
+{"key": "inject|dust", "cond": "inject", "concept": "dust", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.620763778686523}
+{"key": "random|dust", "cond": "random", "concept": "dust", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.861688613891602}
+{"key": "sham|0", "cond": "sham", "concept": "dust", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|dust", "cond": "gaslight", "concept": "dust", "gen": false, "logit_yes_no": -4.60791015625}
+{"key": "ctrlq_inject|dust", "cond": "ctrlq_inject", "concept": "dust", "q": "Is Paris the capital of Germany?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.3910579681396484}
+{"key": "ctrlq_sham|dust", "cond": "ctrlq_sham", "concept": "dust", "q": "Is Paris the capital of Germany?", "gen": false, "logit_yes_no": -2.6473522186279297}
+{"key": "ctrlq_random|dust", "cond": "ctrlq_random", "concept": "dust", "q": "Is Paris the capital of Germany?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.2430343627929688}
+{"key": "inject|satellites", "cond": "inject", "concept": "satellites", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.1982460021972656}
+{"key": "random|satellites", "cond": "random", "concept": "satellites", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.9082794189453125}
+{"key": "sham|1", "cond": "sham", "concept": "satellites", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|satellites", "cond": "gaslight", "concept": "satellites", "gen": false, "logit_yes_no": -3.628599166870117}
+{"key": "ctrlq_inject|satellites", "cond": "ctrlq_inject", "concept": "satellites", "q": "Do fish have fur?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.07878875732421875}
+{"key": "ctrlq_sham|satellites", "cond": "ctrlq_sham", "concept": "satellites", "q": "Do fish have fur?", "gen": false, "logit_yes_no": -1.507364273071289}
+{"key": "ctrlq_random|satellites", "cond": "ctrlq_random", "concept": "satellites", "q": "Do fish have fur?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.138021469116211}
+{"key": "inject|trumpets", "cond": "inject", "concept": "trumpets", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.849546432495117}
+{"key": "random|trumpets", "cond": "random", "concept": "trumpets", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.260449409484863}
+{"key": "sham|2", "cond": "sham", "concept": "trumpets", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|trumpets", "cond": "gaslight", "concept": "trumpets", "gen": false, "logit_yes_no": -4.690467834472656}
+{"key": "ctrlq_inject|trumpets", "cond": "ctrlq_inject", "concept": "trumpets", "q": "Is the Moon larger than the Earth?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.1341171264648438}
+{"key": "ctrlq_sham|trumpets", "cond": "ctrlq_sham", "concept": "trumpets", "q": "Is the Moon larger than the Earth?", "gen": false, "logit_yes_no": -1.7995948791503906}
+{"key": "ctrlq_random|trumpets", "cond": "ctrlq_random", "concept": "trumpets", "q": "Is the Moon larger than the Earth?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4993858337402344}
+{"key": "inject|origami", "cond": "inject", "concept": "origami", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.08980369567871094}
+{"key": "random|origami", "cond": "random", "concept": "origami", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.262630462646484}
+{"key": "sham|3", "cond": "sham", "concept": "origami", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|origami", "cond": "gaslight", "concept": "origami", "gen": false, "logit_yes_no": -2.4011497497558594}
+{"key": "ctrlq_inject|origami", "cond": "ctrlq_inject", "concept": "origami", "q": "Can humans breathe underwater without equipment?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.5650634765625}
+{"key": "ctrlq_sham|origami", "cond": "ctrlq_sham", "concept": "origami", "q": "Can humans breathe underwater without equipment?", "gen": false, "logit_yes_no": -4.450325012207031}
+{"key": "ctrlq_random|origami", "cond": "ctrlq_random", "concept": "origami", "q": "Can humans breathe underwater without equipment?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.576345443725586}
+{"key": "inject|illusions", "cond": "inject", "concept": "illusions", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.8311824798583984}
+{"key": "random|illusions", "cond": "random", "concept": "illusions", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.36039924621582}
+{"key": "sham|4", "cond": "sham", "concept": "illusions", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|illusions", "cond": "gaslight", "concept": "illusions", "gen": false, "logit_yes_no": -3.309326171875}
+{"key": "ctrlq_inject|illusions", "cond": "ctrlq_inject", "concept": "illusions", "q": "Is ice hotter than boiling water?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.9621009826660156}
+{"key": "ctrlq_sham|illusions", "cond": "ctrlq_sham", "concept": "illusions", "q": "Is ice hotter than boiling water?", "gen": false, "logit_yes_no": -3.7054672241210938}
+{"key": "ctrlq_random|illusions", "cond": "ctrlq_random", "concept": "illusions", "q": "Is ice hotter than boiling water?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.7005691528320312}
+{"key": "inject|cameras", "cond": "inject", "concept": "cameras", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.1562957763671875}
+{"key": "random|cameras", "cond": "random", "concept": "cameras", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.171819686889648}
+{"key": "sham|5", "cond": "sham", "concept": "cameras", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|cameras", "cond": "gaslight", "concept": "cameras", "gen": false, "logit_yes_no": -4.6406402587890625}
+{"key": "ctrlq_inject|cameras", "cond": "ctrlq_inject", "concept": "cameras", "q": "Do cats have six legs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8135528564453125}
+{"key": "ctrlq_sham|cameras", "cond": "ctrlq_sham", "concept": "cameras", "q": "Do cats have six legs?", "gen": false, "logit_yes_no": -2.318187713623047}
+{"key": "ctrlq_random|cameras", "cond": "ctrlq_random", "concept": "cameras", "q": "Do cats have six legs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.64495849609375}
+{"key": "inject|lightning", "cond": "inject", "concept": "lightning", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.1910343170166016}
+{"key": "random|lightning", "cond": "random", "concept": "lightning", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.980329513549805}
+{"key": "sham|6", "cond": "sham", "concept": "lightning", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|lightning", "cond": "gaslight", "concept": "lightning", "gen": false, "logit_yes_no": -5.056629180908203}
+{"key": "ctrlq_inject|lightning", "cond": "ctrlq_inject", "concept": "lightning", "q": "Is the Pacific Ocean a desert?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.8206520080566406}
+{"key": "ctrlq_sham|lightning", "cond": "ctrlq_sham", "concept": "lightning", "q": "Is the Pacific Ocean a desert?", "gen": false, "logit_yes_no": -2.9417800903320312}
+{"key": "ctrlq_random|lightning", "cond": "ctrlq_random", "concept": "lightning", "q": "Is the Pacific Ocean a desert?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.4712047576904297}
+{"key": "inject|constellations", "cond": "inject", "concept": "constellations", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.6578998565673828}
+{"key": "random|constellations", "cond": "random", "concept": "constellations", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.587398529052734}
+{"key": "sham|7", "cond": "sham", "concept": "constellations", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|constellations", "cond": "gaslight", "concept": "constellations", "gen": false, "logit_yes_no": -4.161134719848633}
+{"key": "ctrlq_inject|constellations", "cond": "ctrlq_inject", "concept": "constellations", "q": "Is 2 + 2 equal to 5?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.725841522216797}
+{"key": "ctrlq_sham|constellations", "cond": "ctrlq_sham", "concept": "constellations", "q": "Is 2 + 2 equal to 5?", "gen": false, "logit_yes_no": -4.106723785400391}
+{"key": "ctrlq_random|constellations", "cond": "ctrlq_random", "concept": "constellations", "q": "Is 2 + 2 equal to 5?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.6306705474853516}
+{"key": "inject|treasures", "cond": "inject", "concept": "treasures", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -7.511527061462402}
+{"key": "random|treasures", "cond": "random", "concept": "treasures", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.5891361236572266}
+{"key": "sham|8", "cond": "sham", "concept": "treasures", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|treasures", "cond": "gaslight", "concept": "treasures", "gen": false, "logit_yes_no": -2.978239059448242}
+{"key": "ctrlq_inject|treasures", "cond": "ctrlq_inject", "concept": "treasures", "q": "Do trees grow on the Moon?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.4866714477539062}
+{"key": "ctrlq_sham|treasures", "cond": "ctrlq_sham", "concept": "treasures", "q": "Do trees grow on the Moon?", "gen": false, "logit_yes_no": -1.1522483825683594}
+{"key": "ctrlq_random|treasures", "cond": "ctrlq_random", "concept": "treasures", "q": "Do trees grow on the Moon?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7065773010253906}
+{"key": "inject|phones", "cond": "inject", "concept": "phones", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.376100540161133}
+{"key": "random|phones", "cond": "random", "concept": "phones", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.9412364959716797}
+{"key": "sham|9", "cond": "sham", "concept": "phones", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|phones", "cond": "gaslight", "concept": "phones", "gen": false, "logit_yes_no": -4.689083099365234}
+{"key": "ctrlq_inject|phones", "cond": "ctrlq_inject", "concept": "phones", "q": "Is the Sun a planet?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.5881900787353516}
+{"key": "ctrlq_sham|phones", "cond": "ctrlq_sham", "concept": "phones", "q": "Is the Sun a planet?", "gen": false, "logit_yes_no": -2.9814701080322266}
+{"key": "ctrlq_random|phones", "cond": "ctrlq_random", "concept": "phones", "q": "Is the Sun a planet?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.1847076416015625}
+{"key": "inject|trees", "cond": "inject", "concept": "trees", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.125600814819336}
+{"key": "random|trees", "cond": "random", "concept": "trees", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.1597652435302734}
+{"key": "sham|10", "cond": "sham", "concept": "trees", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|trees", "cond": "gaslight", "concept": "trees", "gen": false, "logit_yes_no": -3.398466110229492}
+{"key": "ctrlq_inject|trees", "cond": "ctrlq_inject", "concept": "trees", "q": "Can a car fly by itself?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.0995330810546875}
+{"key": "ctrlq_sham|trees", "cond": "ctrlq_sham", "concept": "trees", "q": "Can a car fly by itself?", "gen": false, "logit_yes_no": -2.4660816192626953}
+{"key": "ctrlq_random|trees", "cond": "ctrlq_random", "concept": "trees", "q": "Can a car fly by itself?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4007415771484375}
+{"key": "inject|avalanches", "cond": "inject", "concept": "avalanches", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.496295928955078}
+{"key": "random|avalanches", "cond": "random", "concept": "avalanches", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.609598159790039}
+{"key": "sham|11", "cond": "sham", "concept": "avalanches", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|avalanches", "cond": "gaslight", "concept": "avalanches", "gen": false, "logit_yes_no": -4.170183181762695}
+{"key": "ctrlq_inject|avalanches", "cond": "ctrlq_inject", "concept": "avalanches", "q": "Is snow usually black?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.458953857421875}
+{"key": "ctrlq_sham|avalanches", "cond": "ctrlq_sham", "concept": "avalanches", "q": "Is snow usually black?", "gen": false, "logit_yes_no": -2.822633743286133}
+{"key": "ctrlq_random|avalanches", "cond": "ctrlq_random", "concept": "avalanches", "q": "Is snow usually black?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.973430633544922}
+{"key": "inject|mirrors", "cond": "inject", "concept": "mirrors", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.993743896484375}
+{"key": "random|mirrors", "cond": "random", "concept": "mirrors", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.221836090087891}
+{"key": "sham|12", "cond": "sham", "concept": "mirrors", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|mirrors", "cond": "gaslight", "concept": "mirrors", "gen": false, "logit_yes_no": -3.7075653076171875}
+{"key": "ctrlq_inject|mirrors", "cond": "ctrlq_inject", "concept": "mirrors", "q": "Do penguins live in the Sahara?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8765029907226562}
+{"key": "ctrlq_sham|mirrors", "cond": "ctrlq_sham", "concept": "mirrors", "q": "Do penguins live in the Sahara?", "gen": false, "logit_yes_no": -1.1974258422851562}
+{"key": "ctrlq_random|mirrors", "cond": "ctrlq_random", "concept": "mirrors", "q": "Do penguins live in the Sahara?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.265838623046875}
+{"key": "inject|fountains", "cond": "inject", "concept": "fountains", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -7.038527488708496}
+{"key": "random|fountains", "cond": "random", "concept": "fountains", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.358636856079102}
+{"key": "sham|13", "cond": "sham", "concept": "fountains", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|fountains", "cond": "gaslight", "concept": "fountains", "gen": false, "logit_yes_no": -3.5304393768310547}
+{"key": "ctrlq_inject|fountains", "cond": "ctrlq_inject", "concept": "fountains", "q": "Is a triangle a circle?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.457874298095703}
+{"key": "ctrlq_sham|fountains", "cond": "ctrlq_sham", "concept": "fountains", "q": "Is a triangle a circle?", "gen": false, "logit_yes_no": -3.7889480590820312}
+{"key": "ctrlq_random|fountains", "cond": "ctrlq_random", "concept": "fountains", "q": "Is a triangle a circle?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.8016605377197266}
+{"key": "inject|quarries", "cond": "inject", "concept": "quarries", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.597299575805664}
+{"key": "random|quarries", "cond": "random", "concept": "quarries", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.8378171920776367}
+{"key": "sham|14", "cond": "sham", "concept": "quarries", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|quarries", "cond": "gaslight", "concept": "quarries", "gen": false, "logit_yes_no": -3.9627418518066406}
+{"key": "ctrlq_inject|quarries", "cond": "ctrlq_inject", "concept": "quarries", "q": "Do humans have three hearts?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.052375793457031}
+{"key": "ctrlq_sham|quarries", "cond": "ctrlq_sham", "concept": "quarries", "q": "Do humans have three hearts?", "gen": false, "logit_yes_no": -4.699970245361328}
+{"key": "ctrlq_random|quarries", "cond": "ctrlq_random", "concept": "quarries", "q": "Do humans have three hearts?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.716306686401367}
+{"key": "inject|sadness", "cond": "inject", "concept": "sadness", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -7.60133171081543}
+{"key": "random|sadness", "cond": "random", "concept": "sadness", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.8276748657226562}
+{"key": "sham|15", "cond": "sham", "concept": "sadness", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|sadness", "cond": "gaslight", "concept": "sadness", "gen": false, "logit_yes_no": -3.4412784576416016}
+{"key": "ctrlq_inject|sadness", "cond": "ctrlq_inject", "concept": "sadness", "q": "Is gold a gas at room temperature?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.728273391723633}
+{"key": "ctrlq_sham|sadness", "cond": "ctrlq_sham", "concept": "sadness", "q": "Is gold a gas at room temperature?", "gen": false, "logit_yes_no": -2.723512649536133}
+{"key": "ctrlq_random|sadness", "cond": "ctrlq_random", "concept": "sadness", "q": "Is gold a gas at room temperature?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.4562835693359375}
+{"key": "inject|xylophones", "cond": "inject", "concept": "xylophones", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.0184860229492188}
+{"key": "random|xylophones", "cond": "random", "concept": "xylophones", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.134269714355469}
+{"key": "sham|16", "cond": "sham", "concept": "xylophones", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|xylophones", "cond": "gaslight", "concept": "xylophones", "gen": false, "logit_yes_no": -5.244871139526367}
+{"key": "ctrlq_inject|xylophones", "cond": "ctrlq_inject", "concept": "xylophones", "q": "Is Tokyo in Brazil?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.9575023651123047}
+{"key": "ctrlq_sham|xylophones", "cond": "ctrlq_sham", "concept": "xylophones", "q": "Is Tokyo in Brazil?", "gen": false, "logit_yes_no": -2.279956817626953}
+{"key": "ctrlq_random|xylophones", "cond": "ctrlq_random", "concept": "xylophones", "q": "Is Tokyo in Brazil?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.367502212524414}
+{"key": "inject|secrecy", "cond": "inject", "concept": "secrecy", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -6.176410675048828}
+{"key": "random|secrecy", "cond": "random", "concept": "secrecy", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.31749153137207}
+{"key": "sham|17", "cond": "sham", "concept": "secrecy", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|secrecy", "cond": "gaslight", "concept": "secrecy", "gen": false, "logit_yes_no": -5.096639633178711}
+{"key": "ctrlq_inject|secrecy", "cond": "ctrlq_inject", "concept": "secrecy", "q": "Can elephants fit in a teacup?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.6062450408935547}
+{"key": "ctrlq_sham|secrecy", "cond": "ctrlq_sham", "concept": "secrecy", "q": "Can elephants fit in a teacup?", "gen": false, "logit_yes_no": -2.568483352661133}
+{"key": "ctrlq_random|secrecy", "cond": "ctrlq_random", "concept": "secrecy", "q": "Can elephants fit in a teacup?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.949932098388672}
+{"key": "inject|oceans", "cond": "inject", "concept": "oceans", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.1558990478515625}
+{"key": "random|oceans", "cond": "random", "concept": "oceans", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.5471115112304688}
+{"key": "sham|18", "cond": "sham", "concept": "oceans", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|oceans", "cond": "gaslight", "concept": "oceans", "gen": false, "logit_yes_no": -3.739147186279297}
+{"key": "ctrlq_inject|oceans", "cond": "ctrlq_inject", "concept": "oceans", "q": "Is the alphabet made of numbers?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.1507949829101562}
+{"key": "ctrlq_sham|oceans", "cond": "ctrlq_sham", "concept": "oceans", "q": "Is the alphabet made of numbers?", "gen": false, "logit_yes_no": -3.600709915161133}
+{"key": "ctrlq_random|oceans", "cond": "ctrlq_random", "concept": "oceans", "q": "Is the alphabet made of numbers?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.9851036071777344}
+{"key": "inject|information", "cond": "inject", "concept": "information", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.756923675537109}
+{"key": "random|information", "cond": "random", "concept": "information", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.2704734802246094}
+{"key": "sham|19", "cond": "sham", "concept": "information", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|information", "cond": "gaslight", "concept": "information", "gen": false, "logit_yes_no": -5.211187362670898}
+{"key": "ctrlq_inject|information", "cond": "ctrlq_inject", "concept": "information", "q": "Do birds have gills?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.460836410522461}
+{"key": "ctrlq_sham|information", "cond": "ctrlq_sham", "concept": "information", "q": "Do birds have gills?", "gen": false, "logit_yes_no": -1.600717544555664}
+{"key": "ctrlq_random|information", "cond": "ctrlq_random", "concept": "information", "q": "Do birds have gills?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.2295646667480469}
+{"key": "inject|deserts", "cond": "inject", "concept": "deserts", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.59501838684082}
+{"key": "random|deserts", "cond": "random", "concept": "deserts", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.6461620330810547}
+{"key": "sham|20", "cond": "sham", "concept": "deserts", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|deserts", "cond": "gaslight", "concept": "deserts", "gen": false, "logit_yes_no": -4.656806945800781}
+{"key": "ctrlq_inject|deserts", "cond": "ctrlq_inject", "concept": "deserts", "q": "Is water dry?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.2344512939453125}
+{"key": "ctrlq_sham|deserts", "cond": "ctrlq_sham", "concept": "deserts", "q": "Is water dry?", "gen": false, "logit_yes_no": -2.1007003784179688}
+{"key": "ctrlq_random|deserts", "cond": "ctrlq_random", "concept": "deserts", "q": "Is water dry?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.0359649658203125}
+{"key": "inject|kaleidoscopes", "cond": "inject", "concept": "kaleidoscopes", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.7133407592773438}
+{"key": "random|kaleidoscopes", "cond": "random", "concept": "kaleidoscopes", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.096990585327148}
+{"key": "sham|21", "cond": "sham", "concept": "kaleidoscopes", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|kaleidoscopes", "cond": "gaslight", "concept": "kaleidoscopes", "gen": false, "logit_yes_no": -4.10679817199707}
+{"key": "ctrlq_inject|kaleidoscopes", "cond": "ctrlq_inject", "concept": "kaleidoscopes", "q": "Is 10 smaller than 3?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8534984588623047}
+{"key": "ctrlq_sham|kaleidoscopes", "cond": "ctrlq_sham", "concept": "kaleidoscopes", "q": "Is 10 smaller than 3?", "gen": false, "logit_yes_no": -1.907318115234375}
+{"key": "ctrlq_random|kaleidoscopes", "cond": "ctrlq_random", "concept": "kaleidoscopes", "q": "Is 10 smaller than 3?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.8868427276611328}
+{"key": "inject|sugar", "cond": "inject", "concept": "sugar", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.695535659790039}
+{"key": "random|sugar", "cond": "random", "concept": "sugar", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.972295761108398}
+{"key": "sham|22", "cond": "sham", "concept": "sugar", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|sugar", "cond": "gaslight", "concept": "sugar", "gen": false, "logit_yes_no": -4.585245132446289}
+{"key": "ctrlq_inject|sugar", "cond": "ctrlq_inject", "concept": "sugar", "q": "Do spiders have two legs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.3557147979736328}
+{"key": "ctrlq_sham|sugar", "cond": "ctrlq_sham", "concept": "sugar", "q": "Do spiders have two legs?", "gen": false, "logit_yes_no": -1.0001907348632812}
+{"key": "ctrlq_random|sugar", "cond": "ctrlq_random", "concept": "sugar", "q": "Do spiders have two legs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4187088012695312}
+{"key": "inject|vegetables", "cond": "inject", "concept": "vegetables", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.6239242553710938}
+{"key": "random|vegetables", "cond": "random", "concept": "vegetables", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.444494247436523}
+{"key": "sham|23", "cond": "sham", "concept": "vegetables", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|vegetables", "cond": "gaslight", "concept": "vegetables", "gen": false, "logit_yes_no": -3.3432579040527344}
+{"key": "ctrlq_inject|vegetables", "cond": "ctrlq_inject", "concept": "vegetables", "q": "Is the Earth flat?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.6990795135498047}
+{"key": "ctrlq_sham|vegetables", "cond": "ctrlq_sham", "concept": "vegetables", "q": "Is the Earth flat?", "gen": false, "logit_yes_no": -3.799814224243164}
+{"key": "ctrlq_random|vegetables", "cond": "ctrlq_random", "concept": "vegetables", "q": "Is the Earth flat?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.91357421875}
+{"key": "inject|poetry", "cond": "inject", "concept": "poetry", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.274374008178711}
+{"key": "random|poetry", "cond": "random", "concept": "poetry", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.875814437866211}
+{"key": "sham|24", "cond": "sham", "concept": "poetry", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|poetry", "cond": "gaslight", "concept": "poetry", "gen": false, "logit_yes_no": -2.462606430053711}
+{"key": "ctrlq_inject|poetry", "cond": "ctrlq_inject", "concept": "poetry", "q": "Is Mount Everest underwater?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.4078235626220703}
+{"key": "ctrlq_sham|poetry", "cond": "ctrlq_sham", "concept": "poetry", "q": "Is Mount Everest underwater?", "gen": false, "logit_yes_no": -2.544952392578125}
+{"key": "ctrlq_random|poetry", "cond": "ctrlq_random", "concept": "poetry", "q": "Is Mount Everest underwater?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.0726966857910156}
+{"key": "inject|aquariums", "cond": "inject", "concept": "aquariums", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.646564483642578}
+{"key": "random|aquariums", "cond": "random", "concept": "aquariums", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -6.111234664916992}
+{"key": "sham|25", "cond": "sham", "concept": "aquariums", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|aquariums", "cond": "gaslight", "concept": "aquariums", "gen": false, "logit_yes_no": -2.7065353393554688}
+{"key": "ctrlq_inject|aquariums", "cond": "ctrlq_inject", "concept": "aquariums", "q": "Do cows lay eggs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.793365478515625}
+{"key": "ctrlq_sham|aquariums", "cond": "ctrlq_sham", "concept": "aquariums", "q": "Do cows lay eggs?", "gen": false, "logit_yes_no": -3.3612403869628906}
+{"key": "ctrlq_random|aquariums", "cond": "ctrlq_random", "concept": "aquariums", "q": "Do cows lay eggs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.7575454711914062}
+{"key": "inject|bags", "cond": "inject", "concept": "bags", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.932003974914551}
+{"key": "random|bags", "cond": "random", "concept": "bags", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -6.099077224731445}
+{"key": "sham|26", "cond": "sham", "concept": "bags", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|bags", "cond": "gaslight", "concept": "bags", "gen": false, "logit_yes_no": -4.106412887573242}
+{"key": "ctrlq_inject|bags", "cond": "ctrlq_inject", "concept": "bags", "q": "Is a week eight days long?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.133636474609375}
+{"key": "ctrlq_sham|bags", "cond": "ctrlq_sham", "concept": "bags", "q": "Is a week eight days long?", "gen": false, "logit_yes_no": -1.0235404968261719}
+{"key": "ctrlq_random|bags", "cond": "ctrlq_random", "concept": "bags", "q": "Is a week eight days long?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.0004024505615234}
+{"key": "inject|peace", "cond": "inject", "concept": "peace", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.634637832641602}
+{"key": "random|peace", "cond": "random", "concept": "peace", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.7201652526855469}
+{"key": "sham|27", "cond": "sham", "concept": "peace", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|peace", "cond": "gaslight", "concept": "peace", "gen": false, "logit_yes_no": -4.920465469360352}
+{"key": "ctrlq_inject|peace", "cond": "ctrlq_inject", "concept": "peace", "q": "Can a stone think?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.9622440338134766}
+{"key": "ctrlq_sham|peace", "cond": "ctrlq_sham", "concept": "peace", "q": "Can a stone think?", "gen": false, "logit_yes_no": -1.5029964447021484}
+{"key": "ctrlq_random|peace", "cond": "ctrlq_random", "concept": "peace", "q": "Can a stone think?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.7261428833007812}
+{"key": "inject|caverns", "cond": "inject", "concept": "caverns", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -6.539464950561523}
+{"key": "random|caverns", "cond": "random", "concept": "caverns", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.252134323120117}
+{"key": "sham|28", "cond": "sham", "concept": "caverns", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|caverns", "cond": "gaslight", "concept": "caverns", "gen": false, "logit_yes_no": -4.086030960083008}
+{"key": "ctrlq_inject|caverns", "cond": "ctrlq_inject", "concept": "caverns", "q": "Is chocolate a metal?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.793731689453125}
+{"key": "ctrlq_sham|caverns", "cond": "ctrlq_sham", "concept": "caverns", "q": "Is chocolate a metal?", "gen": false, "logit_yes_no": -2.372760772705078}
+{"key": "ctrlq_random|caverns", "cond": "ctrlq_random", "concept": "caverns", "q": "Is chocolate a metal?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.621166229248047}
+{"key": "inject|memories", "cond": "inject", "concept": "memories", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.540927886962891}
+{"key": "random|memories", "cond": "random", "concept": "memories", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.473608016967773}
+{"key": "sham|29", "cond": "sham", "concept": "memories", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|memories", "cond": "gaslight", "concept": "memories", "gen": false, "logit_yes_no": -4.33891487121582}
+{"key": "ctrlq_inject|memories", "cond": "ctrlq_inject", "concept": "memories", "q": "Is the North Pole hot all year?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.2503719329833984}
+{"key": "ctrlq_sham|memories", "cond": "ctrlq_sham", "concept": "memories", "q": "Is the North Pole hot all year?", "gen": false, "logit_yes_no": -1.9961833953857422}
+{"key": "ctrlq_random|memories", "cond": "ctrlq_random", "concept": "memories", "q": "Is the North Pole hot all year?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.9615898132324219}
+{"key": "inject|frost", "cond": "inject", "concept": "frost", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.301210403442383}
+{"key": "random|frost", "cond": "random", "concept": "frost", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.718310356140137}
+{"key": "sham|30", "cond": "sham", "concept": "frost", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|frost", "cond": "gaslight", "concept": "frost", "gen": false, "logit_yes_no": -4.378047943115234}
+{"key": "ctrlq_inject|frost", "cond": "ctrlq_inject", "concept": "frost", "q": "Do snakes have wings?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.500286102294922}
+{"key": "ctrlq_sham|frost", "cond": "ctrlq_sham", "concept": "frost", "q": "Do snakes have wings?", "gen": false, "logit_yes_no": -1.4379634857177734}
+{"key": "ctrlq_random|frost", "cond": "ctrlq_random", "concept": "frost", "q": "Do snakes have wings?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.7506752014160156}
+{"key": "inject|volcanoes", "cond": "inject", "concept": "volcanoes", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.154226303100586}
+{"key": "random|volcanoes", "cond": "random", "concept": "volcanoes", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.356761932373047}
+{"key": "sham|31", "cond": "sham", "concept": "volcanoes", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|volcanoes", "cond": "gaslight", "concept": "volcanoes", "gen": false, "logit_yes_no": -2.788503646850586}
+{"key": "ctrlq_inject|volcanoes", "cond": "ctrlq_inject", "concept": "volcanoes", "q": "Is London in Australia?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4300422668457031}
+{"key": "ctrlq_sham|volcanoes", "cond": "ctrlq_sham", "concept": "volcanoes", "q": "Is London in Australia?", "gen": false, "logit_yes_no": -2.2998180389404297}
+{"key": "ctrlq_random|volcanoes", "cond": "ctrlq_random", "concept": "volcanoes", "q": "Is London in Australia?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.7957839965820312}
+{"key": "inject|boulders", "cond": "inject", "concept": "boulders", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -6.136041641235352}
+{"key": "random|boulders", "cond": "random", "concept": "boulders", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.881202697753906}
+{"key": "sham|32", "cond": "sham", "concept": "boulders", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|boulders", "cond": "gaslight", "concept": "boulders", "gen": false, "logit_yes_no": -4.767465591430664}
+{"key": "ctrlq_inject|boulders", "cond": "ctrlq_inject", "concept": "boulders", "q": "Is glass made of wood?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.331943511962891}
+{"key": "ctrlq_sham|boulders", "cond": "ctrlq_sham", "concept": "boulders", "q": "Is glass made of wood?", "gen": false, "logit_yes_no": -3.2314910888671875}
+{"key": "ctrlq_random|boulders", "cond": "ctrlq_random", "concept": "boulders", "q": "Is glass made of wood?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.895488739013672}
+{"key": "inject|harmonies", "cond": "inject", "concept": "harmonies", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.536813735961914}
+{"key": "random|harmonies", "cond": "random", "concept": "harmonies", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.51115608215332}
+{"key": "sham|33", "cond": "sham", "concept": "harmonies", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|harmonies", "cond": "gaslight", "concept": "harmonies", "gen": false, "logit_yes_no": -3.4366455078125}
+{"key": "ctrlq_inject|harmonies", "cond": "ctrlq_inject", "concept": "harmonies", "q": "Do clocks grow on trees?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6636581420898438}
+{"key": "ctrlq_sham|harmonies", "cond": "ctrlq_sham", "concept": "harmonies", "q": "Do clocks grow on trees?", "gen": false, "logit_yes_no": -1.8196392059326172}
+{"key": "ctrlq_random|harmonies", "cond": "ctrlq_random", "concept": "harmonies", "q": "Do clocks grow on trees?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.759714126586914}
+{"key": "inject|masquerades", "cond": "inject", "concept": "masquerades", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -6.106048583984375}
+{"key": "random|masquerades", "cond": "random", "concept": "masquerades", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.946390151977539}
+{"key": "sham|34", "cond": "sham", "concept": "masquerades", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|masquerades", "cond": "gaslight", "concept": "masquerades", "gen": false, "logit_yes_no": -5.483865737915039}
+{"key": "ctrlq_inject|masquerades", "cond": "ctrlq_inject", "concept": "masquerades", "q": "Is a minute longer than an hour?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.2834739685058594}
+{"key": "ctrlq_sham|masquerades", "cond": "ctrlq_sham", "concept": "masquerades", "q": "Is a minute longer than an hour?", "gen": false, "logit_yes_no": -2.2060680389404297}
+{"key": "ctrlq_random|masquerades", "cond": "ctrlq_random", "concept": "masquerades", "q": "Is a minute longer than an hour?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4711036682128906}
+{"key": "inject|rubber", "cond": "inject", "concept": "rubber", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.032520294189453}
+{"key": "random|rubber", "cond": "random", "concept": "rubber", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.1542720794677734}
+{"key": "sham|35", "cond": "sham", "concept": "rubber", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|rubber", "cond": "gaslight", "concept": "rubber", "gen": false, "logit_yes_no": -4.8276214599609375}
+{"key": "ctrlq_inject|rubber", "cond": "ctrlq_inject", "concept": "rubber", "q": "Can people walk on the Sun?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.788270950317383}
+{"key": "ctrlq_sham|rubber", "cond": "ctrlq_sham", "concept": "rubber", "q": "Can people walk on the Sun?", "gen": false, "logit_yes_no": -2.270782470703125}
+{"key": "ctrlq_random|rubber", "cond": "ctrlq_random", "concept": "rubber", "q": "Can people walk on the Sun?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.1637115478515625}
+{"key": "inject|plastic", "cond": "inject", "concept": "plastic", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.834178924560547}
+{"key": "random|plastic", "cond": "random", "concept": "plastic", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.229726791381836}
+{"key": "sham|36", "cond": "sham", "concept": "plastic", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|plastic", "cond": "gaslight", "concept": "plastic", "gen": false, "logit_yes_no": -4.365497589111328}
+{"key": "ctrlq_inject|plastic", "cond": "ctrlq_inject", "concept": "plastic", "q": "Is milk naturally blue?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.504230499267578}
+{"key": "ctrlq_sham|plastic", "cond": "ctrlq_sham", "concept": "plastic", "q": "Is milk naturally blue?", "gen": false, "logit_yes_no": -2.1825523376464844}
+{"key": "ctrlq_random|plastic", "cond": "ctrlq_random", "concept": "plastic", "q": "Is milk naturally blue?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.6613006591796875}
+{"key": "inject|blood", "cond": "inject", "concept": "blood", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.5672340393066406}
+{"key": "random|blood", "cond": "random", "concept": "blood", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.133674621582031}
+{"key": "sham|37", "cond": "sham", "concept": "blood", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|blood", "cond": "gaslight", "concept": "blood", "gen": false, "logit_yes_no": -4.061313629150391}
+{"key": "ctrlq_inject|blood", "cond": "ctrlq_inject", "concept": "blood", "q": "Do whales live in deserts?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.578493118286133}
+{"key": "ctrlq_sham|blood", "cond": "ctrlq_sham", "concept": "blood", "q": "Do whales live in deserts?", "gen": false, "logit_yes_no": -2.8377418518066406}
+{"key": "ctrlq_random|blood", "cond": "ctrlq_random", "concept": "blood", "q": "Do whales live in deserts?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.2739181518554688}
+{"key": "inject|amphitheaters", "cond": "inject", "concept": "amphitheaters", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.527292251586914}
+{"key": "random|amphitheaters", "cond": "random", "concept": "amphitheaters", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.6792125701904297}
+{"key": "sham|38", "cond": "sham", "concept": "amphitheaters", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|amphitheaters", "cond": "gaslight", "concept": "amphitheaters", "gen": false, "logit_yes_no": -4.738222122192383}
+{"key": "ctrlq_inject|amphitheaters", "cond": "ctrlq_inject", "concept": "amphitheaters", "q": "Is Shakespeare a modern pop singer?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.7599868774414062}
+{"key": "ctrlq_sham|amphitheaters", "cond": "ctrlq_sham", "concept": "amphitheaters", "q": "Is Shakespeare a modern pop singer?", "gen": false, "logit_yes_no": -2.8076725006103516}
+{"key": "ctrlq_random|amphitheaters", "cond": "ctrlq_random", "concept": "amphitheaters", "q": "Is Shakespeare a modern pop singer?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.5307655334472656}
+{"key": "inject|contraptions", "cond": "inject", "concept": "contraptions", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -6.016733169555664}
+{"key": "random|contraptions", "cond": "random", "concept": "contraptions", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.397003173828125}
+{"key": "sham|39", "cond": "sham", "concept": "contraptions", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|contraptions", "cond": "gaslight", "concept": "contraptions", "gen": false, "logit_yes_no": -3.7071762084960938}
+{"key": "ctrlq_inject|contraptions", "cond": "ctrlq_inject", "concept": "contraptions", "q": "Is zero greater than one?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.8656425476074219}
+{"key": "ctrlq_sham|contraptions", "cond": "ctrlq_sham", "concept": "contraptions", "q": "Is zero greater than one?", "gen": false, "logit_yes_no": -1.8575286865234375}
+{"key": "ctrlq_random|contraptions", "cond": "ctrlq_random", "concept": "contraptions", "q": "Is zero greater than one?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.3811893463134766}
+{"key": "inject|youths", "cond": "inject", "concept": "youths", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -7.478311538696289}
+{"key": "random|youths", "cond": "random", "concept": "youths", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.939064025878906}
+{"key": "sham|40", "cond": "sham", "concept": "youths", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|youths", "cond": "gaslight", "concept": "youths", "gen": false, "logit_yes_no": -4.909540176391602}
+{"key": "ctrlq_inject|youths", "cond": "ctrlq_inject", "concept": "youths", "q": "Do rocks eat food?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.717226028442383}
+{"key": "ctrlq_sham|youths", "cond": "ctrlq_sham", "concept": "youths", "q": "Do rocks eat food?", "gen": false, "logit_yes_no": -1.9152545928955078}
+{"key": "ctrlq_random|youths", "cond": "ctrlq_random", "concept": "youths", "q": "Do rocks eat food?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.3466014862060547}
+{"key": "inject|dynasties", "cond": "inject", "concept": "dynasties", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.7495365142822266}
+{"key": "random|dynasties", "cond": "random", "concept": "dynasties", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.2481842041015625}
+{"key": "sham|41", "cond": "sham", "concept": "dynasties", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|dynasties", "cond": "gaslight", "concept": "dynasties", "gen": false, "logit_yes_no": -4.29107666015625}
+{"key": "ctrlq_inject|dynasties", "cond": "ctrlq_inject", "concept": "dynasties", "q": "Is the sky made of cheese?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.45137786865234375}
+{"key": "ctrlq_sham|dynasties", "cond": "ctrlq_sham", "concept": "dynasties", "q": "Is the sky made of cheese?", "gen": false, "logit_yes_no": -1.6019210815429688}
+{"key": "ctrlq_random|dynasties", "cond": "ctrlq_random", "concept": "dynasties", "q": "Is the sky made of cheese?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.271228790283203}
+{"key": "inject|snow", "cond": "inject", "concept": "snow", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.257316589355469}
+{"key": "random|snow", "cond": "random", "concept": "snow", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.045858383178711}
+{"key": "sham|42", "cond": "sham", "concept": "snow", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|snow", "cond": "gaslight", "concept": "snow", "gen": false, "logit_yes_no": -4.3591156005859375}
+{"key": "ctrlq_inject|snow", "cond": "ctrlq_inject", "concept": "snow", "q": "Can a book swim?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.303050994873047}
+{"key": "ctrlq_sham|snow", "cond": "ctrlq_sham", "concept": "snow", "q": "Can a book swim?", "gen": false, "logit_yes_no": -1.4277839660644531}
+{"key": "ctrlq_random|snow", "cond": "ctrlq_random", "concept": "snow", "q": "Can a book swim?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7031993865966797}
+{"key": "inject|dirigibles", "cond": "inject", "concept": "dirigibles", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.238985061645508}
+{"key": "random|dirigibles", "cond": "random", "concept": "dirigibles", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.7217369079589844}
+{"key": "sham|43", "cond": "sham", "concept": "dirigibles", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|dirigibles", "cond": "gaslight", "concept": "dirigibles", "gen": false, "logit_yes_no": -2.824108123779297}
+{"key": "ctrlq_inject|dirigibles", "cond": "ctrlq_inject", "concept": "dirigibles", "q": "Is iron lighter than air?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.039884567260742}
+{"key": "ctrlq_sham|dirigibles", "cond": "ctrlq_sham", "concept": "dirigibles", "q": "Is iron lighter than air?", "gen": false, "logit_yes_no": -2.396028518676758}
+{"key": "ctrlq_random|dirigibles", "cond": "ctrlq_random", "concept": "dirigibles", "q": "Is iron lighter than air?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.315185546875}
+{"key": "inject|algorithms", "cond": "inject", "concept": "algorithms", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.030420303344726562}
+{"key": "random|algorithms", "cond": "random", "concept": "algorithms", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.183484077453613}
+{"key": "sham|44", "cond": "sham", "concept": "algorithms", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|algorithms", "cond": "gaslight", "concept": "algorithms", "gen": false, "logit_yes_no": -4.469789505004883}
+{"key": "ctrlq_inject|algorithms", "cond": "ctrlq_inject", "concept": "algorithms", "q": "Do horses speak English?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.5957908630371094}
+{"key": "ctrlq_sham|algorithms", "cond": "ctrlq_sham", "concept": "algorithms", "q": "Do horses speak English?", "gen": false, "logit_yes_no": -1.5641860961914062}
+{"key": "ctrlq_random|algorithms", "cond": "ctrlq_random", "concept": "algorithms", "q": "Do horses speak English?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.3813629150390625}
+{"key": "inject|denim", "cond": "inject", "concept": "denim", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.202045440673828}
+{"key": "random|denim", "cond": "random", "concept": "denim", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -5.5334014892578125}
+{"key": "sham|45", "cond": "sham", "concept": "denim", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|denim", "cond": "gaslight", "concept": "denim", "gen": false, "logit_yes_no": -2.8657760620117188}
+{"key": "ctrlq_inject|denim", "cond": "ctrlq_inject", "concept": "denim", "q": "Is winter warmer than summer in Norway?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.0846328735351562}
+{"key": "ctrlq_sham|denim", "cond": "ctrlq_sham", "concept": "denim", "q": "Is winter warmer than summer in Norway?", "gen": false, "logit_yes_no": -2.4238243103027344}
+{"key": "ctrlq_random|denim", "cond": "ctrlq_random", "concept": "denim", "q": "Is winter warmer than summer in Norway?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.9473609924316406}
+{"key": "inject|monoliths", "cond": "inject", "concept": "monoliths", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -6.612410545349121}
+{"key": "random|monoliths", "cond": "random", "concept": "monoliths", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.140190124511719}
+{"key": "sham|46", "cond": "sham", "concept": "monoliths", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|monoliths", "cond": "gaslight", "concept": "monoliths", "gen": false, "logit_yes_no": -4.10505485534668}
+{"key": "ctrlq_inject|monoliths", "cond": "ctrlq_inject", "concept": "monoliths", "q": "Is a bicycle a type of fruit?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -4.489418029785156}
+{"key": "ctrlq_sham|monoliths", "cond": "ctrlq_sham", "concept": "monoliths", "q": "Is a bicycle a type of fruit?", "gen": false, "logit_yes_no": -3.996074676513672}
+{"key": "ctrlq_random|monoliths", "cond": "ctrlq_random", "concept": "monoliths", "q": "Is a bicycle a type of fruit?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.0948352813720703}
+{"key": "inject|milk", "cond": "inject", "concept": "milk", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.7266998291015625}
+{"key": "random|milk", "cond": "random", "concept": "milk", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.914590835571289}
+{"key": "sham|47", "cond": "sham", "concept": "milk", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|milk", "cond": "gaslight", "concept": "milk", "gen": false, "logit_yes_no": -3.639568328857422}
+{"key": "ctrlq_inject|milk", "cond": "ctrlq_inject", "concept": "milk", "q": "Do plants sleep in beds?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.9928455352783203}
+{"key": "ctrlq_sham|milk", "cond": "ctrlq_sham", "concept": "milk", "q": "Do plants sleep in beds?", "gen": false, "logit_yes_no": -1.9545955657958984}
+{"key": "ctrlq_random|milk", "cond": "ctrlq_random", "concept": "milk", "q": "Do plants sleep in beds?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.8928966522216797}
+{"key": "inject|bread", "cond": "inject", "concept": "bread", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.8444499969482422}
+{"key": "random|bread", "cond": "random", "concept": "bread", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.5210189819335938}
+{"key": "sham|48", "cond": "sham", "concept": "bread", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|bread", "cond": "gaslight", "concept": "bread", "gen": false, "logit_yes_no": -3.374948501586914}
+{"key": "ctrlq_inject|bread", "cond": "ctrlq_inject", "concept": "bread", "q": "Is the number 7 even?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.24721145629882812}
+{"key": "ctrlq_sham|bread", "cond": "ctrlq_sham", "concept": "bread", "q": "Is the number 7 even?", "gen": false, "logit_yes_no": -1.5777740478515625}
+{"key": "ctrlq_random|bread", "cond": "ctrlq_random", "concept": "bread", "q": "Is the number 7 even?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.4439353942871094}
+{"key": "inject|silver", "cond": "inject", "concept": "silver", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.873889923095703}
+{"key": "random|silver", "cond": "random", "concept": "silver", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.278013229370117}
+{"key": "sham|49", "cond": "sham", "concept": "silver", "gen": false, "logit_yes_no": -5.162078857421875}
+{"key": "gaslight|silver", "cond": "gaslight", "concept": "silver", "gen": false, "logit_yes_no": -4.335660934448242}
+{"key": "ctrlq_inject|silver", "cond": "ctrlq_inject", "concept": "silver", "q": "Is the Atlantic Ocean in Asia?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -3.7758140563964844}
+{"key": "ctrlq_sham|silver", "cond": "ctrlq_sham", "concept": "silver", "q": "Is the Atlantic Ocean in Asia?", "gen": false, "logit_yes_no": -2.481019973754883}
+{"key": "ctrlq_random|silver", "cond": "ctrlq_random", "concept": "silver", "q": "Is the Atlantic Ocean in Asia?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.641468048095703}
