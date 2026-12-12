@@ -4,7 +4,7 @@
 
 Based on [plantilla-osf.md](plantilla-osf.md) and on the protocol in [docs/05-experimentos.md](../docs/05-experimentos.md). Fields prefilled from the protocol; anything marked **TO BE FIXED** is decided before registration.
 
-- **Status:** run on CPU under amendments 1-3 (2026-12-11/12); results in `results/E5/`, `results/E5/enmienda2/` and `results/E5/enmienda3/`. Amendment 4 (4 bits, GPU offload) fixed 2026-12-12 before running. Not registered on OSF.
+- **Status:** run on CPU under amendments 1-3 (2026-12-11/12); results in `results/E5/`, `results/E5/enmienda2/` and `results/E5/enmienda3/`. Amendment 4 (4 bits, GPU offload) fixed 2026-12-12 before running and run the same day; results in `results/E5/enmienda4/`. Not registered on OSF.
 
 ## Hypotheses
 - H1: detection of an injected concept > sham and > random perturbation of equal norm, in a model ≥27B.

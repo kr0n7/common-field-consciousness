@@ -76,6 +76,12 @@ def starts_yes(text):
 
 class Model:
     def __init__(self, path, n_ctx=1024, threads=4, capture=False, ngl=0):
+        lib = os.environ.get("LLAMA_CPP_LIB_PATH")
+        if os.name == "nt" and lib:  # official llama.cpp Windows builds load backends (CUDA, CPU) as DLLs
+            g0 = ctypes.CDLL(os.path.join(lib, "ggml.dll"))
+            g0.ggml_backend_load_all_from_path.argtypes = [ctypes.c_char_p]
+            if g0.ggml_backend_dev_count() == 0:
+                g0.ggml_backend_load_all_from_path(lib.encode())
         L.llama_backend_init()
         mp = L.llama_model_default_params()
         mp.n_gpu_layers = ngl  # amendment 4: partial GPU offload (0 = CPU, as amendments 1-3)

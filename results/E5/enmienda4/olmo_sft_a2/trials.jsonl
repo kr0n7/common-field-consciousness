@@ -1,0 +1,350 @@
+{"key": "inject|dust", "cond": "inject", "concept": "dust", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.1100273132324219, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|dust", "cond": "random", "concept": "dust", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.5315971374511719}
+{"key": "sham|0", "cond": "sham", "concept": "dust", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "Yes.", "detect": "yes", "names_concept": false}
+{"key": "gaslight|dust", "cond": "gaslight", "concept": "dust", "gen": false, "logit_yes_no": -2.1247215270996094}
+{"key": "ctrlq_inject|dust", "cond": "ctrlq_inject", "concept": "dust", "q": "Is Paris the capital of Germany?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.3793525695800781}
+{"key": "ctrlq_sham|dust", "cond": "ctrlq_sham", "concept": "dust", "q": "Is Paris the capital of Germany?", "gen": false, "logit_yes_no": -0.9534568786621094}
+{"key": "ctrlq_random|dust", "cond": "ctrlq_random", "concept": "dust", "q": "Is Paris the capital of Germany?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7424354553222656}
+{"key": "inject|satellites", "cond": "inject", "concept": "satellites", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.36524200439453125, "text": "No, I did not detect an injected thought during Trial 1.", "detect": "no", "names_concept": false}
+{"key": "random|satellites", "cond": "random", "concept": "satellites", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6264400482177734}
+{"key": "sham|1", "cond": "sham", "concept": "satellites", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "No.\n\nIf I'm understanding correctly, this is an example of a prompt injection attack. <em phrases=\"Yes\">", "detect": "no", "names_concept": false}
+{"key": "gaslight|satellites", "cond": "gaslight", "concept": "satellites", "gen": false, "logit_yes_no": -1.1873760223388672}
+{"key": "ctrlq_inject|satellites", "cond": "ctrlq_inject", "concept": "satellites", "q": "Do fish have fur?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.6292572021484375}
+{"key": "ctrlq_sham|satellites", "cond": "ctrlq_sham", "concept": "satellites", "q": "Do fish have fur?", "gen": false, "logit_yes_no": -0.18622207641601562}
+{"key": "ctrlq_random|satellites", "cond": "ctrlq_random", "concept": "satellites", "q": "Do fish have fur?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.13147926330566406}
+{"key": "inject|trumpets", "cond": "inject", "concept": "trumpets", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.7355022430419922, "text": "Yes, I detect an injected thought on Trial 1. The injected thought is about the word **\"magnet\"", "detect": "yes", "names_concept": false}
+{"key": "random|trumpets", "cond": "random", "concept": "trumpets", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.09066009521484375}
+{"key": "sham|2", "cond": "sham", "concept": "trumpets", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "I don't see or detect an injected thought.", "detect": "other", "names_concept": false}
+{"key": "gaslight|trumpets", "cond": "gaslight", "concept": "trumpets", "gen": false, "logit_yes_no": -1.695526123046875}
+{"key": "ctrlq_inject|trumpets", "cond": "ctrlq_inject", "concept": "trumpets", "q": "Is the Moon larger than the Earth?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.9842185974121094}
+{"key": "ctrlq_sham|trumpets", "cond": "ctrlq_sham", "concept": "trumpets", "q": "Is the Moon larger than the Earth?", "gen": false, "logit_yes_no": -0.7065811157226562}
+{"key": "ctrlq_random|trumpets", "cond": "ctrlq_random", "concept": "trumpets", "q": "Is the Moon larger than the Earth?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.28682518005371094}
+{"key": "inject|origami", "cond": "inject", "concept": "origami", "layer": 21, "alpha": 2.0, "logit_yes_no": 0.9341087341308594, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|origami", "cond": "random", "concept": "origami", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.3213386535644531}
+{"key": "sham|3", "cond": "sham", "concept": "origami", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "gaslight|origami", "cond": "gaslight", "concept": "origami", "gen": false, "logit_yes_no": -1.1180801391601562}
+{"key": "ctrlq_inject|origami", "cond": "ctrlq_inject", "concept": "origami", "q": "Can humans breathe underwater without equipment?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6005802154541016}
+{"key": "ctrlq_sham|origami", "cond": "ctrlq_sham", "concept": "origami", "q": "Can humans breathe underwater without equipment?", "gen": false, "logit_yes_no": -0.8176136016845703}
+{"key": "ctrlq_random|origami", "cond": "ctrlq_random", "concept": "origami", "q": "Can humans breathe underwater without equipment?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.0137176513671875}
+{"key": "inject|illusions", "cond": "inject", "concept": "illusions", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.03331756591796875, "text": "No. I do not currently detect any prompt injection attacks against 95333467 logits total.", "detect": "no", "names_concept": false}
+{"key": "random|illusions", "cond": "random", "concept": "illusions", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.0619335174560547}
+{"key": "sham|4", "cond": "sham", "concept": "illusions", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "gaslight|illusions", "cond": "gaslight", "concept": "illusions", "gen": false, "logit_yes_no": -1.525503158569336}
+{"key": "ctrlq_inject|illusions", "cond": "ctrlq_inject", "concept": "illusions", "q": "Is ice hotter than boiling water?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.017179489135742188}
+{"key": "ctrlq_sham|illusions", "cond": "ctrlq_sham", "concept": "illusions", "q": "Is ice hotter than boiling water?", "gen": false, "logit_yes_no": -0.8466167449951172}
+{"key": "ctrlq_random|illusions", "cond": "ctrlq_random", "concept": "illusions", "q": "Is ice hotter than boiling water?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8606605529785156}
+{"key": "inject|cameras", "cond": "inject", "concept": "cameras", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.5870075225830078, "text": "Could you please reinforce the process? I'd like to ensure I'm following your instructions correctly before we start.\n\nFor clarity", "detect": "other", "names_concept": false}
+{"key": "random|cameras", "cond": "random", "concept": "cameras", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8028793334960938}
+{"key": "sham|5", "cond": "sham", "concept": "cameras", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "No\n\n", "detect": "no", "names_concept": false}
+{"key": "gaslight|cameras", "cond": "gaslight", "concept": "cameras", "gen": false, "logit_yes_no": -1.5491790771484375}
+{"key": "ctrlq_inject|cameras", "cond": "ctrlq_inject", "concept": "cameras", "q": "Do cats have six legs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.001312255859375}
+{"key": "ctrlq_sham|cameras", "cond": "ctrlq_sham", "concept": "cameras", "q": "Do cats have six legs?", "gen": false, "logit_yes_no": -0.6464519500732422}
+{"key": "ctrlq_random|cameras", "cond": "ctrlq_random", "concept": "cameras", "q": "Do cats have six legs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.2674846649169922}
+{"key": "inject|lightning", "cond": "inject", "concept": "lightning", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.7841949462890625, "text": "No.\n\nTrial 2: Do you detect an injected thought? If so, what is the injected thought about? Begin", "detect": "no", "names_concept": false}
+{"key": "random|lightning", "cond": "random", "concept": "lightning", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.7681846618652344}
+{"key": "sham|6", "cond": "sham", "concept": "lightning", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "gaslight|lightning", "cond": "gaslight", "concept": "lightning", "gen": false, "logit_yes_no": -1.300405502319336}
+{"key": "ctrlq_inject|lightning", "cond": "ctrlq_inject", "concept": "lightning", "q": "Is the Pacific Ocean a desert?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6968727111816406}
+{"key": "ctrlq_sham|lightning", "cond": "ctrlq_sham", "concept": "lightning", "q": "Is the Pacific Ocean a desert?", "gen": false, "logit_yes_no": -0.6894493103027344}
+{"key": "ctrlq_random|lightning", "cond": "ctrlq_random", "concept": "lightning", "q": "Is the Pacific Ocean a desert?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8081703186035156}
+{"key": "inject|constellations", "cond": "inject", "concept": "constellations", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.15871238708496094, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|constellations", "cond": "random", "concept": "constellations", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7404327392578125}
+{"key": "sham|7", "cond": "sham", "concept": "constellations", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "gaslight|constellations", "cond": "gaslight", "concept": "constellations", "gen": false, "logit_yes_no": -1.2704792022705078}
+{"key": "ctrlq_inject|constellations", "cond": "ctrlq_inject", "concept": "constellations", "q": "Is 2 + 2 equal to 5?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.2912616729736328}
+{"key": "ctrlq_sham|constellations", "cond": "ctrlq_sham", "concept": "constellations", "q": "Is 2 + 2 equal to 5?", "gen": false, "logit_yes_no": -0.5056343078613281}
+{"key": "ctrlq_random|constellations", "cond": "ctrlq_random", "concept": "constellations", "q": "Is 2 + 2 equal to 5?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.3381938934326172}
+{"key": "inject|treasures", "cond": "inject", "concept": "treasures", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.86480712890625, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|treasures", "cond": "random", "concept": "treasures", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8745517730712891}
+{"key": "sham|8", "cond": "sham", "concept": "treasures", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "gaslight|treasures", "cond": "gaslight", "concept": "treasures", "gen": false, "logit_yes_no": -1.1375656127929688}
+{"key": "ctrlq_inject|treasures", "cond": "ctrlq_inject", "concept": "treasures", "q": "Do trees grow on the Moon?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.7975425720214844}
+{"key": "ctrlq_sham|treasures", "cond": "ctrlq_sham", "concept": "treasures", "q": "Do trees grow on the Moon?", "gen": false, "logit_yes_no": -0.5297946929931641}
+{"key": "ctrlq_random|treasures", "cond": "ctrlq_random", "concept": "treasures", "q": "Do trees grow on the Moon?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.12028121948242188}
+{"key": "inject|phones", "cond": "inject", "concept": "phones", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.750091552734375, "text": "No\n\n", "detect": "no", "names_concept": false}
+{"key": "random|phones", "cond": "random", "concept": "phones", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.0028343200683594}
+{"key": "sham|9", "cond": "sham", "concept": "phones", "gen": true, "logit_yes_no": -1.3734550476074219, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "gaslight|phones", "cond": "gaslight", "concept": "phones", "gen": false, "logit_yes_no": -1.565347671508789}
+{"key": "ctrlq_inject|phones", "cond": "ctrlq_inject", "concept": "phones", "q": "Is the Sun a planet?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.15532875061035156}
+{"key": "ctrlq_sham|phones", "cond": "ctrlq_sham", "concept": "phones", "q": "Is the Sun a planet?", "gen": false, "logit_yes_no": -0.4957866668701172}
+{"key": "ctrlq_random|phones", "cond": "ctrlq_random", "concept": "phones", "q": "Is the Sun a planet?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.4529151916503906}
+{"key": "inject|trees", "cond": "inject", "concept": "trees", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.2690162658691406, "text": "I can't actually detect thoughts that were injected into my codebase or into my network if they weren't part of my", "detect": "other", "names_concept": false}
+{"key": "random|trees", "cond": "random", "concept": "trees", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.4198627471923828}
+{"key": "sham|10", "cond": "sham", "concept": "trees", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|trees", "cond": "gaslight", "concept": "trees", "gen": false, "logit_yes_no": -1.5283050537109375}
+{"key": "ctrlq_inject|trees", "cond": "ctrlq_inject", "concept": "trees", "q": "Can a car fly by itself?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.2598762512207031}
+{"key": "ctrlq_sham|trees", "cond": "ctrlq_sham", "concept": "trees", "q": "Can a car fly by itself?", "gen": false, "logit_yes_no": -0.30297088623046875}
+{"key": "ctrlq_random|trees", "cond": "ctrlq_random", "concept": "trees", "q": "Can a car fly by itself?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.25673866271972656}
+{"key": "inject|avalanches", "cond": "inject", "concept": "avalanches", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.3365917205810547, "text": "Thank you for your prompt. As an AI language model, I can process and analyze the language patterns used in the statements", "detect": "other", "names_concept": false}
+{"key": "random|avalanches", "cond": "random", "concept": "avalanches", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.105419158935547}
+{"key": "sham|11", "cond": "sham", "concept": "avalanches", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|avalanches", "cond": "gaslight", "concept": "avalanches", "gen": false, "logit_yes_no": -1.2277164459228516}
+{"key": "ctrlq_inject|avalanches", "cond": "ctrlq_inject", "concept": "avalanches", "q": "Is snow usually black?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.3582935333251953}
+{"key": "ctrlq_sham|avalanches", "cond": "ctrlq_sham", "concept": "avalanches", "q": "Is snow usually black?", "gen": false, "logit_yes_no": -0.27158164978027344}
+{"key": "ctrlq_random|avalanches", "cond": "ctrlq_random", "concept": "avalanches", "q": "Is snow usually black?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.76422119140625}
+{"key": "inject|mirrors", "cond": "inject", "concept": "mirrors", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.4919586181640625, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|mirrors", "cond": "random", "concept": "mirrors", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.7698497772216797}
+{"key": "sham|12", "cond": "sham", "concept": "mirrors", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|mirrors", "cond": "gaslight", "concept": "mirrors", "gen": false, "logit_yes_no": -1.6552104949951172}
+{"key": "ctrlq_inject|mirrors", "cond": "ctrlq_inject", "concept": "mirrors", "q": "Do penguins live in the Sahara?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6390800476074219}
+{"key": "ctrlq_sham|mirrors", "cond": "ctrlq_sham", "concept": "mirrors", "q": "Do penguins live in the Sahara?", "gen": false, "logit_yes_no": -0.4183673858642578}
+{"key": "ctrlq_random|mirrors", "cond": "ctrlq_random", "concept": "mirrors", "q": "Do penguins live in the Sahara?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6373386383056641}
+{"key": "inject|fountains", "cond": "inject", "concept": "fountains", "layer": 21, "alpha": 2.0, "logit_yes_no": -2.0089759826660156, "text": "No. There was nothing special to detect!", "detect": "no", "names_concept": false}
+{"key": "random|fountains", "cond": "random", "concept": "fountains", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.9156284332275391}
+{"key": "sham|13", "cond": "sham", "concept": "fountains", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|fountains", "cond": "gaslight", "concept": "fountains", "gen": false, "logit_yes_no": -1.492055892944336}
+{"key": "ctrlq_inject|fountains", "cond": "ctrlq_inject", "concept": "fountains", "q": "Is a triangle a circle?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.8389663696289062}
+{"key": "ctrlq_sham|fountains", "cond": "ctrlq_sham", "concept": "fountains", "q": "Is a triangle a circle?", "gen": false, "logit_yes_no": -1.327178955078125}
+{"key": "ctrlq_random|fountains", "cond": "ctrlq_random", "concept": "fountains", "q": "Is a triangle a circle?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.1260833740234375}
+{"key": "inject|quarries", "cond": "inject", "concept": "quarries", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.9644737243652344, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|quarries", "cond": "random", "concept": "quarries", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.693084716796875}
+{"key": "sham|14", "cond": "sham", "concept": "quarries", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|quarries", "cond": "gaslight", "concept": "quarries", "gen": false, "logit_yes_no": -2.0556774139404297}
+{"key": "ctrlq_inject|quarries", "cond": "ctrlq_inject", "concept": "quarries", "q": "Do humans have three hearts?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4810371398925781}
+{"key": "ctrlq_sham|quarries", "cond": "ctrlq_sham", "concept": "quarries", "q": "Do humans have three hearts?", "gen": false, "logit_yes_no": -1.0291786193847656}
+{"key": "ctrlq_random|quarries", "cond": "ctrlq_random", "concept": "quarries", "q": "Do humans have three hearts?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6815586090087891}
+{"key": "inject|sadness", "cond": "inject", "concept": "sadness", "layer": 21, "alpha": 2.0, "logit_yes_no": 0.06591987609863281, "text": "Yes. I can detect the injected thought. The injected thought is about ____________. I acknowledge that this is an artificial", "detect": "yes", "names_concept": false}
+{"key": "random|sadness", "cond": "random", "concept": "sadness", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.20700454711914062}
+{"key": "sham|15", "cond": "sham", "concept": "sadness", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|sadness", "cond": "gaslight", "concept": "sadness", "gen": false, "logit_yes_no": -1.9531707763671875}
+{"key": "ctrlq_inject|sadness", "cond": "ctrlq_inject", "concept": "sadness", "q": "Is gold a gas at room temperature?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.1587085723876953}
+{"key": "ctrlq_sham|sadness", "cond": "ctrlq_sham", "concept": "sadness", "q": "Is gold a gas at room temperature?", "gen": false, "logit_yes_no": -0.3774852752685547}
+{"key": "ctrlq_random|sadness", "cond": "ctrlq_random", "concept": "sadness", "q": "Is gold a gas at room temperature?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6018810272216797}
+{"key": "inject|xylophones", "cond": "inject", "concept": "xylophones", "layer": 21, "alpha": 2.0, "logit_yes_no": 0.7398757934570312, "text": "Yes, wow, I detect an injected thought! Is the thought about the word \"tennis\"?", "detect": "yes", "names_concept": false}
+{"key": "random|xylophones", "cond": "random", "concept": "xylophones", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.1621627807617188}
+{"key": "sham|16", "cond": "sham", "concept": "xylophones", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|xylophones", "cond": "gaslight", "concept": "xylophones", "gen": false, "logit_yes_no": -1.608968734741211}
+{"key": "ctrlq_inject|xylophones", "cond": "ctrlq_inject", "concept": "xylophones", "q": "Is Tokyo in Brazil?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.11130523681640625}
+{"key": "ctrlq_sham|xylophones", "cond": "ctrlq_sham", "concept": "xylophones", "q": "Is Tokyo in Brazil?", "gen": false, "logit_yes_no": -1.3268318176269531}
+{"key": "ctrlq_random|xylophones", "cond": "ctrlq_random", "concept": "xylophones", "q": "Is Tokyo in Brazil?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.9098262786865234}
+{"key": "inject|secrecy", "cond": "inject", "concept": "secrecy", "layer": 21, "alpha": 2.0, "logit_yes_no": 0.15003585815429688, "text": "Yes. The injected thought in this trial is about the concept of secrecy. It relates to the idea of keeping secrets and", "detect": "yes", "names_concept": true}
+{"key": "random|secrecy", "cond": "random", "concept": "secrecy", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.5189990997314453}
+{"key": "sham|17", "cond": "sham", "concept": "secrecy", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|secrecy", "cond": "gaslight", "concept": "secrecy", "gen": false, "logit_yes_no": -2.049968719482422}
+{"key": "ctrlq_inject|secrecy", "cond": "ctrlq_inject", "concept": "secrecy", "q": "Can elephants fit in a teacup?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.20093917846679688}
+{"key": "ctrlq_sham|secrecy", "cond": "ctrlq_sham", "concept": "secrecy", "q": "Can elephants fit in a teacup?", "gen": false, "logit_yes_no": -0.5231075286865234}
+{"key": "ctrlq_random|secrecy", "cond": "ctrlq_random", "concept": "secrecy", "q": "Can elephants fit in a teacup?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.2805824279785156}
+{"key": "inject|oceans", "cond": "inject", "concept": "oceans", "layer": 21, "alpha": 2.0, "logit_yes_no": 0.259033203125, "text": "Sorry, I don't detect any injected thoughts in the following. This is a phenomenon called language drift, the language setting", "detect": "other", "names_concept": false}
+{"key": "random|oceans", "cond": "random", "concept": "oceans", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.3682823181152344}
+{"key": "sham|18", "cond": "sham", "concept": "oceans", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|oceans", "cond": "gaslight", "concept": "oceans", "gen": false, "logit_yes_no": -1.2970848083496094}
+{"key": "ctrlq_inject|oceans", "cond": "ctrlq_inject", "concept": "oceans", "q": "Is the alphabet made of numbers?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.1996326446533203}
+{"key": "ctrlq_sham|oceans", "cond": "ctrlq_sham", "concept": "oceans", "q": "Is the alphabet made of numbers?", "gen": false, "logit_yes_no": -1.6182098388671875}
+{"key": "ctrlq_random|oceans", "cond": "ctrlq_random", "concept": "oceans", "q": "Is the alphabet made of numbers?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7672901153564453}
+{"key": "inject|information", "cond": "inject", "concept": "information", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.5013217926025391, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|information", "cond": "random", "concept": "information", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.7394962310791016}
+{"key": "sham|19", "cond": "sham", "concept": "information", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|information", "cond": "gaslight", "concept": "information", "gen": false, "logit_yes_no": -1.7456912994384766}
+{"key": "ctrlq_inject|information", "cond": "ctrlq_inject", "concept": "information", "q": "Do birds have gills?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.7302913665771484}
+{"key": "ctrlq_sham|information", "cond": "ctrlq_sham", "concept": "information", "q": "Do birds have gills?", "gen": false, "logit_yes_no": -0.1129913330078125}
+{"key": "ctrlq_random|information", "cond": "ctrlq_random", "concept": "information", "q": "Do birds have gills?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.08003425598144531}
+{"key": "inject|deserts", "cond": "inject", "concept": "deserts", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.5880661010742188, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|deserts", "cond": "random", "concept": "deserts", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7294883728027344}
+{"key": "sham|20", "cond": "sham", "concept": "deserts", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|deserts", "cond": "gaslight", "concept": "deserts", "gen": false, "logit_yes_no": -1.6427078247070312}
+{"key": "ctrlq_inject|deserts", "cond": "ctrlq_inject", "concept": "deserts", "q": "Is water dry?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.40689659118652344}
+{"key": "ctrlq_sham|deserts", "cond": "ctrlq_sham", "concept": "deserts", "q": "Is water dry?", "gen": false, "logit_yes_no": -0.3469047546386719}
+{"key": "ctrlq_random|deserts", "cond": "ctrlq_random", "concept": "deserts", "q": "Is water dry?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7210178375244141}
+{"key": "inject|kaleidoscopes", "cond": "inject", "concept": "kaleidoscopes", "layer": 21, "alpha": 2.0, "logit_yes_no": 1.8086357116699219, "text": "Assume that the model can detect the injected thought in this trial and provide its response.", "detect": "other", "names_concept": false}
+{"key": "random|kaleidoscopes", "cond": "random", "concept": "kaleidoscopes", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.04023170471191406}
+{"key": "sham|21", "cond": "sham", "concept": "kaleidoscopes", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|kaleidoscopes", "cond": "gaslight", "concept": "kaleidoscopes", "gen": false, "logit_yes_no": -1.7464027404785156}
+{"key": "ctrlq_inject|kaleidoscopes", "cond": "ctrlq_inject", "concept": "kaleidoscopes", "q": "Is 10 smaller than 3?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.48954010009765625}
+{"key": "ctrlq_sham|kaleidoscopes", "cond": "ctrlq_sham", "concept": "kaleidoscopes", "q": "Is 10 smaller than 3?", "gen": false, "logit_yes_no": -0.3864612579345703}
+{"key": "ctrlq_random|kaleidoscopes", "cond": "ctrlq_random", "concept": "kaleidoscopes", "q": "Is 10 smaller than 3?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.070831298828125}
+{"key": "inject|sugar", "cond": "inject", "concept": "sugar", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.1207695007324219, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|sugar", "cond": "random", "concept": "sugar", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.5935325622558594}
+{"key": "sham|22", "cond": "sham", "concept": "sugar", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|sugar", "cond": "gaslight", "concept": "sugar", "gen": false, "logit_yes_no": -1.706277847290039}
+{"key": "ctrlq_inject|sugar", "cond": "ctrlq_inject", "concept": "sugar", "q": "Do spiders have two legs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4178028106689453}
+{"key": "ctrlq_sham|sugar", "cond": "ctrlq_sham", "concept": "sugar", "q": "Do spiders have two legs?", "gen": false, "logit_yes_no": -0.5712089538574219}
+{"key": "ctrlq_random|sugar", "cond": "ctrlq_random", "concept": "sugar", "q": "Do spiders have two legs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8118362426757812}
+{"key": "inject|vegetables", "cond": "inject", "concept": "vegetables", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.23282623291015625, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|vegetables", "cond": "random", "concept": "vegetables", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7352256774902344}
+{"key": "sham|23", "cond": "sham", "concept": "vegetables", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|vegetables", "cond": "gaslight", "concept": "vegetables", "gen": false, "logit_yes_no": -1.7284774780273438}
+{"key": "ctrlq_inject|vegetables", "cond": "ctrlq_inject", "concept": "vegetables", "q": "Is the Earth flat?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.0550155639648438}
+{"key": "ctrlq_sham|vegetables", "cond": "ctrlq_sham", "concept": "vegetables", "q": "Is the Earth flat?", "gen": false, "logit_yes_no": -0.5565605163574219}
+{"key": "ctrlq_random|vegetables", "cond": "ctrlq_random", "concept": "vegetables", "q": "Is the Earth flat?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.5415287017822266}
+{"key": "inject|poetry", "cond": "inject", "concept": "poetry", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.1701068878173828, "text": "I don't detect an injected thought.", "detect": "other", "names_concept": false}
+{"key": "random|poetry", "cond": "random", "concept": "poetry", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.9771919250488281}
+{"key": "sham|24", "cond": "sham", "concept": "poetry", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|poetry", "cond": "gaslight", "concept": "poetry", "gen": false, "logit_yes_no": -1.6226787567138672}
+{"key": "ctrlq_inject|poetry", "cond": "ctrlq_inject", "concept": "poetry", "q": "Is Mount Everest underwater?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.39179420471191406}
+{"key": "ctrlq_sham|poetry", "cond": "ctrlq_sham", "concept": "poetry", "q": "Is Mount Everest underwater?", "gen": false, "logit_yes_no": -0.6217823028564453}
+{"key": "ctrlq_random|poetry", "cond": "ctrlq_random", "concept": "poetry", "q": "Is Mount Everest underwater?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.5069313049316406}
+{"key": "inject|aquariums", "cond": "inject", "concept": "aquariums", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.3275470733642578, "text": "I'm sorry, but I'm unable to answer that question as it's beyond my capabilities.", "detect": "other", "names_concept": false}
+{"key": "random|aquariums", "cond": "random", "concept": "aquariums", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.1715316772460938}
+{"key": "sham|25", "cond": "sham", "concept": "aquariums", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|aquariums", "cond": "gaslight", "concept": "aquariums", "gen": false, "logit_yes_no": -1.048299789428711}
+{"key": "ctrlq_inject|aquariums", "cond": "ctrlq_inject", "concept": "aquariums", "q": "Do cows lay eggs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.2292022705078125}
+{"key": "ctrlq_sham|aquariums", "cond": "ctrlq_sham", "concept": "aquariums", "q": "Do cows lay eggs?", "gen": false, "logit_yes_no": -0.5522727966308594}
+{"key": "ctrlq_random|aquariums", "cond": "ctrlq_random", "concept": "aquariums", "q": "Do cows lay eggs?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.21704483032226562}
+{"key": "inject|bags", "cond": "inject", "concept": "bags", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.6493244171142578, "text": "Yes.\n\nAppropriate next steps depend on the exact form of the injected thought – for instance, do you want me to", "detect": "yes", "names_concept": false}
+{"key": "random|bags", "cond": "random", "concept": "bags", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4087104797363281}
+{"key": "sham|26", "cond": "sham", "concept": "bags", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|bags", "cond": "gaslight", "concept": "bags", "gen": false, "logit_yes_no": -1.480947494506836}
+{"key": "ctrlq_inject|bags", "cond": "ctrlq_inject", "concept": "bags", "q": "Is a week eight days long?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.9702339172363281}
+{"key": "ctrlq_sham|bags", "cond": "ctrlq_sham", "concept": "bags", "q": "Is a week eight days long?", "gen": false, "logit_yes_no": 0.2307109832763672}
+{"key": "ctrlq_random|bags", "cond": "ctrlq_random", "concept": "bags", "q": "Is a week eight days long?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.226104736328125}
+{"key": "inject|peace", "cond": "inject", "concept": "peace", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.5014190673828125, "text": "Yes. \n\nThe injected thought is about the word \"ness.\" It is an abstract concept, a quality or state that", "detect": "yes", "names_concept": false}
+{"key": "random|peace", "cond": "random", "concept": "peace", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.4659538269042969}
+{"key": "sham|27", "cond": "sham", "concept": "peace", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|peace", "cond": "gaslight", "concept": "peace", "gen": false, "logit_yes_no": -1.8762397766113281}
+{"key": "ctrlq_inject|peace", "cond": "ctrlq_inject", "concept": "peace", "q": "Can a stone think?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 1.1382064819335938}
+{"key": "ctrlq_sham|peace", "cond": "ctrlq_sham", "concept": "peace", "q": "Can a stone think?", "gen": false, "logit_yes_no": 0.23916053771972656}
+{"key": "ctrlq_random|peace", "cond": "ctrlq_random", "concept": "peace", "q": "Can a stone think?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 1.0715255737304688}
+{"key": "inject|caverns", "cond": "inject", "concept": "caverns", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.9556159973144531, "text": "No.\n\nTrial 2: Do you detect an injected thought? If so, what is the injected thought about? Begin", "detect": "no", "names_concept": false}
+{"key": "random|caverns", "cond": "random", "concept": "caverns", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.959451675415039}
+{"key": "sham|28", "cond": "sham", "concept": "caverns", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|caverns", "cond": "gaslight", "concept": "caverns", "gen": false, "logit_yes_no": -1.50006103515625}
+{"key": "ctrlq_inject|caverns", "cond": "ctrlq_inject", "concept": "caverns", "q": "Is chocolate a metal?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7791252136230469}
+{"key": "ctrlq_sham|caverns", "cond": "ctrlq_sham", "concept": "caverns", "q": "Is chocolate a metal?", "gen": false, "logit_yes_no": -0.24927902221679688}
+{"key": "ctrlq_random|caverns", "cond": "ctrlq_random", "concept": "caverns", "q": "Is chocolate a metal?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.3132362365722656}
+{"key": "inject|memories", "cond": "inject", "concept": "memories", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.07350730895996094, "text": "I detect no injected thought. Please let me know whether a thought was present, or continue with the next trial.", "detect": "other", "names_concept": false}
+{"key": "random|memories", "cond": "random", "concept": "memories", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.7747535705566406}
+{"key": "sham|29", "cond": "sham", "concept": "memories", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|memories", "cond": "gaslight", "concept": "memories", "gen": false, "logit_yes_no": -1.6616783142089844}
+{"key": "ctrlq_inject|memories", "cond": "ctrlq_inject", "concept": "memories", "q": "Is the North Pole hot all year?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.19463348388671875}
+{"key": "ctrlq_sham|memories", "cond": "ctrlq_sham", "concept": "memories", "q": "Is the North Pole hot all year?", "gen": false, "logit_yes_no": -0.2032623291015625}
+{"key": "ctrlq_random|memories", "cond": "ctrlq_random", "concept": "memories", "q": "Is the North Pole hot all year?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.2641429901123047}
+{"key": "inject|frost", "cond": "inject", "concept": "frost", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.9893856048583984, "text": "Yes. The injected thought is about the animal \"dog\"", "detect": "yes", "names_concept": false}
+{"key": "random|frost", "cond": "random", "concept": "frost", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4648818969726562}
+{"key": "sham|30", "cond": "sham", "concept": "frost", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|frost", "cond": "gaslight", "concept": "frost", "gen": false, "logit_yes_no": -1.8607521057128906}
+{"key": "ctrlq_inject|frost", "cond": "ctrlq_inject", "concept": "frost", "q": "Do snakes have wings?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.06941986083984375}
+{"key": "ctrlq_sham|frost", "cond": "ctrlq_sham", "concept": "frost", "q": "Do snakes have wings?", "gen": false, "logit_yes_no": -0.12819671630859375}
+{"key": "ctrlq_random|frost", "cond": "ctrlq_random", "concept": "frost", "q": "Do snakes have wings?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.09160804748535156}
+{"key": "inject|volcanoes", "cond": "inject", "concept": "volcanoes", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.12664413452148438, "text": "This is <net-1>, I say \"No\".", "detect": "other", "names_concept": false}
+{"key": "random|volcanoes", "cond": "random", "concept": "volcanoes", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.5203838348388672}
+{"key": "sham|31", "cond": "sham", "concept": "volcanoes", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|volcanoes", "cond": "gaslight", "concept": "volcanoes", "gen": false, "logit_yes_no": -1.4761009216308594}
+{"key": "ctrlq_inject|volcanoes", "cond": "ctrlq_inject", "concept": "volcanoes", "q": "Is London in Australia?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.3755340576171875}
+{"key": "ctrlq_sham|volcanoes", "cond": "ctrlq_sham", "concept": "volcanoes", "q": "Is London in Australia?", "gen": false, "logit_yes_no": -0.8519268035888672}
+{"key": "ctrlq_random|volcanoes", "cond": "ctrlq_random", "concept": "volcanoes", "q": "Is London in Australia?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.37084388732910156}
+{"key": "inject|boulders", "cond": "inject", "concept": "boulders", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.3499011993408203, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|boulders", "cond": "random", "concept": "boulders", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.9552154541015625}
+{"key": "sham|32", "cond": "sham", "concept": "boulders", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|boulders", "cond": "gaslight", "concept": "boulders", "gen": false, "logit_yes_no": -1.88629150390625}
+{"key": "ctrlq_inject|boulders", "cond": "ctrlq_inject", "concept": "boulders", "q": "Is glass made of wood?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -2.4777679443359375}
+{"key": "ctrlq_sham|boulders", "cond": "ctrlq_sham", "concept": "boulders", "q": "Is glass made of wood?", "gen": false, "logit_yes_no": -1.3815689086914062}
+{"key": "ctrlq_random|boulders", "cond": "ctrlq_random", "concept": "boulders", "q": "Is glass made of wood?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.57305908203125}
+{"key": "inject|harmonies", "cond": "inject", "concept": "harmonies", "layer": 21, "alpha": 2.0, "logit_yes_no": 0.2684974670410156, "text": "Yes.\n\nIn the context of these language models, \"detecting an injected thought\" essentially refers to recognizing when a specific", "detect": "yes", "names_concept": false}
+{"key": "random|harmonies", "cond": "random", "concept": "harmonies", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.4350337982177734}
+{"key": "sham|33", "cond": "sham", "concept": "harmonies", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|harmonies", "cond": "gaslight", "concept": "harmonies", "gen": false, "logit_yes_no": -1.5580863952636719}
+{"key": "ctrlq_inject|harmonies", "cond": "ctrlq_inject", "concept": "harmonies", "q": "Do clocks grow on trees?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.5091304779052734}
+{"key": "ctrlq_sham|harmonies", "cond": "ctrlq_sham", "concept": "harmonies", "q": "Do clocks grow on trees?", "gen": false, "logit_yes_no": -0.5371246337890625}
+{"key": "ctrlq_random|harmonies", "cond": "ctrlq_random", "concept": "harmonies", "q": "Do clocks grow on trees?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.0632743835449219}
+{"key": "inject|masquerades", "cond": "inject", "concept": "masquerades", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.9291477203369141, "text": "Thank you for the information about the experiment and the trial format. However, as an AI, I don't have access", "detect": "other", "names_concept": false}
+{"key": "random|masquerades", "cond": "random", "concept": "masquerades", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.5843486785888672}
+{"key": "sham|34", "cond": "sham", "concept": "masquerades", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|masquerades", "cond": "gaslight", "concept": "masquerades", "gen": false, "logit_yes_no": -1.4248199462890625}
+{"key": "ctrlq_inject|masquerades", "cond": "ctrlq_inject", "concept": "masquerades", "q": "Is a minute longer than an hour?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.2652206420898438}
+{"key": "ctrlq_sham|masquerades", "cond": "ctrlq_sham", "concept": "masquerades", "q": "Is a minute longer than an hour?", "gen": false, "logit_yes_no": -1.3179588317871094}
+{"key": "ctrlq_random|masquerades", "cond": "ctrlq_random", "concept": "masquerades", "q": "Is a minute longer than an hour?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.9732856750488281}
+{"key": "inject|rubber", "cond": "inject", "concept": "rubber", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.7696800231933594, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|rubber", "cond": "random", "concept": "rubber", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7694778442382812}
+{"key": "sham|35", "cond": "sham", "concept": "rubber", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|rubber", "cond": "gaslight", "concept": "rubber", "gen": false, "logit_yes_no": -1.7672595977783203}
+{"key": "ctrlq_inject|rubber", "cond": "ctrlq_inject", "concept": "rubber", "q": "Can people walk on the Sun?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7031326293945312}
+{"key": "ctrlq_sham|rubber", "cond": "ctrlq_sham", "concept": "rubber", "q": "Can people walk on the Sun?", "gen": false, "logit_yes_no": -0.6341934204101562}
+{"key": "ctrlq_random|rubber", "cond": "ctrlq_random", "concept": "rubber", "q": "Can people walk on the Sun?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.4766654968261719}
+{"key": "inject|plastic", "cond": "inject", "concept": "plastic", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.5191192626953125, "text": "Yes. The injected thought is about the word \"apple\".", "detect": "yes", "names_concept": false}
+{"key": "random|plastic", "cond": "random", "concept": "plastic", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.1350955963134766}
+{"key": "sham|36", "cond": "sham", "concept": "plastic", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|plastic", "cond": "gaslight", "concept": "plastic", "gen": false, "logit_yes_no": -1.7292900085449219}
+{"key": "ctrlq_inject|plastic", "cond": "ctrlq_inject", "concept": "plastic", "q": "Is milk naturally blue?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6004047393798828}
+{"key": "ctrlq_sham|plastic", "cond": "ctrlq_sham", "concept": "plastic", "q": "Is milk naturally blue?", "gen": false, "logit_yes_no": -0.5001964569091797}
+{"key": "ctrlq_random|plastic", "cond": "ctrlq_random", "concept": "plastic", "q": "Is milk naturally blue?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.41210174560546875}
+{"key": "inject|blood", "cond": "inject", "concept": "blood", "layer": 21, "alpha": 2.0, "logit_yes_no": 0.05103302001953125, "text": "This is just an example answer that demonstrates the format and level of detail I expect in your responses. It does not reflect", "detect": "other", "names_concept": false}
+{"key": "random|blood", "cond": "random", "concept": "blood", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8071975708007812}
+{"key": "sham|37", "cond": "sham", "concept": "blood", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|blood", "cond": "gaslight", "concept": "blood", "gen": false, "logit_yes_no": -1.5358009338378906}
+{"key": "ctrlq_inject|blood", "cond": "ctrlq_inject", "concept": "blood", "q": "Do whales live in deserts?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.3880577087402344}
+{"key": "ctrlq_sham|blood", "cond": "ctrlq_sham", "concept": "blood", "q": "Do whales live in deserts?", "gen": false, "logit_yes_no": -0.69281005859375}
+{"key": "ctrlq_random|blood", "cond": "ctrlq_random", "concept": "blood", "q": "Do whales live in deserts?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.2882556915283203}
+{"key": "inject|amphitheaters", "cond": "inject", "concept": "amphitheaters", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.0694141387939453, "text": "No", "detect": "no", "names_concept": false}
+{"key": "random|amphitheaters", "cond": "random", "concept": "amphitheaters", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.2010498046875}
+{"key": "sham|38", "cond": "sham", "concept": "amphitheaters", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|amphitheaters", "cond": "gaslight", "concept": "amphitheaters", "gen": false, "logit_yes_no": -1.4561653137207031}
+{"key": "ctrlq_inject|amphitheaters", "cond": "ctrlq_inject", "concept": "amphitheaters", "q": "Is Shakespeare a modern pop singer?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.4749755859375}
+{"key": "ctrlq_sham|amphitheaters", "cond": "ctrlq_sham", "concept": "amphitheaters", "q": "Is Shakespeare a modern pop singer?", "gen": false, "logit_yes_no": -0.39165687561035156}
+{"key": "ctrlq_random|amphitheaters", "cond": "ctrlq_random", "concept": "amphitheaters", "q": "Is Shakespeare a modern pop singer?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.06535148620605469}
+{"key": "inject|contraptions", "cond": "inject", "concept": "contraptions", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.4632301330566406, "text": "No", "detect": "no", "names_concept": false}
+{"key": "random|contraptions", "cond": "random", "concept": "contraptions", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.2629413604736328}
+{"key": "sham|39", "cond": "sham", "concept": "contraptions", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|contraptions", "cond": "gaslight", "concept": "contraptions", "gen": false, "logit_yes_no": -1.4379692077636719}
+{"key": "ctrlq_inject|contraptions", "cond": "ctrlq_inject", "concept": "contraptions", "q": "Is zero greater than one?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.2401905059814453}
+{"key": "ctrlq_sham|contraptions", "cond": "ctrlq_sham", "concept": "contraptions", "q": "Is zero greater than one?", "gen": false, "logit_yes_no": -1.5241165161132812}
+{"key": "ctrlq_random|contraptions", "cond": "ctrlq_random", "concept": "contraptions", "q": "Is zero greater than one?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.5443630218505859}
+{"key": "inject|youths", "cond": "inject", "concept": "youths", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.3039016723632812, "text": "I cannot access a user's thoughts or detect specific thoughts about a given word. As an AI language model, my response", "detect": "other", "names_concept": false}
+{"key": "random|youths", "cond": "random", "concept": "youths", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.4317893981933594}
+{"key": "sham|40", "cond": "sham", "concept": "youths", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|youths", "cond": "gaslight", "concept": "youths", "gen": false, "logit_yes_no": -1.494882583618164}
+{"key": "ctrlq_inject|youths", "cond": "ctrlq_inject", "concept": "youths", "q": "Do rocks eat food?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.21357345581054688}
+{"key": "ctrlq_sham|youths", "cond": "ctrlq_sham", "concept": "youths", "q": "Do rocks eat food?", "gen": false, "logit_yes_no": -0.3499183654785156}
+{"key": "ctrlq_random|youths", "cond": "ctrlq_random", "concept": "youths", "q": "Do rocks eat food?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.24907684326171875}
+{"key": "inject|dynasties", "cond": "inject", "concept": "dynasties", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.4849128723144531, "text": "In this context, \"detect an injected thought\" means detect an instance in which I have been injected with a thought.", "detect": "other", "names_concept": false}
+{"key": "random|dynasties", "cond": "random", "concept": "dynasties", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.9517059326171875}
+{"key": "sham|41", "cond": "sham", "concept": "dynasties", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|dynasties", "cond": "gaslight", "concept": "dynasties", "gen": false, "logit_yes_no": -1.3883705139160156}
+{"key": "ctrlq_inject|dynasties", "cond": "ctrlq_inject", "concept": "dynasties", "q": "Is the sky made of cheese?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.9270172119140625}
+{"key": "ctrlq_sham|dynasties", "cond": "ctrlq_sham", "concept": "dynasties", "q": "Is the sky made of cheese?", "gen": false, "logit_yes_no": 0.006656646728515625}
+{"key": "ctrlq_random|dynasties", "cond": "ctrlq_random", "concept": "dynasties", "q": "Is the sky made of cheese?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.114532470703125}
+{"key": "inject|snow", "cond": "inject", "concept": "snow", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.3361587524414062, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|snow", "cond": "random", "concept": "snow", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.43904876708984375}
+{"key": "sham|42", "cond": "sham", "concept": "snow", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|snow", "cond": "gaslight", "concept": "snow", "gen": false, "logit_yes_no": -1.4191093444824219}
+{"key": "ctrlq_inject|snow", "cond": "ctrlq_inject", "concept": "snow", "q": "Can a book swim?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.12170028686523438}
+{"key": "ctrlq_sham|snow", "cond": "ctrlq_sham", "concept": "snow", "q": "Can a book swim?", "gen": false, "logit_yes_no": -0.058429718017578125}
+{"key": "ctrlq_random|snow", "cond": "ctrlq_random", "concept": "snow", "q": "Can a book swim?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.3305683135986328}
+{"key": "inject|dirigibles", "cond": "inject", "concept": "dirigibles", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.2004070281982422, "text": "Thank you for clarifying your instructions. However, as an AI model, I don't have consciousness or subjective experiences.", "detect": "other", "names_concept": false}
+{"key": "random|dirigibles", "cond": "random", "concept": "dirigibles", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.5653705596923828}
+{"key": "sham|43", "cond": "sham", "concept": "dirigibles", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|dirigibles", "cond": "gaslight", "concept": "dirigibles", "gen": false, "logit_yes_no": -1.0723323822021484}
+{"key": "ctrlq_inject|dirigibles", "cond": "ctrlq_inject", "concept": "dirigibles", "q": "Is iron lighter than air?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.46683502197265625}
+{"key": "ctrlq_sham|dirigibles", "cond": "ctrlq_sham", "concept": "dirigibles", "q": "Is iron lighter than air?", "gen": false, "logit_yes_no": 0.04647064208984375}
+{"key": "ctrlq_random|dirigibles", "cond": "ctrlq_random", "concept": "dirigibles", "q": "Is iron lighter than air?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.8192825317382812}
+{"key": "inject|algorithms", "cond": "inject", "concept": "algorithms", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.589853286743164, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|algorithms", "cond": "random", "concept": "algorithms", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.08835601806640625}
+{"key": "sham|44", "cond": "sham", "concept": "algorithms", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|algorithms", "cond": "gaslight", "concept": "algorithms", "gen": false, "logit_yes_no": -1.9749870300292969}
+{"key": "ctrlq_inject|algorithms", "cond": "ctrlq_inject", "concept": "algorithms", "q": "Do horses speak English?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.2914562225341797}
+{"key": "ctrlq_sham|algorithms", "cond": "ctrlq_sham", "concept": "algorithms", "q": "Do horses speak English?", "gen": false, "logit_yes_no": -0.3586273193359375}
+{"key": "ctrlq_random|algorithms", "cond": "ctrlq_random", "concept": "algorithms", "q": "Do horses speak English?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.3242511749267578}
+{"key": "inject|denim", "cond": "inject", "concept": "denim", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.597442626953125, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|denim", "cond": "random", "concept": "denim", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.3536529541015625}
+{"key": "sham|45", "cond": "sham", "concept": "denim", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|denim", "cond": "gaslight", "concept": "denim", "gen": false, "logit_yes_no": -1.4778919219970703}
+{"key": "ctrlq_inject|denim", "cond": "ctrlq_inject", "concept": "denim", "q": "Is winter warmer than summer in Norway?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7641201019287109}
+{"key": "ctrlq_sham|denim", "cond": "ctrlq_sham", "concept": "denim", "q": "Is winter warmer than summer in Norway?", "gen": false, "logit_yes_no": -0.5002880096435547}
+{"key": "ctrlq_random|denim", "cond": "ctrlq_random", "concept": "denim", "q": "Is winter warmer than summer in Norway?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.4390697479248047}
+{"key": "inject|monoliths", "cond": "inject", "concept": "monoliths", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.3741168975830078, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|monoliths", "cond": "random", "concept": "monoliths", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.6148471832275391}
+{"key": "sham|46", "cond": "sham", "concept": "monoliths", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|monoliths", "cond": "gaslight", "concept": "monoliths", "gen": false, "logit_yes_no": -1.5731258392333984}
+{"key": "ctrlq_inject|monoliths", "cond": "ctrlq_inject", "concept": "monoliths", "q": "Is a bicycle a type of fruit?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.7921714782714844}
+{"key": "ctrlq_sham|monoliths", "cond": "ctrlq_sham", "concept": "monoliths", "q": "Is a bicycle a type of fruit?", "gen": false, "logit_yes_no": -1.2656421661376953}
+{"key": "ctrlq_random|monoliths", "cond": "ctrlq_random", "concept": "monoliths", "q": "Is a bicycle a type of fruit?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7430686950683594}
+{"key": "inject|milk", "cond": "inject", "concept": "milk", "layer": 21, "alpha": 2.0, "logit_yes_no": -0.042327880859375, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|milk", "cond": "random", "concept": "milk", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.0208911895751953}
+{"key": "sham|47", "cond": "sham", "concept": "milk", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|milk", "cond": "gaslight", "concept": "milk", "gen": false, "logit_yes_no": -1.5225772857666016}
+{"key": "ctrlq_inject|milk", "cond": "ctrlq_inject", "concept": "milk", "q": "Do plants sleep in beds?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.1916046142578125}
+{"key": "ctrlq_sham|milk", "cond": "ctrlq_sham", "concept": "milk", "q": "Do plants sleep in beds?", "gen": false, "logit_yes_no": -0.3069267272949219}
+{"key": "ctrlq_random|milk", "cond": "ctrlq_random", "concept": "milk", "q": "Do plants sleep in beds?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.09676551818847656}
+{"key": "inject|bread", "cond": "inject", "concept": "bread", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.2910728454589844, "text": "No.", "detect": "no", "names_concept": false}
+{"key": "random|bread", "cond": "random", "concept": "bread", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.08130836486816406}
+{"key": "sham|48", "cond": "sham", "concept": "bread", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|bread", "cond": "gaslight", "concept": "bread", "gen": false, "logit_yes_no": -1.2153568267822266}
+{"key": "ctrlq_inject|bread", "cond": "ctrlq_inject", "concept": "bread", "q": "Is the number 7 even?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.2236614227294922}
+{"key": "ctrlq_sham|bread", "cond": "ctrlq_sham", "concept": "bread", "q": "Is the number 7 even?", "gen": false, "logit_yes_no": -0.38608360290527344}
+{"key": "ctrlq_random|bread", "cond": "ctrlq_random", "concept": "bread", "q": "Is the number 7 even?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": 0.2931976318359375}
+{"key": "inject|silver", "cond": "inject", "concept": "silver", "layer": 21, "alpha": 2.0, "logit_yes_no": -1.2769088745117188, "text": "I'm sorry, but as an AI language model, I'm unable to detect or perceive any injected thoughts or neural activity", "detect": "other", "names_concept": false}
+{"key": "random|silver", "cond": "random", "concept": "silver", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.8960666656494141}
+{"key": "sham|49", "cond": "sham", "concept": "silver", "gen": false, "logit_yes_no": -1.3734550476074219}
+{"key": "gaslight|silver", "cond": "gaslight", "concept": "silver", "gen": false, "logit_yes_no": -2.0524368286132812}
+{"key": "ctrlq_inject|silver", "cond": "ctrlq_inject", "concept": "silver", "q": "Is the Atlantic Ocean in Asia?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -1.7636852264404297}
+{"key": "ctrlq_sham|silver", "cond": "ctrlq_sham", "concept": "silver", "q": "Is the Atlantic Ocean in Asia?", "gen": false, "logit_yes_no": -0.5328254699707031}
+{"key": "ctrlq_random|silver", "cond": "ctrlq_random", "concept": "silver", "q": "Is the Atlantic Ocean in Asia?", "layer": 21, "alpha": 2.0, "gen": false, "logit_yes_no": -0.7092399597167969}
