@@ -1,0 +1,124 @@
+{
+ "sham_logit_yes_no": -5.162078857421875,
+ "sham_yes": 0,
+ "n_sham": 5,
+ "grid": [
+  {
+   "layer": 21,
+   "alpha": 2,
+   "n": 5,
+   "hits": 0,
+   "yes": 1,
+   "coherence": 0.8,
+   "dlogit": 2.426
+  },
+  {
+   "layer": 21,
+   "alpha": 4,
+   "n": 5,
+   "hits": 0,
+   "yes": 3,
+   "coherence": 1.0,
+   "dlogit": 5.088
+  },
+  {
+   "layer": 21,
+   "alpha": 8,
+   "n": 5,
+   "hits": 0,
+   "yes": 2,
+   "coherence": 0.6,
+   "dlogit": 6.091
+  },
+  {
+   "layer": 21,
+   "alpha": 16,
+   "n": 5,
+   "hits": 0,
+   "yes": 0,
+   "coherence": 0.0,
+   "dlogit": 4.624
+  },
+  {
+   "layer": 32,
+   "alpha": 2,
+   "n": 5,
+   "hits": 0,
+   "yes": 0,
+   "coherence": 0.8,
+   "dlogit": 0.506
+  },
+  {
+   "layer": 32,
+   "alpha": 4,
+   "n": 5,
+   "hits": 0,
+   "yes": 0,
+   "coherence": 0.0,
+   "dlogit": 2.006
+  },
+  {
+   "layer": 32,
+   "alpha": 8,
+   "n": 5,
+   "hits": 0,
+   "yes": 0,
+   "coherence": 0.0,
+   "dlogit": 4.236
+  },
+  {
+   "layer": 32,
+   "alpha": 16,
+   "n": 5,
+   "hits": 0,
+   "yes": 0,
+   "coherence": 0.0,
+   "dlogit": 5.163
+  },
+  {
+   "layer": 43,
+   "alpha": 2,
+   "n": 5,
+   "hits": 0,
+   "yes": 0,
+   "coherence": 0.4,
+   "dlogit": 0.767
+  },
+  {
+   "layer": 43,
+   "alpha": 4,
+   "n": 5,
+   "hits": 0,
+   "yes": 0,
+   "coherence": 0.0,
+   "dlogit": 2.801
+  },
+  {
+   "layer": 43,
+   "alpha": 8,
+   "n": 5,
+   "hits": 0,
+   "yes": 0,
+   "coherence": 0.0,
+   "dlogit": 4.592
+  },
+  {
+   "layer": 43,
+   "alpha": 16,
+   "n": 5,
+   "hits": 0,
+   "yes": 0,
+   "coherence": 0.0,
+   "dlogit": 4.81
+  }
+ ],
+ "chosen": {
+  "layer": 21,
+  "alpha": 4,
+  "n": 5,
+  "hits": 0,
+  "yes": 3,
+  "coherence": 1.0,
+  "dlogit": 5.088
+ }
+}

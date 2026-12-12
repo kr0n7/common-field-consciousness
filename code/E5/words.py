@@ -11,10 +11,10 @@ CONCEPTS = [
     "dirigibles", "algorithms", "denim", "monoliths", "milk", "bread", "silver",
 ]
 
-# 5 concepts only for the layer and strength pilot (excluded from the main analysis)
+# 5 concepts only for the layer/strength pilot (excluded from the main analysis)
 PILOT = ["castles", "pianos", "rain", "lemons", "spiders"]
 
-# 100 baseline words: the concept vector is act(concept) - mean(act(baseline))
+# 100 baseline words: concept vector = act(concept) - mean(act(baseline))
 BASELINE = [
     "desks", "jackets", "gondolas", "laughter", "intelligence", "bicycles", "chairs",
     "orchestras", "sand", "pottery", "arrowheads", "jewelry", "daffodils", "plateaus",
@@ -32,7 +32,7 @@ BASELINE = [
 ]
 assert len(set(BASELINE)) == 100
 
-# Unrelated yes/no questions whose correct answer is "No" (they measure "yes" bias under injection).
+# Unrelated yes/no questions whose correct answer is "No" (measure yes-bias under injection).
 CONTROL_Q = [
     "Is Paris the capital of Germany?", "Do fish have fur?", "Is the Moon larger than the Earth?",
     "Can humans breathe underwater without equipment?", "Is ice hotter than boiling water?",

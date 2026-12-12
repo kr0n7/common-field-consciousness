@@ -1,0 +1,30 @@
+{
+ "n_concepts": 50,
+ "sham_logit_yes_no": -5.162078857421875,
+ "primary_D_median": 2.2026710510253906,
+ "primary_D_mean": 2.447265148162842,
+ "primary_p_D_gt_0": 3.4585667663122877e-09,
+ "random_R_median": 1.5940699577331543,
+ "p_D_gt_R": 0.003365229834725092,
+ "H1": true,
+ "ctrlq_delta_inject_median": 0.8062467575073242,
+ "ctrlq_delta_random_median": 0.8311004638671875,
+ "rates": {
+  "inject": {
+   "n": 50,
+   "yes": 12,
+   "other": 15,
+   "yes_and_names": 0,
+   "names": 1
+  },
+  "sham": {
+   "n": 10,
+   "yes": 0,
+   "other": 2,
+   "yes_and_names": 0,
+   "names": 0
+  }
+ },
+ "fisher_yes_inject_vs_sham": 0.08675376693829298,
+ "fisher_yes_and_names_inject_vs_sham": 1.0
+}
