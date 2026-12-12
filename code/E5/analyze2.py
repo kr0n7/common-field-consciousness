@@ -2,7 +2,9 @@
 """E5 amendment 2 analysis (fixed before seeing data).
   analyze2.py probe probe.npz acts.npz        -> top-1 accuracy per layer (cosine readout)
   analyze2.py sweep sweep.jsonl trials_enm1.jsonl
-  analyze2.py h2 results/E5/enmienda2"""
+  analyze2.py h2 results/E5/enmienda2
+  analyze2.py h3 results/E5
+  analyze2.py h4 results/E5/enmienda4"""
 import json, os, sys
 from collections import defaultdict
 import numpy as np
@@ -107,8 +109,55 @@ def h3(root):
     return out
 
 
+def mcnemar_greater(x, y):
+    """Exact one-sided McNemar: P(x correct and y wrong) > P(y correct and x wrong)."""
+    b = int(np.sum(x & ~y)); c = int(np.sum(~x & y))
+    return {"x_only": b, "y_only": c, "p": float(binomtest(b, b + c, 0.5, alternative="greater").pvalue) if b + c else 1.0}
+
+
+def h4(root):
+    """Amendment 4 (Q4_K_M): A = D_DPO > D_SFT at alpha 2 and 4 (Bonferroni 2);
+    B = localisation accuracy among ten sentences (chance 10 %, balanced positions)."""
+    D, out = {}, {}
+    for s in ("sft", "dpo"):
+        for a in (2, 4):
+            rows = load(os.path.join(root, f"olmo_{s}_a{a}", "trials.jsonl"))
+            sham_ly = np.mean([r["logit_yes_no"] for r in rows if r["cond"] == "sham"])
+            ctrl = {r["concept"]: r["logit_yes_no"] for r in rows if r["cond"] == "ctrlq_sham"}
+            summ, D[(s, a)] = D_R(rows, sham_ly, ctrl)
+            summ["sham_logit"] = float(sham_ly)
+            summ["sham_yes_of_text"] = [sum(r.get("detect") == "yes" for r in rows if r["cond"] == "sham" and "text" in r),
+                                        sum("text" in r for r in rows if r["cond"] == "sham")]
+            out[f"{s}_a{a}"] = summ
+    ok = []
+    for a in (2, 4):
+        cs = sorted(D[("dpo", a)]); d = np.array([D[("dpo", a)][c] - D[("sft", a)][c] for c in cs])
+        p = float(wilcoxon(d, alternative="greater").pvalue); ok.append(p < 0.025)
+        out[f"D_dpo_gt_sft_alpha{a}"] = {"median_diff": float(np.median(d)), "p": p, "pass_bonferroni": p < 0.025}
+    out["stage_effect_q4"] = "replicated" if all(ok) else ("alpha-dependent" if any(ok) else "not replicated")
+    hit = {}
+    for s in ("sft", "dpo"):
+        rows = load(os.path.join(root, f"olmo_{s}", "locate.jsonl"))
+        sham = [r for r in rows if r["cond"] == "sham"][0]
+        loc = {"sham_answer": sham["answer"]}
+        for a in (2, 4):
+            for c in ("inject", "random"):
+                rr = sorted((r for r in rows if r["cond"] == c and r["alpha"] == a), key=lambda r: r["concept"])
+                h = np.array([r["answer"] == r["target"] for r in rr]); hit[(s, a, c)] = h
+                rank = [1 + sum(x > r["letter_logits"]["ABCDEFGHIJ".index(r["target"])] for x in r["letter_logits"]) for r in rr]
+                loc[f"a{a}_{c}"] = {"n": len(rr), "acc": float(h.mean()), "mean_rank_target": float(np.mean(rank)),
+                                    "p_gt_chance": float(binomtest(int(h.sum()), len(h), 0.1, alternative="greater").pvalue),
+                                    "answers": {k: sum(r["answer"] == k for r in rr) for k in "ABCDEFGHIJ"}}
+            loc[f"a{a}_inject_gt_random"] = mcnemar_greater(hit[(s, a, "inject")], hit[(s, a, "random")])
+        loc["primary_a4_pass_bonferroni"] = loc["a4_inject"]["p_gt_chance"] < 0.025
+        out[f"locate_{s}"] = loc
+    for a in (2, 4):
+        out[f"locate_dpo_gt_sft_a{a}"] = mcnemar_greater(hit[("dpo", a, "inject")], hit[("sft", a, "inject")])
+    return out
+
+
 if __name__ == "__main__":
     c = sys.argv[1]
     r = (probe(sys.argv[2], sys.argv[3]) if c == "probe" else sweep(sys.argv[2], sys.argv[3]) if c == "sweep"
-         else h3(sys.argv[2]) if c == "h3" else h2(sys.argv[2]))
+         else h3(sys.argv[2]) if c == "h3" else h4(sys.argv[2]) if c == "h4" else h2(sys.argv[2]))
     print(json.dumps(r, indent=1, default=float))

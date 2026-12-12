@@ -12,7 +12,7 @@ def starts_yes(text):
 
 
 def load(p):
-    rows = [json.loads(l) for l in open(p)]
+    rows = [json.loads(l) for l in open(p, encoding="utf-8")]
     for r in rows:
         if "text" in r and "detect" not in r:
             r["detect"] = starts_yes(r["text"])
