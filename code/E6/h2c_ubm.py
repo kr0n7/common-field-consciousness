@@ -1,10 +1,10 @@
-"""E6 · H2c (secundario): sonda UBM vigilia/sueño en Sleep-EDF y su punto de inflexión.
+"""E6 · H2c (secondary): UBM wake/sleep probe on Sleep-EDF and its inflection point.
 
-Primera noche válida por sujeto (las de h2_noches.csv). Ventanas de 8 s cada 10 s en [-30, +10] min
-respecto a SO, con Fpz-Cz → "Fpz" y Pz-Oz → "Pz" (posición del electrodo activo). Embeddings UBM tiny
-(media de tokens), sonda logística vigilia (W) vs sueño (S1-S4, R) con 5 pliegues por sujeto,
-P(sueño) fuera de pliegue como trayectoria; bisagra igual que H2a.
-Uso: python h2c_ubm.py DIR_SC SC-subjects.xls --out results/E6
+First valid night per subject (those in h2_noches.csv). 8 s windows every 10 s in [-30, +10] min
+relative to SO, with Fpz-Cz → "Fpz" and Pz-Oz → "Pz" (position of the active electrode). UBM tiny embeddings
+(token mean), logistic wake (W) vs sleep (S1-S4, R) probe with 5 subject-level folds,
+out-of-fold P(sleep) as the trajectory; hinge as in H2a.
+Usage: python h2c_ubm.py DIR_SC SC-subjects.xls --out results/E6
 """
 import argparse
 import datetime as dt
@@ -68,7 +68,7 @@ def main():
             raw.rename_channels({"EEG Fpz-Cz": "Fpz", "EEG Pz-Oz": "Pz"})
             raw.set_channel_types({"Fpz": "eeg", "Pz": "eeg"})
             raw.set_montage("standard_1005", verbose=False)
-            rel = np.arange(-30 * 60, 10 * 60 - W + 1e-9, STEP)          # inicio de ventana rel. SO
+            rel = np.arange(-30 * 60, 10 * 60 - W + 1e-9, STEP)          # window start rel. SO
             starts = (t_so + rel - c0).tolist()
             inp = ubm.proc(raw, starts=starts, duration=W)
             import torch

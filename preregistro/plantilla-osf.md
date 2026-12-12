@@ -1,43 +1,45 @@
-# Preregistro OSF: [código] [título]
+# OSF preregistration: [code] [title]
 
-Sigue la estructura de la plantilla "OSF Preregistration". Rellenar entera antes del primer dato real; copiar al formulario de OSF y pegar aquí el enlace y la fecha de registro.
+> English translation. The original (Spanish) is [es/plantilla-osf.md](es/plantilla-osf.md). New preregistrations are written in English.
 
-- **Estado:** borrador | registrado (enlace OSF, fecha) | en curso | cerrado
-- **Protocolo de referencia:** [docs/05-experimentos.md](../docs/05-experimentos.md#)
+Follows the structure of the "OSF Preregistration" template. Fill it in completely before the first real data point; copy it into the OSF form and paste the link and registration date here.
 
-## 1. Información del estudio
-- **Título:**
-- **Autores:** (alias o nombres, según consientan)
-- **Descripción:**
-- **Hipótesis:** (confirmatorias, numeradas, con dirección)
+- **Status:** draft | registered (OSF link, date) | in progress | closed
+- **Reference protocol:** [docs/05-experimentos.md](../docs/05-experimentos.md#)
 
-## 2. Diseño
-- **Tipo de estudio:** experimento | datos existentes | observacional
-- **Ciego:**
-- **Diseño:** (condiciones, intra/inter)
-- **Aleatorización:** (por máquina: TRNG o `secrets`; nunca humana)
+## 1. Study information
+- **Title:**
+- **Authors:** (aliases or names, as they consent)
+- **Description:**
+- **Hypotheses:** (confirmatory, numbered, with direction)
 
-## 3. Muestreo
-- **¿Datos existentes?:** no / sí (indicar si ya se han mirado)
-- **Procedimiento de recogida:**
-- **Tamaño muestral (N):**
-- **Justificación del N:** (análisis de potencia: efecto mínimo, α, potencia)
-- **Regla de parada:**
+## 2. Design
+- **Study type:** experiment | existing data | observational
+- **Blinding:**
+- **Design:** (conditions, within/between)
+- **Randomisation:** (by machine: TRNG or `secrets`; never by a human)
+
+## 3. Sampling
+- **Existing data?:** no / yes (state whether they have already been looked at)
+- **Collection procedure:**
+- **Sample size (N):**
+- **Justification of N:** (power analysis: minimum effect, α, power)
+- **Stopping rule:**
 
 ## 4. Variables
-- **Manipuladas:**
-- **Medidas:**
-- **Índices:**
+- **Manipulated:**
+- **Measured:**
+- **Indices:**
 
-## 5. Plan de análisis
-- **Modelo estadístico:** (una prueba primaria)
-- **Transformaciones:**
-- **Criterio de inferencia:** p (α) y Bayes factor con prior declarado
-- **Exclusión de datos:**
-- **Datos faltantes:**
-- **Análisis exploratorios:** (se reportan como tales)
+## 5. Analysis plan
+- **Statistical model:** (one primary test)
+- **Transformations:**
+- **Inference criterion:** p (α) and Bayes factor with declared prior
+- **Data exclusion:**
+- **Missing data:**
+- **Exploratory analyses:** (reported as such)
 
-## 6. Otros
-- **Controles de origen común / estímulo compartido:**
-- **Software y versiones:** (modelo, pesos, capa si aplica)
-- **Publicación:** datos crudos + código + hash del preregistro
+## 6. Other
+- **Common-origin / shared-stimulus controls:**
+- **Software and versions:** (model, weights, layer if applicable)
+- **Publication:** raw data + code + hash of the preregistration

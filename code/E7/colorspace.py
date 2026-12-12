@@ -1,4 +1,4 @@
-"""Distancias físicas de referencia (RGB, CIELAB, CIEDE2000) a partir de códigos hex."""
+"""Physical reference distances (RGB, CIELAB, CIEDE2000) from hex codes."""
 import numpy as np
 
 

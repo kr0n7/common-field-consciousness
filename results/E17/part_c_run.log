@@ -1,0 +1,7 @@
+independent_noise (neg. control) {'psi_mean': np.float64(-0.0), 'ci95': [-6.177193881446406e-05, 2.048959334901013e-06], 'raw_mean': np.float64(-0.0005), 'macro_mean': np.float64(0.5495), 'positive': False, 'nonpositive': True}
+parity (pos. control) {'psi_mean': np.float64(0.5305), 'ci95': [0.5292953232321703, 0.5317994082579772], 'raw_mean': np.float64(0.5301), 'macro_mean': np.float64(0.499), 'positive': True, 'nonpositive': False}
+ising_T1.5 {'psi_mean': np.float64(0.0), 'ci95': [0.0, 0.0], 'raw_mean': np.float64(0.0), 'macro_mean': np.float64(0.5), 'positive': False, 'nonpositive': True}
+ising_Tc2.269 {'psi_mean': np.float64(-30.5723), 'ci95': [-30.71381388967327, -30.430750995495657], 'raw_mean': np.float64(-30.5727), 'macro_mean': np.float64(0.5002), 'positive': False, 'nonpositive': True}
+ising_T3.5 {'psi_mean': np.float64(-1.7423), 'ci95': [-1.7554441271787118, -1.7291878843194706], 'raw_mean': np.float64(-1.7428), 'macro_mean': np.float64(0.5187), 'positive': False, 'nonpositive': True}
+majority_modular {'psi_mean': np.float64(0.0), 'ci95': [0.0, 0.0], 'raw_mean': np.float64(0.0), 'macro_mean': np.float64(0.5), 'positive': False, 'nonpositive': True}
+majority_random_regular {'psi_mean': np.float64(0.0), 'ci95': [0.0, 0.0], 'raw_mean': np.float64(0.0), 'macro_mean': np.float64(0.3), 'positive': False, 'nonpositive': True}

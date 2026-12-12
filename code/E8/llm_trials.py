@@ -1,14 +1,14 @@
-"""E8-A con instancias LLM: plan de ensayos, prompts, backends y conversión a CSV para chsh.py.
+"""E8-A with LLM instances: trial plan, prompts, backends and conversion to CSV for chsh.py.
 
-Cada lado recibe SOLO su prompt (sin canal, sin historial). Dos instancias = dos
-servidores Ollama distintos (OLLAMA_A, OLLAMA_B), con semillas de muestreo de
-RNG independientes por lado. El stub determinista sirve de prueba en seco (|S| <= 2).
+Each side receives ONLY its prompt (no channel, no history). Two instances = two
+different Ollama servers (OLLAMA_A, OLLAMA_B), with sampling seeds from
+independent RNGs per side. The deterministic stub serves as a dry run (|S| <= 2).
 
-Uso:
-  python llm_trials.py --n 400 --out ensayos_stub.csv                       # prueba en seco
+Usage:
+  python llm_trials.py --n 400 --out ensayos_stub.csv                       # dry run
   python llm_trials.py --backend ollama --model qwen2.5:1.5b \\
-      --questions ../../results/E8/preguntas_fijadas.json --n 10000 --out ensayos.csv   # reanuda si existe
-Preguntas: las fija pilot.py (regla preregistrada) en results/E8/preguntas_fijadas.json.
+      --questions ../../results/E8/preguntas_fijadas.json --n 10000 --out ensayos.csv   # resumes if it exists
+Questions: fixed by pilot.py (preregistered rule) in results/E8/preguntas_fijadas.json.
 """
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ import urllib.request
 
 import numpy as np
 
-QUESTIONS = {  # provisionales (solo stub); la corrida real usa --questions
+QUESTIONS = {  # provisional (stub only); the real run uses --questions
     ("A", 0): ("Elige una palabra: ¿luz o sombra?", "luz", "sombra"),
     ("A", 1): ("Elige una palabra: ¿río o piedra?", "río", "piedra"),
     ("B", 0): ("Elige una palabra: ¿día o noche?", "día", "noche"),
@@ -35,14 +35,14 @@ SYS = "Answer with one word only."
 
 
 def plan(n, seed=20261210):
-    """Ajustes de dos RNG independientes (semillas distintas por lado)."""
+    """Settings from two independent RNGs (different seeds per side)."""
     ra = np.random.default_rng([seed, 1])
     rb = np.random.default_rng([seed, 2])
     return ra.integers(0, 2, n), rb.integers(0, 2, n)
 
 
 def sampling_seeds(n, seed=20261210):
-    """Semillas de muestreo del modelo, independientes por lado y de los ajustes."""
+    """Model sampling seeds, independent per side and of the settings."""
     return (np.random.default_rng([seed, 3]).integers(0, 2**31, n),
             np.random.default_rng([seed, 4]).integers(0, 2**31, n))
 
@@ -65,7 +65,7 @@ def score(side, setting, text, questions=QUESTIONS):
 
 
 def stub_respond(p, seed=None):
-    """Modelo determinista compartido: respuesta = función fija del prompt."""
+    """Shared deterministic model: answer = fixed function of the prompt."""
     words = p.split("¿")[1].rstrip("?").split(" o ")
     return words[hashlib.sha256(p.encode()).digest()[0] % 2]
 
@@ -94,7 +94,7 @@ def ollama_responder(model, host, temperature=1.0):
 
 def run(n, respond_a=stub_respond, respond_b=stub_respond, out="ensayos.csv",
         questions=QUESTIONS, template=TEMPLATE, log=False):
-    """Escribe t,a,b,x,y (+ textos crudos). Reanuda si `out` existe."""
+    """Writes t,a,b,x,y (+ raw texts). Resumes if `out` exists."""
     a, b = plan(n)
     sa, sb = sampling_seeds(n)
     done = 0

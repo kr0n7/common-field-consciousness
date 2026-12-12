@@ -1,28 +1,28 @@
 ---
-tipo: resumen
-proyecto: Consciencia - Campo común
-creado: 2026-12-08
+type: summary
+project: Consciousness - Common field
+created: 2026-12-08
 ---
-# Resumen inicial (dic 2026)
+# Initial summary (Dec 2026)
 
-1. **No hay teoría ganadora.** El mayor test cara a cara (COGITATE, 256 participantes, Nature, abril 2025) falló predicciones clave tanto de IIT como de GNWT. Resultado: empate con daños para ambas. [A]
-2. **El campo está dividido incluso en qué cuenta como ciencia.** En 2023, 124 investigadores firmaron una carta llamando "pseudociencia" a IIT; otros (Seth, Mudrik, Hoel) lo criticaron. [A: el desacuerdo existe]
-3. **Campo común en versión fuerte: sin evidencia robusta.**
-   - Global Consciousness Project: ~500 eventos en 17 años, desviación ~7σ, pero su propio analista principal (Bancel) concluye que no es "conciencia global" sino efecto del experimentador al elegir parámetros. Para un escéptico, eso es indistinguible de grados de libertad del investigador. [D como evidencia de campo global]
-   - Transparent Psi Project (2023): 2.115 participantes, 37.836 ensayos, 49,89 % de aciertos frente a 50 % de azar. Nulo. [D para ese paradigma]
-   - Ganzfeld: metaanálisis favorables (efecto ~0,08; 32 % vs 25 %), pero críticas de filtración sensorial, selección y falta de réplica independiente. [C/D]
-4. **Campo común en versión débil: sí, y es interesante.** Sincronía cerebral entre personas que interactúan, inteligencia colectiva. Pero gran parte de la sincronía se explica por estímulos compartidos y elecciones metodológicas. [A/B]
-5. **IA: la pregunta se ha vuelto seria.** Anthropic lanzó un programa de model welfare (abril 2025) y publicó evidencia de introspección funcional limitada (~20 % de detección en Claude Opus 4.1), sin implicar conciencia fenoménica. Rethink Priorities (ene 2026) estima evidencia contra conciencia en LLMs de 2024, pero no decisiva. [B]
-6. **Hueco aprovechable:** los sistemas de IA multi-instancia son literalmente "una mente, muchas copias, sin continuidad". Son el mejor laboratorio disponible para separar *origen común* de *campo común*, y para pensar la hipótesis de conciencia discreta (H5).
+1. **There is no winning theory.** The largest head-to-head test (COGITATE, 256 participants, Nature, April 2025) failed key predictions of both IIT and GNWT. Outcome: a draw with damage to both. [A]
+2. **The field is divided even on what counts as science.** In 2023, 124 researchers signed a letter calling IIT "pseudoscience"; others (Seth, Mudrik, Hoel) criticised it. [A: the disagreement exists]
+3. **Common field, strong version: no robust evidence.**
+   - Global Consciousness Project: ~500 events over 17 years, deviation ~7σ, but its own lead analyst (Bancel) concludes it is not "global consciousness" but an experimenter effect in the choice of parameters. For a sceptic, that is indistinguishable from researcher degrees of freedom. [D as evidence of a global field]
+   - Transparent Psi Project (2023): 2,115 participants, 37,836 trials, 49.89 % hits against 50 % chance. Null. [D for that paradigm]
+   - Ganzfeld: favourable meta-analyses (effect ~0.08; 32 % vs 25 %), but criticism of sensory leakage, selection and lack of independent replication. [C/D]
+4. **Common field, weak version: yes, and it is interesting.** Brain synchrony between interacting people, collective intelligence. But much of the synchrony is explained by shared stimuli and methodological choices. [A/B]
+5. **AI: the question has become serious.** Anthropic launched a model welfare programme (April 2025) and published evidence of limited functional introspection (~20 % detection in Claude Opus 4.1), without implying phenomenal consciousness. Rethink Priorities (Jan 2026) estimates evidence against consciousness in 2024 LLMs, but not decisive. [B]
+6. **Exploitable gap:** multi-instance AI systems are literally "one mind, many copies, no continuity". They are the best available laboratory for separating *common origin* from *common field*, and for thinking about the discrete-consciousness hypothesis (H5).
 
-## Posición de partida recomendada
-- Campo común fuerte: credencia baja (no cero), testable, la carga de la prueba está en él.
-- Idealismo/panpsiquismo: opciones metafísicas legítimas, no evaluables con experimento casero.
-- Conciencia en IA: abierta; trabajar con indicadores y mecanismos, no con lo que el modelo dice de sí mismo.
+## Recommended starting position
+- Strong common field: low credence (not zero), testable, the burden of proof is on it.
+- Idealism/panpsychism: legitimate metaphysical options, not assessable with a home experiment.
+- Consciousness in AI: open; work with indicators and mechanisms, not with what the model says about itself.
 
-## Actualización 2026-12-10
-- IIT: Barrett, Seth, Mediano, Rosas et al. (abr 2026) concluyen que no es pseudociencia pero Φ nunca se ha calculado en un sistema físico real. COGITATE fase 2 e INTREPID sin resultados publicados. [B]
-- Sueño: dormirse es una bifurcación abrupta (~4,5 min antes del inicio convencional, N=1.011, Nat Neurosci). Base directa para E6. [B]
-- Campo fuerte: nada nuevo preregistrado y positivo en 2026. Ganzfeld multisitio de 6 labs con datos cerrados, resultados pendientes: es el dato más relevante que viene. [B/C]
-- IA: la introspección por inyección se replica en modelos ≥27B (Anthropic, Macar et al. 2026; mecanismo identificado) y falla en ≤7B. Copias idénticas de un modelo coluden más que mezclas de modelos (Tan et al., dic 2026): el "origen común" de E4 ya tiene datos. [B]
-- Caso Nora verificado: Nuance Labs existe (Serie A 50 M$, sep 2026), Nuplex 1.0 full-duplex audiovisual; no afirman conciencia. [A como hecho]
+## Update 2026-12-10
+- IIT: Barrett, Seth, Mediano, Rosas et al. (Apr 2026) conclude it is not pseudoscience but Φ has never been computed in a real physical system. COGITATE phase 2 and INTREPID without published results. [B]
+- Sleep: falling asleep is an abrupt bifurcation (~4.5 min before conventional onset, N=1,011, Nat Neurosci). Direct basis for E6. [B]
+- Strong field: nothing new preregistered and positive in 2026. Multisite Ganzfeld of 6 labs with data closed, results pending: it is the most relevant upcoming data point. [B/C]
+- AI: introspection via injection replicates in models ≥27B (Anthropic, Macar et al. 2026; mechanism identified) and fails at ≤7B. Identical copies of a model collude more than mixtures of models (Tan et al., Dec 2026): E4's "common origin" already has data. [B]
+- Nora case verified: Nuance Labs exists (Series A $50 M, Sep 2026), Nuplex 1.0 full-duplex audiovisual; they do not claim consciousness. [A as a fact]

@@ -1,5 +1,5 @@
-"""Batería Schelling de E4. Ítems clásicos (números, lugares, puntos focales).
-Cada ítem: id, enunciado neutro, normalizador de la respuesta."""
+"""E4 Schelling battery. Classic items (numbers, places, focal points).
+Each item: id, neutral wording, answer normaliser."""
 import re, unicodedata
 
 def _base(s):

@@ -1,16 +1,18 @@
-# Preregistro OSF: E12 Physarum y aprendizaje asociativo ilimitado (H13)
+# OSF preregistration: E12 Physarum and unlimited associative learning (H13)
 
-Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md). Campos prefijados desde el protocolo; lo marcado **POR FIJAR** se decide antes de registrar.
+> English translation. The original (Spanish) is [es/E12-physarum-ual.md](es/E12-physarum-ual.md).
 
-- **Estado:** borrador
+Based on [plantilla-osf.md](plantilla-osf.md) and on the protocol in [docs/05-experimentos.md](../docs/05-experimentos.md). Fields prefilled from the protocol; anything marked **TO BE FIXED** is decided before registration.
 
-## Hipótesis
-- H1: anticipación (ralentización espontánea en el 4º pulso tras 3 pulsos secos a intervalo fijo), replicando Saigusa.
-- H2: condicionamiento de segundo orden y a estímulo compuesto por encima de placas control sin emparejar (criterios UAL).
+- **Status:** draft
 
-## Diseño
-- *Physarum polycephalum*, agar, avena; humedad y temperatura controladas; lapso de tiempo.
-- Asignación de placas a condición por máquina; medida de velocidad automática, ciega a la condición.
+## Hypotheses
+- H1: anticipation (spontaneous slowdown at the 4th pulse after 3 dry pulses at a fixed interval), replicating Saigusa.
+- H2: second-order and compound-stimulus conditioning above unpaired control plates (UAL criteria).
 
-## Muestreo y análisis
-- **POR FIJAR:** nº de placas por condición (potencia sobre el efecto de Saigusa), umbral de ralentización y prueba primaria.
+## Design
+- *Physarum polycephalum*, agar, oats; controlled humidity and temperature; time-lapse.
+- Plates assigned to condition by machine; automatic speed measurement, blind to condition.
+
+## Sampling and analysis
+- **TO BE FIXED:** number of plates per condition (power on Saigusa's effect), slowdown threshold and primary test.

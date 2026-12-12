@@ -1,8 +1,8 @@
-"""E6 · H1: ¿el EEG de los últimos 24 s antes del despertar separa experiencia de no experiencia?
+"""E6 · H1: does the EEG of the last 24 s before awakening separate experience from no experience?
 
-Datos: DREAM (Monash), Tononi Serial Awakenings (primario) y Zhang & Wamsley 2019 (réplica, NREM).
-Análisis fijado en preregistro/E6-sueno-discontinuidad.md (2026-12-11).
-Uso: python h1_dream.py features DIR_TONONI DIR_ZHANG --out results/E6
+Data: DREAM (Monash), Tononi Serial Awakenings (primary) and Zhang & Wamsley 2019 (replication, NREM).
+Analysis fixed in preregistro/E6-sueno-discontinuidad.md (2026-12-11).
+Usage: python h1_dream.py features DIR_TONONI DIR_ZHANG --out results/E6
      python h1_dream.py stats --out results/E6 [--perm 1000]
 """
 from __future__ import annotations
@@ -45,12 +45,12 @@ def load(path, kind):
         return None
     raw.filter(0.5, 45.0, verbose=False)
     v = raw.get_data().var(axis=1)
-    raw.info["bads"] = [c for c, x in zip(raw.ch_names, v) if x > 5 * np.median(v) or x < 1e-3 * np.median(v)]  # alta o plana (Cz de referencia)
+    raw.info["bads"] = [c for c, x in zip(raw.ch_names, v) if x > 5 * np.median(v) or x < 1e-3 * np.median(v)]  # high or flat (reference Cz)
     if raw.info["bads"]:
         raw.interpolate_bads(reset_bads=True, verbose=False)
     raw.set_eeg_reference("average", verbose=False)
     raw.resample(250.0 if kind == "tononi" else 200.0, verbose=False)
-    return raw  # registro entero preprocesado; last24() recorta los últimos 24 s
+    return raw  # whole recording preprocessed; last24() cuts the last 24 s
 
 
 def last24(raw):
@@ -65,7 +65,7 @@ def bandpower(raw):
 
 
 def nearest(raw, names):
-    """Canal con ese nombre si existe; si no, el más cercano (euclídeo, coordenadas de cabeza)."""
+    """Channel with that name if it exists; otherwise the closest one (Euclidean, head coordinates)."""
     pos = np.array([raw.info["chs"][i]["loc"][:3] for i in range(len(raw.ch_names))])
     ref = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
     return [raw.ch_names.index(n) if n in raw.ch_names
@@ -86,8 +86,8 @@ class UBM:
         self.enc = load_encoder("tiny", device="eeg", revision=UBM_REV)
 
     def __call__(self, raw):
-        """Ventanas de 8 s en los últimos 24 s; se pasa el registro entero para que el
-        filtro paso alto del procesador (0,1 Hz, FIR 33 s) tenga margen."""
+        """8 s windows in the last 24 s; the whole recording is passed so that the
+        processor's high-pass filter (0.1 Hz, 33 s FIR) has margin."""
         import torch
 
         e = raw.times[-1] - 1.0 / raw.info["sfreq"]
@@ -184,7 +184,7 @@ def stats(a):
         if name == "zhang":
             st = pd.get_dummies(f["stage"].astype(str)).to_numpy(float)
             r["solo_estadio"] = test(st, y, g, a.perm)
-        # zona caliente posterior: delta exp < no exp, prueba de signo por sujeto
+        # posterior hot zone: delta exp < no exp, sign test per subject
         d = []
         for s in np.unique(g):
             m = g == s

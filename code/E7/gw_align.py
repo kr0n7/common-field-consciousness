@@ -1,8 +1,8 @@
-"""Alineación no supervisada (Gromov-Wasserstein entrópico) entre dos matrices de disimilitud.
+"""Unsupervised alignment (entropic Gromov-Wasserstein) between two dissimilarity matrices.
 
-Sigue el procedimiento de Kawakita et al. 2024 (Sci Rep 14:15917): barrido de epsilon,
-se elige el plan con menor distancia GW, y se mide el acierto top-k contra la identidad
-(las etiquetas solo se usan para evaluar, nunca para alinear).
+Follows the procedure of Kawakita et al. 2024 (Sci Rep 14:15917): epsilon sweep,
+the plan with the lowest GW distance is chosen, and top-k accuracy is measured against the identity
+(labels are only used for evaluation, never for alignment).
 """
 import numpy as np
 import ot
@@ -16,7 +16,7 @@ def _norm(D):
 
 
 def gw_align(D1, D2, eps_grid=None, n_init=6, seed=0):
-    """Devuelve (plan óptimo, distancia GW, eps elegido)."""
+    """Returns (optimal plan, GW distance, chosen eps)."""
     D1, D2 = _norm(D1), _norm(D2)
     n = len(D1)
     p = q = np.ones(n) / n
@@ -40,7 +40,7 @@ def gw_align(D1, D2, eps_grid=None, n_init=6, seed=0):
 
 
 def _rand_plan(n, rng):
-    """Plan inicial aleatorio con marginales uniformes (Sinkhorn sobre coste aleatorio)."""
+    """Random initial plan with uniform marginals (Sinkhorn over a random cost)."""
     M = rng.random((n, n))
     return ot.sinkhorn(np.ones(n) / n, np.ones(n) / n, M, 0.1)
 
@@ -52,7 +52,7 @@ def topk(T, k=1):
 
 
 def shuffle_null(D2, rng):
-    """Nulo: permuta los valores del triángulo superior (destruye la estructura, conserva la distribución)."""
+    """Null: permutes the values of the upper triangle (destroys the structure, keeps the distribution)."""
     n = len(D2)
     iu = np.triu_indices(n, 1)
     v = np.asarray(D2)[iu].copy()

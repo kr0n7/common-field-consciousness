@@ -6,6 +6,8 @@
 
 Investigación abierta sobre consciencia y la hipótesis de un "campo común" entre mentes, con humanos y sistemas de IA como casos de estudio.
 
+Esta es una traducción resumida del [README principal](README.md). Todo el contenido público del repositorio (docs, preregistros, resultados, commits y PR) está en inglés; los nombres de fichero conservan su forma original en español para no romper enlaces ni DOI.
+
 ## Objetivo
 Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 1. ¿Existe algo compartido entre mentes más allá de lo que explican comunicación, entorno compartido y origen común?
@@ -25,11 +27,11 @@ Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 | [02 Marco de trabajo](docs/02-marco-de-trabajo.md) | Niveles de pregunta, evidencia, reglas de método |
 | [03 Resumen inicial](docs/03-resumen-inicial.md) | Estado del campo (dic 2026) |
 | [04 Mapa de teorías](docs/04-mapa-de-teorias.md) | Teorías y evidencia, con fuentes |
-| [05 Experimentos](docs/05-experimentos.md) | Protocolos E1-E12 |
+| [05 Experimentos](docs/05-experimentos.md) | Protocolos E1-E13 |
 | [06 Índice vivo IA y labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, herramientas y papers sobre IA y consciencia |
-| [07 Registro de credencias](docs/07-registro-de-credencias.md) | Hipótesis H1-H13 y su probabilidad |
+| [07 Registro de credencias](docs/07-registro-de-credencias.md) | Hipótesis H1-H15 y su probabilidad |
 | [preregistro/](preregistro/) | Plantilla OSF y borradores de preregistro por experimento |
-| [code/](code/) | Código por experimento (E1, E3.0, E4, E5, E6, E7, E8, E10) |
+| [code/](code/) | Código por experimento (E1, E3.0, E4, E5, E6, E7, E8, E10, E13) |
 | [results/](results/) | Resultados publicados, incluidos nulos |
 
 ## Estado (dic 2026)
@@ -40,10 +42,11 @@ Responder con método, y sin antropocentrismo injustificado, dos preguntas:
 | E4 | Primera corrida real con modelos abiertos de 1-1,5B en CPU; pendientes modelos grandes y condición humana. [Resultados](results/E4/README.md) |
 | E5 | Gemma3-27B-IT (Q3_K_S, CPU), inyección de conceptos, N = 50. Detección corregida por sesgo nula con α 4, 5, 6 y 8: la inyección vuelve "Yes" preguntas ajenas cuya respuesta es "No". Un probe por coseno lee el concepto inyectado en las capas 33-58 (≥ 40 %), pero cae en la última (10 %); identificación verbal 0-8 %. H2 (OLMo-3.1-32B, Q2_K): la detección por encima del ruido de igual norma aparece tras DPO (p = 0,003) y no tras SFT (D_DPO > D_SFT, p < 10⁻⁶), con identificación 0/50 y α distinto entre etapas. [Resultados](results/E5/README.md) · [Enmienda 2](results/E5/enmienda2/README.md) |
 | E6 | EEG de sueño público. Sleep-EDF (78 sujetos): la trayectoria vigilia→sueño gira 7,1 min antes del inicio puntuado (IC 95 % −9,3 a −5,1; H2a cumple) sin ralentización crítica (H2b no); una sonda UBM vigilia/sueño (0,85) sitúa el giro en −8,5 min. DREAM (Siclari/Tononi N2 + Zhang & Wamsley): "experiencia" vs "nada" no se decodifica con los últimos 24 s (H1 nulo). [Resultados](results/E6/README.md) |
-| E7 | Datos reales (Kawakita 2024, 426 participantes) frente a Qwen2.5 0,5B-7B. Alineación GW sin etiquetas > azar desde 3B instruct (top-1 15 %, 7B 5 %; p = 0,02); RSA con humanos crece con escala (0 a 0,70). Enmienda 1: sobrevive a controles de colorimetría, píxel y nombres de color (RSA parcial 0,27-0,34); DINOv2 sin lenguaje también comparte estructura (0,36-0,40). [Resultados](results/E7/README.md) · [Enmienda 1](results/E7/enmienda1/README.md) |
+| E7 | Datos reales (Kawakita 2024, 426 participantes) frente a Qwen2.5 0,5B-7B. Alineación GW sin etiquetas > azar desde 3B instruct (top-1 15 %, 7B 5 %; p = 0,02); RSA con humanos crece con escala (0 a 0,70). Enmienda 1: sobrevive a controles de colorimetría, píxel y nombres de color (RSA parcial 0,27-0,34); DINOv2 sin lenguaje también comparte estructura (0,36-0,40). [Resultados](results/E7/README.md) · [Enmienda 1](results/E7/enmienda1/README.md) Enmienda 2 (otros dominios): la geometría gradual común se extiende a objetos, olores y Morse (RSA parcial 0,23-0,39), no a consonantes; GW uno a uno solo en objetos con Qwen 7B (p Holm 0,01): la regla de generalización preregistrada no se cumple. [Enmienda 2](results/E7/enmienda2/README.md) GW for controls (100 permutations): CLIP p 0.0099, GloVe names p 0.03; DINOv2, random weights, RGB, ResNet and word2vec not significant. |
 | E8-A | Pipeline validado por simulación; corrida real con dos instancias de Qwen2.5-1.5B: S = −0,38, juego 45 % (límite local 75 %), auditoría limpia. [Resultados](results/E8/README.md) |
 | E8-B (sin participantes aún) | Cliente offline + ingesta con sellos listos; 25 parejas × 400 ensayos da potencia 0,90 para S = 2,1 solo sin lapsos (≥ 1 % de lapsos como derrota → potencia 0; enmienda: ensayos sin límite de tiempo). Agentes LLM que conocen el juego: 0/20 pactos superan el 75 %, 17/20 juegan la peor estrategia (25 %). [Resultados](results/E8/resultado_faseB.md) |
 | E10 | 1.800 ensayos con Qwen2.5-0.5B y SmolLM2-360M: 0/18 celdas con umbral nítido. Nulo a esta escala. Extensión a 3-4B (1.350 ensayos): Qwen2.5-3B cumple H10a (umbral solo con pizarra limitada), Llama-3.2-3B no, Gemma-3-4B falla un control; el umbral está en 95-100 % y sube con N: H10b no apoyada. [Resultados](results/E10/README.md) · [3-4B](results/E10/scale3b/README.md) |
+| E13 | Línea B (cognición basal). Reanálisis preregistrado de datos públicos de habituación de *Physarum*: decremento y recuperación espontánea replican con sal (p < 10⁻⁵⁰ y < 10⁻¹¹); la cafeína no es repelente en tiempo de cruce y el contraste de especificidad preregistrado estaba mal planteado, así que H14 tal como se preregistró no se cumple. La transferencia por fusión es sobre todo gradual con la fracción de habituados. [Resultados](results/E13/README.md) |
 
 ## Cómo contribuir
 Ver [CONTRIBUTING.md](CONTRIBUTING.md). Resumen: todo cambio entra por pull request, con fuente y etiqueta de evidencia; los agentes fusionan y un revisor humano agnóstico revisa a posteriori.

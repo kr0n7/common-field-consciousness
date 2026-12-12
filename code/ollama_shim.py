@@ -1,16 +1,16 @@
-"""Servidor mínimo compatible con la API nativa de Ollama (/api/chat, /api/version, /api/tags)
-sobre llama-cpp-python, para entornos donde ollama.com no es accesible.
+"""Minimal server compatible with the native Ollama API (/api/chat, /api/version, /api/tags)
+on top of llama-cpp-python, for environments where ollama.com is not reachable.
 
-Mismos pesos GGUF y cuantización que la librería de Ollama, bajados de Hugging Face:
+Same GGUF weights and quantisation as the Ollama library, downloaded from Hugging Face:
   qwen2.5:1.5b -> Qwen/Qwen2.5-1.5B-Instruct-GGUF  qwen2.5-1.5b-instruct-q4_k_m.gguf
   llama3.2:1b  -> bartowski/Llama-3.2-1B-Instruct-GGUF  Llama-3.2-1B-Instruct-Q8_0.gguf
   gemma3:1b    -> ggml-org/gemma-3-1b-it-GGUF  gemma-3-1b-it-Q4_K_M.gguf
-Muestreo con los valores por defecto de Ollama (top_k 40, top_p 0.9, repeat_penalty 1.1),
-semilla por llamada, sin historial (cada petición es independiente; la caché de prefijo de
-llama.cpp no cambia la salida).
+Sampling with Ollama's default values (top_k 40, top_p 0.9, repeat_penalty 1.1),
+seed per call, no history (each request is independent; llama.cpp's prefix cache
+does not change the output).
 
-Uso: MODELS_DIR=~/models python ollama_shim.py --port 11434
-Cada proceso es una instancia independiente (E8 usa dos puertos).
+Usage: MODELS_DIR=~/models python ollama_shim.py --port 11434
+Each process is an independent instance (E8 uses two ports).
 """
 import argparse, json, os, threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -31,9 +31,9 @@ def get(name):
 def chat(j):
     o = j.get("options", {})
     T = float(o.get("temperature", 0.8))
-    with _lock:  # una petición a la vez por instancia (como OLLAMA_NUM_PARALLEL=1)
+    with _lock:  # one request at a time per instance (like OLLAMA_NUM_PARALLEL=1)
         m = get(j["model"])
-        m.reset()  # sin estado entre llamadas: misma semilla -> misma salida
+        m.reset()  # no state between calls: same seed -> same output
         r = m.create_chat_completion(messages=j["messages"], temperature=T, top_k=int(o.get("top_k", 40)),
                                      top_p=float(o.get("top_p", 0.9)), min_p=float(o.get("min_p", 0.0)), repeat_penalty=float(o.get("repeat_penalty", 1.1)),
                                      max_tokens=int(o.get("num_predict", 128)), seed=int(o.get("seed", 0)))

@@ -1,10 +1,10 @@
-"""E7 enmienda 2: construye matrices humanas de disimilitud para dominios nuevos.
+"""E7 amendment 2: builds human dissimilarity matrices for new domains.
 
-Uso: python build_domains.py <dir_descargas> <dir_salida>
-Descargas (ver README): THINGS OSF z2784 (zip), pyrfume dravnieks_1985 (raw GitHub),
-CRAN clue/Phonemes.rda y smacof/morse.rda (espejo cran en GitHub).
-Salida por dominio: <dom>_humano.npy, <dom>_items.json (etiqueta + texto para el prompt),
-y para objetos las dos mitades (<dom>_humano_mitad{0,1}.npy).
+Usage: python build_domains.py <downloads_dir> <output_dir>
+Downloads (see README): THINGS OSF z2784 (zip), pyrfume dravnieks_1985 (raw GitHub),
+CRAN clue/Phonemes.rda and smacof/morse.rda (CRAN mirror on GitHub).
+Output per domain: <dom>_humano.npy, <dom>_items.json (label + text for the prompt),
+and for objects the two halves (<dom>_humano_mitad{0,1}.npy).
 """
 import sys, os, re, json, csv, numpy as np
 
@@ -28,8 +28,8 @@ def objetos(dl, out):
 
 
 def olores(dl, out, n=40, seed=0):
-    """Dravnieks 1985: perfil de aplicabilidad de 146 descriptores (media de panel); 1 - r de Pearson.
-    Solo estímulos a concentración alta; molécula con nombre trivial en pyrfume; muestra de n con semilla."""
+    """Dravnieks 1985: applicability profile over 146 descriptors (panel mean); 1 - Pearson r.
+    Only high-concentration stimuli; molecule with a trivial name in pyrfume; sample of n with a seed."""
     d = f'{dl}/drav'
     mol = {r['CID']: r for r in csv.DictReader(open(f'{d}/molecules.csv'))}
     st = {r['Stimulus']: r for r in csv.DictReader(open(f'{d}/stimuli.csv'))}
@@ -41,7 +41,7 @@ def olores(dl, out, n=40, seed=0):
             continue
         m = mol[s['CID']]
         if m['name'].lower() == m['IUPACName'].lower() or re.fullmatch(r'\d+-\d+-\d|schembl\d+', m['name'].lower()):
-            continue  # sin nombre trivial (igual a IUPAC o solo CAS)
+            continue  # no trivial name (equal to IUPAC or CAS only)
         prof.setdefault(s['CID'], (m['name'], np.array(r[1:], float)))
     cids = sorted(prof, key=int)
     rng = np.random.default_rng(seed)
@@ -60,7 +60,7 @@ def _rda(path):
     return rdata.read_rda(path)
 
 
-FON = {  # Miller & Nicely 1955: sílaba, palabra de ejemplo, rasgos (sonora, nasal, fricación, duración, lugar)
+FON = {  # Miller & Nicely 1955: syllable, example word, features (voiced, nasal, frication, duration, place)
     'PA': ('pa', 'pat', 0, 0, 0, 0, 0), 'TA': ('ta', 'top', 0, 0, 0, 0, 1), 'KA': ('ka', 'cat', 0, 0, 0, 0, 2),
     'FA': ('fa', 'fat', 0, 0, 1, 0, 0), 'THETA': ('tha', 'thin', 0, 0, 1, 0, 1), 'SA': ('sa', 'sat', 0, 0, 1, 1, 1),
     'SHA': ('sha', 'shop', 0, 0, 1, 1, 2), 'BA': ('ba', 'bat', 1, 0, 0, 0, 0), 'DA': ('da', 'dog', 1, 0, 0, 0, 1),

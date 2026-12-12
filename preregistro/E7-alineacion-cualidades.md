@@ -1,44 +1,46 @@
-# Preregistro OSF: E7 Alineación no supervisada de cualidades (H7)
+# OSF preregistration: E7 Unsupervised alignment of qualities (H7)
 
-Basado en [plantilla-osf.md](plantilla-osf.md) y en el protocolo de [docs/05-experimentos.md](../docs/05-experimentos.md). Campos prefijados desde el protocolo; lo marcado **POR FIJAR** se decide antes de registrar.
+> English translation. The original (Spanish) is [es/E7-alineacion-cualidades.md](es/E7-alineacion-cualidades.md). If the two differ, the Spanish original is the record of what was fixed before data.
 
-- **Estado:** ejecutado 2026-12-10 con Qwen2.5 0,5B-7B (resultados y desviaciones en [results/E7](../results/E7/README.md))
+Based on [plantilla-osf.md](plantilla-osf.md) and on the protocol in [docs/05-experimentos.md](../docs/05-experimentos.md). Fields prefilled from the protocol; anything marked **TO BE FIXED** is decided before registration.
 
-## Hipótesis
-- H1: el emparejamiento GW sin etiquetas entre la matriz humana de 93 colores y la de un LLM acierta top-1 por encima del azar por permutación.
-- H2: el acierto crece con la escala del modelo.
-- H3 (exploratoria): base vs instruct, texto vs visión, y convergencia LLM↔LLM entre familias.
+- **Status:** run 2026-12-10 with Qwen2.5 0.5B-7B (results and deviations in [results/E7](../results/E7/README.md))
 
-## Datos
-- Humanos: matriz de similitud de Kawakita et al. 2024 (pública; declarar que no se ha analizado antes).
-- Modelos: Qwen 0,5B→72B o Gemma 1B→27B; similitud por pares 0-7, 3 repeticiones, T=0. **Fijado 2026-12-10:** Qwen2.5 0,5B/1,5B/3B/7B base e instruct (7B base no corrido por RAM).
+## Hypotheses
+- H1: label-free GW matching between the human 93-colour matrix and an LLM's matrix achieves top-1 accuracy above permutation chance.
+- H2: accuracy grows with model scale.
+- H3 (exploratory): base vs instruct, text vs vision, and LLM↔LLM convergence across families.
 
-## Análisis
-- Gromov-Wasserstein optimal transport (GWTune). Primario: acierto top-1 vs nulo por permutación. **Fijado 2026-12-10:** 50 permutaciones; ε en logspace(-4, -2, 8), 6 inicios; GW entrópico con POT en vez de GWTune.
-- Escala: pendiente de acierto vs log(parámetros).
+## Data
+- Humans: similarity matrix of Kawakita et al. 2024 (public; declare that it has not been analysed before).
+- Models: Qwen 0.5B→72B or Gemma 1B→27B; pairwise similarity 0-7, 3 repetitions, T=0. **Fixed 2026-12-10:** Qwen2.5 0.5B/1.5B/3B/7B base and instruct (7B base not run due to RAM).
 
-## Enmienda 1 (2026-12-10, registrada antes de calcular ningún control): ¿estructura común o herencia del lenguaje?
+## Analysis
+- Gromov-Wasserstein optimal transport (GWTune). Primary: top-1 accuracy vs permutation null. **Fixed 2026-12-10:** 50 permutations; ε in logspace(-4, -2, 8), 6 starts; entropic GW with POT instead of GWTune.
+- Scale: slope of accuracy vs log(parameters).
 
-Motivo: el positivo de Qwen2.5 3B/7B instruct (p = 0,02, el mínimo con 50 permutaciones) admite dos lecturas: (a) estructura relacional común, (b) el LLM copia la geometría que los humanos dejaron en el texto (nombres de color, hex↔nombre). CIELAB ya tiene RSA 0,76 con humanos, así que también hay que descontar la colorimetría.
+## Amendment 1 (2026-12-10, registered before computing any control): common structure or inheritance from language?
 
-### Matrices nuevas (código en `code/E7/controls.py`)
-- **Lingüísticas (sin imagen):** cada hex → nombre XKCD más cercano en CIELAB (lista de 949 nombres de la encuesta XKCD, vía matplotlib); vector = media de los vectores de palabra del nombre; distancia = 1 − coseno. Dos espacios: GloVe 300d (wiki-gigaword, `fse/glove-wiki-gigaword-300`) y word2vec 300d (Google News, `fse/word2vec-google-news-300`).
-- **Visión sin lenguaje:** DINOv2-small y DINOv2-base (autosupervisado, solo imágenes), parche uniforme 224×224 del color; CLS final; 1 − coseno.
-- **Visión con etiquetas:** ResNet-50 ImageNet (`microsoft/resnet-50`), vector agrupado.
-- **Visión con lenguaje:** CLIP ViT-B/32 (`openai/clip-vit-base-patch32`), `image_embeds`.
-- **Control de arquitectura:** DINOv2-small con pesos aleatorios (semilla 0).
+Reason: the positive result of Qwen2.5 3B/7B instruct (p = 0.02, the minimum with 50 permutations) admits two readings: (a) common relational structure, (b) the LLM copies the geometry that humans left in text (colour names, hex↔name). CIELAB already has RSA 0.76 with humans, so colorimetry must also be discounted.
 
-### Análisis
-1. **Precisión de p (GW):** mismo procedimiento que el original; nulo de hasta 1000 permutaciones con parada secuencial de Besag-Clifford a 20 excedencias (p = h/k si para; si no, (1+h)/1001). Para Qwen 3B/7B instruct, CIELAB, RGB y todos los controles.
-2. **RSA parcial (Spearman):** rangos del triángulo superior, residuos tras regresar covariables, Pearson entre residuos; p por test de Mantel (10 000 permutaciones conjuntas de filas/columnas de la matriz humana). Para cada matriz: parcial | CIELAB, y para los LLM además parcial | CIELAB + GloVe-nombres y | CIELAB + word2vec-nombres.
-3. **IC:** bootstrap por colores (1000 remuestreos) de RSA y RSA parcial.
+### New matrices (code in `code/E7/controls.py`)
+- **Linguistic (no image):** each hex → nearest XKCD name in CIELAB (list of 949 names from the XKCD survey, via matplotlib); vector = mean of the word vectors of the name; distance = 1 − cosine. Two spaces: GloVe 300d (wiki-gigaword, `fse/glove-wiki-gigaword-300`) and word2vec 300d (Google News, `fse/word2vec-google-news-300`).
+- **Vision without language:** DINOv2-small and DINOv2-base (self-supervised, images only), uniform 224×224 patch of the colour; final CLS; 1 − cosine.
+- **Vision with labels:** ResNet-50 ImageNet (`microsoft/resnet-50`), pooled vector.
+- **Vision with language:** CLIP ViT-B/32 (`openai/clip-vit-base-patch32`), `image_embeds`.
+- **Architecture control:** DINOv2-small with random weights (seed 0).
 
-### Reglas de decisión (α = 0,05)
-- **R1, ruta sin lenguaje:** DINOv2 (small o base) con GW p < 0,05 **o** RSA parcial | CIELAB > 0 con p < 0,05 → existe estructura compartida con humanos alcanzable sin lenguaje y más allá de la colorimetría.
-- **R2, herencia del lenguaje en el LLM:** si RSA parcial(LLM, humanos | CIELAB) > 0 (p < 0,05) y al añadir nombres (GloVe o word2vec) cae ≥ 50 % o pierde significación → lo extra-colorimétrico del LLM se explica por el lenguaje de nombres. Si se mantiene significativa y ≥ 50 % → estructura no explicada por colorimetría ni por nombres.
-- **R3, lenguaje ayuda a la visión:** CLIP − DINOv2 en RSA parcial | CIELAB con IC bootstrap que excluye 0.
-- **R4, ¿el LLM imita la física?:** RSA(LLM, CIELAB) frente a RSA(LLM, humanos); si la primera es mayor y la parcial | CIELAB es nula, el LLM ha aprendido colorimetría desde hex, no percepción humana.
-- Si los pesos aleatorios superan p < 0,05 en GW, R1 queda invalidada para ese modelo (sesgo de arquitectura/normalización).
+### Analysis
+1. **Precision of p (GW):** same procedure as the original; null of up to 1000 permutations with Besag-Clifford sequential stopping at 20 exceedances (p = h/k if it stops; otherwise (1+h)/1001). For Qwen 3B/7B instruct, CIELAB, RGB and all controls.
+2. **Partial RSA (Spearman):** ranks of the upper triangle, residuals after regressing covariates, Pearson between residuals; p by Mantel test (10,000 joint row/column permutations of the human matrix). For each matrix: partial | CIELAB, and for the LLMs also partial | CIELAB + GloVe-names and | CIELAB + word2vec-names.
+3. **CI:** bootstrap over colours (1000 resamples) of RSA and partial RSA.
 
-## Enmienda 2 (2026-12-11)
-Generalización a objetos (THINGS-48), olores (Dravnieks), consonantes (Miller-Nicely) y Morse (Rothkopf), y a Llama-3.2-3B y Gemma-3-4B: [E7-enmienda2-dominios.md](E7-enmienda2-dominios.md).
+### Decision rules (α = 0.05)
+- **R1, language-free route:** DINOv2 (small or base) with GW p < 0.05 **or** partial RSA | CIELAB > 0 with p < 0.05 → there is structure shared with humans reachable without language and beyond colorimetry.
+- **R2, inheritance from language in the LLM:** if partial RSA(LLM, humans | CIELAB) > 0 (p < 0.05) and adding names (GloVe or word2vec) makes it drop by ≥ 50 % or lose significance → the extra-colorimetric part of the LLM is explained by the language of names. If it stays significant and ≥ 50 % → structure not explained by colorimetry or names.
+- **R3, language helps vision:** CLIP − DINOv2 in partial RSA | CIELAB with a bootstrap CI excluding 0.
+- **R4, does the LLM imitate physics?:** RSA(LLM, CIELAB) vs RSA(LLM, humans); if the former is larger and the partial | CIELAB is null, the LLM has learned colorimetry from hex, not human perception.
+- If random weights reach p < 0.05 in GW, R1 is invalidated for that model (architecture/normalisation bias).
+
+## Amendment 2 (2026-12-11)
+Generalisation to objects (THINGS-48), odours (Dravnieks), consonants (Miller-Nicely) and Morse (Rothkopf), and to Llama-3.2-3B and Gemma-3-4B: [E7-enmienda2-dominios.md](E7-enmienda2-dominios.md).

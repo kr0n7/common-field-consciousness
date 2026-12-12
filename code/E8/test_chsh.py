@@ -1,4 +1,4 @@
-"""Pruebas rápidas: python test_chsh.py (o pytest)."""
+"""Quick tests: python test_chsh.py (or pytest)."""
 import numpy as np
 
 from chsh import TSIRELSON, analyse

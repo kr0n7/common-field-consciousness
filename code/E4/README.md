@@ -1,28 +1,28 @@
-# E4 · Coordinación Schelling entre instancias de IA
+# E4 · Schelling coordination between AI instances
 
-Protocolo: [docs/05-experimentos.md](../../docs/05-experimentos.md) · Preregistro: [preregistro/E4-schelling-multiinstancia.md](../../preregistro/E4-schelling-multiinstancia.md)
+Protocol: [docs/05-experimentos.md](../../docs/05-experimentos.md) · Preregistration: [preregistro/E4-schelling-multiinstancia.md](../../preregistro/E4-schelling-multiinstancia.md)
 
-Aporte frente a Tan et al. 2026 (copias idénticas coluden más que mezclas): condición humana, T=0 vs T=1 y etiqueta falsa de compañero.
+Contribution relative to Tan et al. 2026 (identical copies collude more than mixtures): human condition, T=0 vs T=1 and false partner label.
 
-## Ficheros
-- `tasks.py`: 12 ítems Schelling (números, lugares, puntos focales) y normalizadores de respuesta.
-- `prompts.py`: condiciones `solo` (base marginal), `coord_self`, `coord_label` (compañero nombrado: veraz si es otro modelo real, falso si el compañero es el propio modelo o un modelo no ejecutado como GPT/Gemini), `coord_human`.
-- `run.py`: ejecución con backend `anthropic`, `openai` (API compatible: OpenAI, Ollama, llama.cpp, vLLM) o `mock` (solo prueba de pipeline; no son datos).
-- `analyze.py`: P_same, P_cross, lift coord−solo, TVD, IC bootstrap 95 % (réplicas remuestreadas sin pares consigo mismas) y test de permutación.
-- `config.json` (Claude Haiku/Sonnet/Opus 5.5) y `config_local.json` (Gemma/Qwen/Llama vía Ollama).
-- `human/protocolo.md`: condición humana.
+## Files
+- `tasks.py`: 12 Schelling items (numbers, places, focal points) and answer normalisers.
+- `prompts.py`: conditions `solo` (marginal baseline), `coord_self`, `coord_label` (named partner: truthful if it is another real model, false if the partner is the model itself or a model not run, such as GPT/Gemini), `coord_human`.
+- `run.py`: run with backend `anthropic`, `openai` (compatible API: OpenAI, Ollama, llama.cpp, vLLM) or `mock` (pipeline test only; not data).
+- `analyze.py`: P_same, P_cross, coord−solo lift, TVD, 95 % bootstrap CI (resampled replicates without self-pairs) and permutation test.
+- `config.json` (Claude Haiku/Sonnet/Opus 5.5) and `config_local.json` (Gemma/Qwen/Llama via Ollama).
+- `human/protocolo.md`: human condition.
 
-## Uso
+## Usage
 ```bash
 pip install anthropic
-export ANTHROPIC_API_KEY=...          # o OPENAI_BASE_URL=http://localhost:11434/v1 para Ollama
-python run.py --config config.json --dry-run   # 11.340 llamadas
+export ANTHROPIC_API_KEY=...          # or OPENAI_BASE_URL=http://localhost:11434/v1 for Ollama
+python run.py --config config.json --dry-run   # 11,340 calls
 python run.py --config config.json
 python analyze.py ../../results/E4/raw/'*.jsonl' claude
 ```
 
-## Lectura preregistrada
-- **H1:** `lift coord-solo` > 0 a T=1 (IC excluye 0) = el modelo desplaza su elección hacia un punto focal al saber que coordina, no solo repite su moda.
-- **H2:** P_same(coord_self) > P_cross(par veraz de modelos distintos) > P_cross(modelo→humano) y P_same(humano coord).
-- **H3:** con etiqueta falsa, TVD(label, self) > nulo por permutación y P_cross(label × self) < P_same(self) = el sesgo sigue a la etiqueta.
-- **H4:** a T=0 P_same≈1 en cualquier condición (determinismo); solo el lift a T=1 cuenta como auto-modelado.
+## Preregistered reading
+- **H1:** `lift coord-solo` > 0 at T=1 (CI excludes 0) = the model shifts its choice towards a focal point when it knows it is coordinating, rather than just repeating its mode.
+- **H2:** P_same(coord_self) > P_cross(truthful pair of different models) > P_cross(model→human) and P_same(human coord).
+- **H3:** with a false label, TVD(label, self) > permutation null and P_cross(label × self) < P_same(self) = the bias follows the label.
+- **H4:** at T=0 P_same≈1 in every condition (determinism); only the lift at T=1 counts as self-modelling.
