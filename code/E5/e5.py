@@ -277,6 +277,9 @@ def cmd_main(a):
             {"key": f"ctrlq_random|{w}", "cond": "ctrlq_random", "concept": w, "q": q, "layer": layer, "alpha": alpha,
              "sfx": suffix("Trial 1: " + q + YESNO), "v": rnd, "gen": False},
         ]
+    if a.no_gen:
+        for p in plan:
+            p["gen"] = False
     run_trials(r, plan, a.out)
 
 
@@ -341,6 +344,7 @@ if __name__ == "__main__":
     ap.add_argument("--layer", type=int); ap.add_argument("--alpha", type=float)
     ap.add_argument("--tmpl", default="gemma", choices=list(TMPL))
     ap.add_argument("--light", action="store_true", help="generate text only for injection and 10 sham trials")
+    ap.add_argument("--no-gen", action="store_true", help="logits only, no text generation (amendment 3)")
     a = ap.parse_args()
     set_tmpl(a.tmpl)
     {"extract": cmd_extract, "pilot": cmd_pilot, "main": cmd_main, "sweep": cmd_sweep, "probe": cmd_probe}[a.cmd](a)
