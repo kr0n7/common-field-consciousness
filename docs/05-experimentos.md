@@ -186,7 +186,8 @@ Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11
 - **Result (2026-12-11, `results/E18/`):** BG1 null, the zero-lag excess is slightly negative (−1.4 × 10⁻⁵, CI −2.6 to −0.2 × 10⁻⁵; probably technical, also visible as negative nulls in E1). BG2 null in GCP 1 (p 0.42) and GCP 2 (p 0.66), no phase agreement. With E3-P (simultaneous brains, null), a time-varying background field is constrained from both detectors and brains; a constant one, or one acting only through a brain filter (E14), is not reached.
 
 
-## E19. Phenomenology across drug mechanisms: LLM coding of Erowid reports (H21, €0, public data)
+## E19. Phenomenology across drug mechanisms: LLM coding of Erowid reports (H21, €0, public data) — DONE 2026-12-12
 - **Line:** A (phenomenological; background-field / filter reading). E15b of the plan. Does the core profile (unity, ego dissolution, entities, out-of-body, light…) converge across serotonergic, dissociative, κ-opioid and deliriant routes, or is it mechanism-specific?
 - **Data:** Hugging Face `LeData/erowid-experiences` (1,664 reports); 628 single-substance reports coded by Qwen2.5-3B, validated by Llama-3.2-3B (κ ≥ 0.4 gate) on 150.
 - **Preregistration:** [preregistro/E19-erowid-phenomenology-mechanism.md](../preregistro/E19-erowid-phenomenology-mechanism.md).
+- **Result:** instrument valid for 6/11 features (κ 0.41-0.70; unity, entities, light, ineffable, deceased excluded); positive control passes (mystical core 14 % vs 0.3 % in controls). **Mechanism-specific**: omnibus p 0.0005; ego dissolution 32 % with salvia vs 5 % with deliriants (Holm p 0.0005). Without deliriants, borderline (p 0.053). NDE-like features most frequent with dissociatives. H21 10-25 % → 5-15 %. [results/E19/](../results/E19/README.md)
