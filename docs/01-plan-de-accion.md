@@ -38,6 +38,10 @@ Roles: human researcher = human interface (embodied experiments, phenomenologica
 - [x] E8-B without participants (2026-12-11): human simulation, power, offline client with seals and ingestion ready; amendment 1 (untimed trials). Variant with 3B/7B LLM agents that know the game: 0/20 pacts > 75 %. Missing: question pilot and 25 pairs.
 - [ ] E11 inside E3; E12 optional.
 - [x] E13 (2026-12-11, basal cognition with public *Physarum* data): decrement and recovery replicate with salt; specificity weak; transfer by fusion graded. Preregistered H14 not met because of caffeine and a misspecified contrast. Quantum biology (H15): no public data for a direct test; watched.
+- [x] E15-E17 (2026-12-12, Line A, preregistration PR 46, results PR 49): NDE profile (NDERF metadata) inconclusive; dreams before events (SDDb) not evaluable; Φ/emergence: Φ proxies do not track exact Φ and reward size (H19 → 5-10 %).
+- [x] E18 (2026-12-11, Line A, background field, PR 45/48): simultaneity between distant GCP 1 eggs and sidereal modulation, both null (H20 → 1-3 %).
+- [x] E19 (2026-12-12, PR 50/53): Erowid reports coded with an own LLM; mechanism-specific profile (H21 → 5-15 %).
+- [ ] Full NDE reports (source not reachable from our environment) and E16 with a dream source carrying daily timestamps.
 
 ## Phase 4. Synthesis (quarterly)
 - [ ] Update credences with what was learned; write a synthesis note each quarter.
@@ -50,4 +54,5 @@ Roles: human researcher = human interface (embodied experiments, phenomenologica
 5. E5 needs a model ≥27B (Gemma3-27B-IT): runs on CPU with a 3-bit GGUF (4 CPUs, 15 GB, ~22 s per trial). At ≤7B the result is consistently null. For E4/E7/E10 the next scale point on CPU is Gemma-4-26B-A4B (3.8B active; see [06 Living index: AI and labs](06-indice-vivo-ia-y-labs.md)).
 6. Monitor (monthly review): results of the multisite Ganzfeld (6 labs, data closed Dec 2026), COGITATE phase 2, INTREPID, IONS GCP 2.
 7. E3.0 dependencies: Python 3.12, `pip install universal-brain`, ~2 GB of data; runs on CPU or Colab. CC BY-NC weights: non-commercial use only.
-8. Line A without hardware (2026-12-11): E3-P done on public hyperscanning (null at rest with separate devices). Next public options: fNIRS hyperscanning with rest (OSF social-touch dataset), E10 amendment 2 (swarms up to N = 64, running), and more scheduled events for E1 if GCP 2 raw data become available.
+8. Line A without hardware (2026-12-11): E3-P done on public hyperscanning (null at rest with separate devices). Next public options: fNIRS hyperscanning with rest (OSF social-touch dataset), and more scheduled events for E1 from GCP 2 (GCP 1 stopped recording on 2026-04-03 after a hosting failure; only GCP 2 yields new events). E10 amendment 2 stopped (2026-12-11, partial data, no inference): it tests the local version, not the background field ([11 Background field](11-background-field.md)).
+9. Current priorities (audit 2026-12-13): see "Current priorities" in [05 Experiments](05-experimentos.md#current-priorities-audit-2026-12-13). Candidate new lines (not numbered; proposed before launch): (a) Line A, Bancel's experimenter-selection hypothesis using the public GCP event registry: does the cumulative effect concentrate in events whose parameters were set by the same analyst? (b) Line B, localisation of the injected concept read from activations in E5 (the output fails, the probe does not). (c) Line A, local version: OpenNeuro ds007471 piano duet (32 dyads, task only), low priority under the background-field criterion.

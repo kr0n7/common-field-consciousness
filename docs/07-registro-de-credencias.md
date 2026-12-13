@@ -59,3 +59,10 @@ Note: the AI's figures are its own judgement, not data. They provide an explicit
 - H18 (new, via E16, 2026-12-12): 1-3 %, unchanged. Not evaluable: the only open dated dream archive reachable (SDDb) has a median of 1 report per active day; 1 of 23 preregistered events eligible.
 - H19 (new, via E17, 2026-12-12): 10-20 % → 5-10 %. Exact Φ is intractable beyond ~7 units on CPU and its cheap proxies do not track it; on large networks the proxies reward size and randomness (expander > brain-like). A high Φ estimate for a galactic or ecological network would not be informative. H3/H1 unchanged.
 - H21 (new, via E19, 2026-12-12): 10-25 % → 5-15 %. Profiles differ by drug mechanism, driven mostly by deliriants (little ego dissolution or noetic content); without them the difference is borderline. Against the strong background-field reading; a weaker variant restricted to some routes is not tested.
+
+## Review 2026-12-13 (weekly)
+- No numerical changes. No new preregistered results from the multisite Ganzfeld, COGITATE phase 2, INTREPID (only the adversarial review and protocol) or GCP 2.
+- H1: no change (2-5 %). Wiseman and Watt 2026 (PeerJ, KPU study registry): 16 % significant results in preregistered psi studies against 46.6 % in non-preregistered ones. Reinforces the preregistration rule and lowers the prior expectation for E2; not direct evidence on H1.
+- H6: no change (50-65 %) after E5 amendment 4: the stage effect is α-dependent at 4 bits and localisation fails at the output.
+- Redundancies: H8 is the strong non-local form of H1 (kept as a control); H11 is closed by calculation (<0.1 %), no experiment; H1 (local/additive) and H20 (background) are tracked separately.
+
