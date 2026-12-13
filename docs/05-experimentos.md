@@ -159,6 +159,11 @@ Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11
 - **H14c** (transfer by fusion): "mixed" by the rule, mostly graded: crossing time falls with the habituated fraction (38 → 26 min) and saturates around 2/3. Fits absorbed salt as the carrier (Boussard 2019).
 - **Results:** [results/E13/](../results/E13/README.md). Next useful step: raw *Stentor* (Rajan 2023) or anticipation (Saigusa) data if they appear in a reachable repository; E12 still needs an own culture.
 
+## Current priorities (audit 2026-12-13)
+The original order (E4 → E8-A → E1 → E7 → E3.0 + E9 → E10 → E5 → E3 (+E11) → E6 → E8-B → E12 → E2) is complete except for what needs hardware, participants or unpublished data. Open items, by priority:
+- **Line A (background field, [11 Background field](11-background-field.md)):** 1) E1 with GCP 2: add scheduled events every quarter (GCP 1 closed on 2026-04-03). 2) E2: wait for the multisite Ganzfeld. 3) E16: only with a dream source carrying daily timestamps. 4) E8-B: needs a pilot and 25 pairs. Tests of the local version (E3, E9, E10 amendment 2, E11) drop in priority: a null does not touch the background field.
+- **Line B (AI-human minds):** 1) E7 with Gemma-4-26B-A4B and a VLM. 2) E4 with ≥ 26B. 3) E5: localisation from activations (exploratory). 4) E10 with ≥ 7B or a sweep of k. 5) E12 optional (wet lab).
+
 ## E14. Analytic idealism, filter auxiliary: self-transcendence vs brain activity and complexity (H16, €0, public data) — DONE 2026-12-11
 - **Line:** A (metaphysical level). Rationale: [10 Analytic idealism](10-analytic-idealism-testability.md).
 - **Data:** open EEG of 35 people who inhaled DMT in natural settings, with 5D-ASC, NDE and MEQ scales (Zenodo 3992359).

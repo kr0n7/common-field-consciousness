@@ -74,6 +74,7 @@ Note: "EM field" ≠ "common field". CEMI is local to the brain; it does not imp
 | GCP 2.0 (HeartMath) / GCP 2 (IONS, Radin and Carpenter: PK vs precognition) | Preliminary; Radin New Year 1998-2025, p=4.8×10⁻⁷ (JSE Dec 2025); local RNGs vs global network in meditations r=0.27 (EXPLORE 2025) | No preregistration, many metrics, proponent authors | C |
 | Multisite Ganzfeld (6 labs: Lund, Northampton, IONS, Freiburg, LMU…) | Data closed, repo updated 2026-12-09; Pooley 2024 thesis: 30 % vs 25 %, p=0.043, preregistered (not read) | Results unpublished | B/C, pending |
 | Psi@Home (Bancel & Varvoglis, JAEX 2025) | Preregistered forced-choice precognition | Main hypotheses null | D/C |
+| Metascience: KPU study registry (Wiseman & Watt, PeerJ 2026) | ~100 registered studies since 2012 | Significant: 16 % preregistered vs 46.6 % non-preregistered; same pattern as in mainstream psychology | A as a metascientific finding |
 
 ## Biology and meaning (review 2026-12-11)
 | Line | Idea | Best data | Status |
@@ -112,6 +113,7 @@ They were not on the map. Protocols in [05 Experiments](05-experimentos.md) (E7-
 - Orch-OR / epothilone: https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024
 - GCP (Bancel): https://psi-encyclopedia.spr.ac.uk/sites/default/files/ebook/article/bancel_peter-629.pdf
 - Ganzfeld: https://en.wikipedia.org/wiki/Ganzfeld_experiment · https://pmc.ncbi.nlm.nih.gov/articles/PMC11134153
+- Wiseman & Watt 2026, KPU registry: https://doi.org/10.7717/peerj.21360
 - Transparent Psi: https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107 · https://www.skeptic.org.uk/2023/03/the-transparent-psi-project-the-results-are-in-so-where-are-all-the-headlines/
 - To be verified: specific data for Lamme, Graziano, Frankish (B/C status according to general consensus, no source read in this session).
 - Own hypotheses 2026-12-10: Kawakita et al., Sci Rep 2024 (GW colour humans-LLM): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11237038/ · CHSH: https://en.wikipedia.org/wiki/CHSH_inequality · Ignition Index (2026): https://arxiv.org/pdf/2608.05160 · Verbalisable workspace in LLMs: https://arxiv.org/pdf/2607.15495 · Geomagnetism and ANS (McCraty 2017): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5551208/ · Physarum anticipation: https://www.pubmed.gov/18232821/ · reservoir model: https://arxiv.org/abs/2505.02114

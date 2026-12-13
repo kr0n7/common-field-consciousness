@@ -38,6 +38,7 @@ Follows the structure of the "OSF Preregistration" template. Fill it in complete
 - **Data exclusion:**
 - **Missing data:**
 - **Exploratory analyses:** (reported as such)
+- **Reach of each outcome:** (which part of the hypothesis a failure would cut; a success is claimed no further than that; see rule 8 in [docs/02](../docs/02-marco-de-trabajo.md))
 
 ## 6. Other
 - **Common-origin / shared-stimulus controls:**

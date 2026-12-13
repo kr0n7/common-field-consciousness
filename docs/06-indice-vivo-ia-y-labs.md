@@ -61,6 +61,14 @@ Hardware (prices Dec 2026): Muse S Athena €449.99, Muse 2 €269.99 (eu.choose
 - Hoel, "A Disproof of LLM Consciousness" (arXiv 2512.12802): without continual learning at inference there is no consciousness [C]. Relevant to H5.
 - Legislation: Idaho, Utah, North Dakota prohibit legal personhood for AI; Oklahoma passed in the House (Mar 2026): https://www.theregreview.org/2026/06/29/rost-legislating-ai-consciousness-without-an-exit/
 
+### Weekly review 2026-12-13
+- Chis-Ciure 2026, "No Support Beyond Reach" (MCI 2.0; arXiv 2611.06925, preprint): a pass in an adversarial collaboration counts only as far as the matching failure would have cut; applied to COGITATE prediction 3. Adopted as rule 8 in [02 Framework](02-marco-de-trabajo.md) [B/C]
+- INTREPID: adversarial review of IIT vs predictive processing published (Neurosci. Biobehav. Rev. 2026, arXiv 2509.00555) plus a motion-induced blindness protocol; no empirical results yet [B]
+- GCP 1: its server failed and recording stopped on 2026-04-03 (https://global-mind.org/); new events can only come from GCP 2 (E1) [A as an operational fact]
+- OpenNeuro ds007471 (dual-EEG piano duet, 32 dyads, CC0); independent HyPyP reanalysis of 16 dyads finds no partner-specific synchrony against a trial-shuffle control (https://github.com/jenmclatchy/inter-brain-synchrony) [C, not peer reviewed]. Local version only
+- LMU (Cognition, Jan 2027; coverage 2026-12-10): people do not attribute more consciousness to a more responsive AI (https://www.psychologytoday.com/gb/blog/the-future-brain/202612/humans-perceive-ai-as-aware-study-finds) [B]. No effect on H4
+- arXiv 2611.15267 (probing vs reporting in introspection) and 2611.09014 (reality monitoring in VLMs with concept injection): only title and appendix reachable; to be read
+
 ## Sources to follow
 - Rob Long's blog (Experience Machines): https://experiencemachines.substack.com/p/exciting-research-directions-in-ai
 - 80,000 Hours podcast with Kyle Fish: https://80000hours.org/podcast/episodes/kyle-fish-ai-welfare-anthropic/

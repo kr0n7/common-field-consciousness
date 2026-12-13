@@ -39,6 +39,7 @@ Typical error to avoid: using Q1 data to "prove" Q4, or treating Q4 as if it wer
 5. Report everything, including nulls. Bayes factor in addition to p.
 6. "Common origin" and "shared stimulus" controls whenever correlation between minds is sought.
 7. With foundation models (e.g. UBM): fix in the preregistration the model, weight version, layer and primary metric. Validate first on public data. Embeddings inherit artifacts: control for movement and speech.
+8. Symmetric reach (2026-12-13): before data, the preregistration states which part of the hypothesis a failure would cut; a success counts no further than that same reach (Chis-Ciure's Reach Principle, 2026, arXiv 2611.06925, preprint).
 
 ## 6. Explicit credences
 Each hypothesis carries a subjective probability and is updated with a dated log in [07 Credence log](07-registro-de-credencias.md). This keeps "open-mindedness" measurable and stops it turning into belief.
