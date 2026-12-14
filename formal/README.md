@@ -18,6 +18,9 @@ lake env lean CFC/Check.lean
 | `variance_channel`, `var_pos_of_two_values` | The cross-egg covariance of squared deviations equals (2m)²·Var(e²), strictly positive when e² takes two values | E21 prediction |
 | `F3_nogo` | A model that is both N-invariant (background, 1 = 10) and additive (local) has all cross-couplings zero | F3 |
 | `F3_additive_grows` | In the additive model with positive coupling, adding a receiver strictly raises the signal | F3 |
+| `e21_degenerate`, `e21_identified`, `e21_mean_only` | E21's statistic cannot tell a field from a flat shared physical modulation; only a non-flat pair profile (distance, device type) breaks the degeneracy | Rule 9, E21 amendment 1 |
+| `F4_consistent_iff`, `F4_monotone_nogo` | Φ-indexed collapse: an admissible coupling exists iff Γ·Φs ≤ B·Φb (exact, no rounding); with any monotone rate, a tested system with Φs ≥ Φb and bound B < Γ refutes dynamical relevance | F4 |
+| `F6_support_invariance`, `F6_example` | Hoffman et al.'s Markov → decorated-permutation map depends only on the support graph; two kernels with the same support and different stationary laws get the same permutation | F6 |
 | `N1_consistent_model` | An explicit model satisfies N-invariance, BG1 = 0 (compatible with E18) and a strictly positive variance channel: the axiom set is consistent and makes a new prediction | N1 |
 
 Scope: finite state spaces, laws as weight functions; conditional independence of receivers given the field is part of the model definition, not derived from measure theory.
