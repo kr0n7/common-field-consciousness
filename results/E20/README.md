@@ -24,4 +24,4 @@ log10 BF10 for median v < 0 (exploratory sign test): 229,578 (D1) and 8,289 (D2)
 - In Morse, P("same") for identical signals is below 1 (0.84-0.92), which the normalised transform absorbs.
 
 ## Credence
-H22: 50-65 % → 85-90 % (pre-test value was conservative on the triangle; asymmetry was expected).
+H22: 50-65 % → 85-90 % → **70-80 %** (revised after external review, issue #65). Reasons: (1) on a bounded 0-7 scale the triangle inequality is hard to violate (median slack −4.6), so the colour test has low severity; the informative test is Morse, with the unbounded −ln transform, which passes at 3.0 % significant violations against a 5 % cutoff; (2) one dataset per domain; (3) the result supports the adequacy of the enriched-category language for these data, not a claim about what qualia are.

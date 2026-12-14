@@ -121,13 +121,19 @@ Central question: are Ax1-Ax6 jointly consistent with physical closure? Either o
 - N1: an explicit model satisfies Ax2, Ax4, Ax6 (BG1 = 0, compatible with the E18 null) and Ax5 (strictly positive variance channel). The axiom set is consistent and yields a **new, preregistered prediction: E21** ([preregistro/E21-variance-channel-gcp.md](../preregistro/E21-variance-channel-gcp.md), not run).
 - Rough sensitivity (exploratory, from E18's CI): the mean channel of an unmasked REG would detect a shared bias near e ≈ 10⁻⁴; through the XOR mask, the variance channel only reaches e ≈ 0.04. E1/E18 were roughly 400× less sensitive to a bias-type field than a naive reading suggests.
 
+**Second block (2026-12-14): F4, F5, F6, E21 identifiability.**
+- **F4 (Lean `F4_consistent_iff`, `F4_monotone_nogo`).** For collapse at rate λ·Φ, dynamical relevance in a brain (λΦ_b ≥ Γ ≈ 10 s⁻¹) is compatible with a tested system's bound B iff Γ·Φ_s ≤ B·Φ_b (exact). With any monotone rate, one system with Φ_s ≥ Φ_b kept in superposition with B < Γ refutes the model. E17 and arXiv 2610.02219 show Φ_s ≥ Φ_b is easy to reach in simple lattices/expanders, so the decisive experiment is a high-Φ substrate (grid-like quantum processor) holding a superposition for > 100 ms. Today's coherence times (≲ 1 ms) give decoherence rates of 10³-10⁴ s⁻¹, so a 10 s⁻¹ consciousness-collapse is invisible: **not excluded, not testable with current hardware** (margin ≈ 10²-10³). Published CSL bounds (λ ≲ 10⁻⁸ s⁻¹ at r_C = 10⁻⁷ m, LISA Pathfinder; stronger from X-ray and cantilevers) constrain mass-density collapse, not Φ-indexed collapse.
+- **F5 (substitution, written argument).** In this model the prediction depends on the receiver's physical state through the filter, not on its input/output. Under the Kleiner-Hoel dilemma that makes report-based tests (E14, E19) a priori unable to decide: two receivers with identical reports can differ in filter state. Detector-based tests (E18, E21) escape the dilemma because their observable is physical, not an inferred experience. Consequence for planning: field tests should be detector-based; report-based tests only bound the filter auxiliary.
+- **E21 (null).** 1,000 fresh GCP 1 days, p 0.77; shared raw-bit bias bounded at e ≤ 0.029. With E18, both public GCP 1 channels are closed for a bias-type field. [results/E21](../results/E21/README.md)
+- **F6 (Lean `F6_support_invariance`, `F6_example`; paper read in full).** The map from Markov chains to decorated permutations in Hoffman, Prakash & Prentner 2023 (Def. 2-3) depends only on which transitions are possible (communicating classes, recurrence). Kernels with the same support but different stationary laws get the same permutation. All quantitative dynamics is discarded; masses, rates and amplitudes cannot come from it (the paper adds helicities/masses as external data). It is a combinatorial invariant of a directed graph, not a derivation of physics: no prediction. The structural-idealism proof (P·D·A ⇒ Markov blanket) is still unchecked (PhilArchive text not yet read).
+
 **N0 gap audit (done).** g1-g5 confirmed against the formal core: the Lean model needed exactly the objects that no reviewed framework provides (a global field state, filters as maps from (physical state, field) to output, N-invariance as an axiom, receivers' access to their own physical state). g4 (non-classical probability) not needed for the first result.
 
 **F2 escape-route table (updated).**
 | Dropped assumption | Detectable class | Status |
 |---|---|---|
 | A3 constant | time-varying field, mean channel | E18 BG1 null, but blind to bias fields behind XOR (proved) |
-| A3 constant, bias type | time-varying field, variance channel | open → E21 (preregistered) |
+| A3 constant, bias type | time-varying field, variance channel | E21 null: rms bias e ≤ 0.029 (closed at that sensitivity) |
 | A4 unstructured | sidereal/cosmic structure | E18 BG2 null (mean channel only) |
 | A2 filter = physics | filter carries field information | E14, E19 (partial; mechanism-specific) |
 | A1 closure | dynamical relevance | F4 (calculation, pending) |
@@ -135,5 +141,6 @@ Central question: are Ax1-Ax6 jointly consistent with physical closure? Either o
 
 ## 6. Status log
 - 2026-12-14: line opened; literature map, formal programme and E20 preregistration fixed. Nothing executed.
+- 2026-12-14: second block: E21 null (e ≤ 0.029), F4 exact criterion and monotone no-go (Lean), F5 written, F6 Hoffman map audited (Lean), H22 revised to 70-80 % after issue #65.
 - 2026-12-14: go-ahead; E20 run (H22 met), F1/F3/N1 proved in Lean 4 + Mathlib (formal/), N0 audit and F2 table done, E21/H23 preregistered (not run).
 - 2026-12-14: parallel sub-line N (new mathematics) added: gap audit, minimal axioms Ax1-Ax6, structures, validation and kill criteria, tasks N-T1…N-T5. Nothing executed.
