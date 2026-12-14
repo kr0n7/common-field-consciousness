@@ -17,5 +17,13 @@
     "introspection",
     "hyperscanning",
     "preregistration"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25212149",
+      "relation": "isSupplementedBy",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
   ]
 }
