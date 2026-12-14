@@ -49,7 +49,7 @@ Breadth exceeded human audit capacity (H1-H23, E1-E21 in six days). At most four
 
 | Active line | Next step | Closes it (kill) | Supports it |
 |---|---|---|---|
-| Mathematical foundations: E21/H23 + F4-F6 ([12](12-mathematical-foundations.md)) | Run E21 as preregistered; F4 bound | E21 null at the preregistered power and F4 leaves no REG channel above noise: background field declared formally undetectable by REG networks | E21 positive that replicates on GCP 2 data |
+| Mathematical foundations: E21/H23 + F4-F6 ([12](12-mathematical-foundations.md)) | 2026-12-14: E21 null (e ≤ 0.029), F4/F6 done. REG part of the kill criterion met for public data. Left: structural-idealism proof check. Reopens the REG route if pre-XOR raw bits become public or a high-Φ system holds a superposition > 100 ms | E21 null at the preregistered power and F4 leaves no REG channel above noise: background field declared formally undetectable by REG networks | E21 positive that replicates on GCP 2 data |
 | E1 with GCP 2 scheduled events (H1) | Add preregistered events each quarter | Pooled BF10 < 1/3 after ≥ 50 preregistered events | Pooled BF10 > 10 with the same rule |
 | E5 introspection (H6) | Localisation read from activations (candidate b) | Probe localisation at chance and the detection signal does not replicate in a second ≥ 27B family | Localisation above chance from activations in two families |
 | E7 shared geometry (H7) | Gemma-4-26B-A4B and a VLM | Partial RSA at ≥ 26B not above the 7B value (scale trend stops) | Partial RSA keeps rising and one-to-one GW holds in a second domain |
