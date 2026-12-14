@@ -22,6 +22,7 @@ Root question: is there anything shared between minds (common field / supraconsc
 - [05 Experiments](05-experimentos.md)
 - [06 Living index: AI and labs](06-indice-vivo-ia-y-labs.md)
 - [07 Credence log](07-registro-de-credencias.md)
+- [07a Human credence form (blind baseline)](07a-human-credence-form.md)
 - [10 Analytic idealism: what can be tested](10-analytic-idealism-testability.md) (parallel line A, metaphysical level)
 - [11 Background field](11-background-field.md)
 - [12 Mathematical foundations](12-mathematical-foundations.md) (line A, formal frontier; plan and E20 preregistration, not run)

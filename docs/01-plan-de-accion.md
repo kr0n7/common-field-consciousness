@@ -44,6 +44,32 @@ Roles: human researcher = human interface (embodied experiments, phenomenologica
 - [ ] Mathematical foundations (line A, opened 2026-12-14, plan only): formal programme F1-F6 (undetectability lemma for a background field, escape routes, sheaf vs cosheaf for 1 = 10, collapse-based dynamical-relevance bound, substitution audit, Hoffman/structural-idealism audit) and E20/H22 (enriched-category axioms on public qualia data, preregistered). Tasks T1-T8 in [12 Mathematical foundations](12-mathematical-foundations.md). 2026-12-14 first block done: E20 (H22 met), F1/F3/N1 proved in Lean (formal/), E21/H23 preregistered from the formal result (not run). Pending: F4, F5, F6, E21.
 - [ ] Full NDE reports (source not reachable from our environment) and E16 with a dream source carrying daily timestamps.
 
+## Active lines (cap, 2026-12-14)
+Breadth exceeded human audit capacity (H1-H23, E1-E21 in six days). At most four lines are active; the rest are parked with the external result that would reopen them ([Framework](02-marco-de-trabajo.md) rule 12). New lines are proposed before launch and enter only by replacing an active one.
+
+| Active line | Next step | Closes it (kill) | Supports it |
+|---|---|---|---|
+| Mathematical foundations: E21/H23 + F4-F6 ([12](12-mathematical-foundations.md)) | Run E21 as preregistered; F4 bound | E21 null at the preregistered power and F4 leaves no REG channel above noise: background field declared formally undetectable by REG networks | E21 positive that replicates on GCP 2 data |
+| E1 with GCP 2 scheduled events (H1) | Add preregistered events each quarter | Pooled BF10 < 1/3 after ≥ 50 preregistered events | Pooled BF10 > 10 with the same rule |
+| E5 introspection (H6) | Localisation read from activations (candidate b) | Probe localisation at chance and the detection signal does not replicate in a second ≥ 27B family | Localisation above chance from activations in two families |
+| E7 shared geometry (H7) | Gemma-4-26B-A4B and a VLM | Partial RSA at ≥ 26B not above the 7B value (scale trend stops) | Partial RSA keeps rising and one-to-one GW holds in a second domain |
+
+| Parked | Reopens if |
+|---|---|
+| E2 Ganzfeld (H1) | The multisite Ganzfeld (6 labs) publishes a positive or a usable effect size |
+| E3, E3-P, E9, E11 (local synchrony; H9a, H12) | Two EEG devices in separate rooms are available, or a background-field model predicts a local signature |
+| E4 multi-instance ≥ 26B | Compute for ≥ 26B is available and E7 keeps its scale trend |
+| E6 sleep discontinuity (H5) | A decodable "experience vs nothing" EEG marker is published |
+| E8-B CHSH with people (H8) | 25 participant pairs are available |
+| E10 collective ignition (H10) | Compute for ≥ 7B swarms, or a published collective-ignition result in agents |
+| E12/E13 *Physarum*, H15 quantum biology | Public in vivo microtubule coherence data, or wet-lab access |
+| E14 filter auxiliary (H16) | A new public dataset with self-transcendence scales and EEG/MEG |
+| E15/E16 (H17, H18) | Full NDE narratives, or a dense daily-timestamped dream source, become reachable |
+| E17 Φ/emergence (H19) | Exact Φ beyond ~7 units becomes tractable (GPU or new algorithm) |
+| E18 background signatures (H20) | GCP 2 raw data are released |
+| E19 Erowid mechanism (H21) | A report corpus coded independently of LLMs |
+| Candidates (a)-(e) below | Proposed to the human researcher; enter only by replacing an active line |
+
 ## Phase 4. Synthesis (quarterly)
 - [ ] Update credences with what was learned; write a synthesis note each quarter.
 

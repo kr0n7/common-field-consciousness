@@ -7,6 +7,8 @@ created: 2026-12-08
 
 Each human contributor fills in their initial values (0-100 %) before reading the rest, in their own column or a separate file. AI column = initial proposal of the AI interface, justified in [03 Initial summary](03-resumen-inicial.md).
 
+**Human baseline (2026-12-14, pending):** the human column is still empty, so this log so far records the project's AIs, not the project. Procedure: the human contributor fills H1-H23 in [07a Human credence form](07a-human-credence-form.md) without looking at the AI column, dates it and freezes it as baseline (values are then copied into the "Human (start)" column and not edited again). From then on every credence change carries two signatures: which data moves it, and who accepts it (AI and/or human).
+
 | Hypothesis | Human (start) | AI (start) | Date | Change and rationale |
 |---|---|---|---|---|
 | H1 Strong common field (correlation between minds without a channel) | | 2-5 % | 2026-12-08 | 2026-12-11 E1 amendment 1 (GCP 1, 14 preregistered events): p 0.16, BF10 1.47, inconclusive. Stays at 2-5 % |
