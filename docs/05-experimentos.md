@@ -7,7 +7,7 @@ created: 2026-12-08
 
 Common rules: [02 Framework](02-marco-de-trabajo.md) §5. All are preregistered on OSF before the first real data point. Pilots are marked as pilots and do not count.
 
-Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11, E14, E15, E16, E17, E18, E19, E20. **B · AI and other non-human minds vs human minds** = E4, E5, E6, E7, E12, E13. See [00 Index](00-indice.md).
+Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11, E14, E15, E16, E17, E18, E19, E20, E21. **B · AI and other non-human minds vs human minds** = E4, E5, E6, E7, E12, E13. See [00 Index](00-indice.md).
 
 ## E1. RNG + intention (home mini-GCP)
 - **Hypothesis:** directed intention shifts the mean of a physical random generator.
@@ -200,9 +200,15 @@ The original order (E4 → E8-A → E1 → E7 → E3.0 + E9 → E10 → E5 → E
 - **Preregistration:** [preregistro/E19-erowid-phenomenology-mechanism.md](../preregistro/E19-erowid-phenomenology-mechanism.md).
 - **Result:** instrument valid for 6/11 features (κ 0.41-0.70; unity, entities, light, ineffable, deceased excluded); positive control passes (mystical core 14 % vs 0.3 % in controls). **Mechanism-specific**: omnibus p 0.0005; ego dissolution 32 % with salvia vs 5 % with deliriants (Holm p 0.0005). Without deliriants, borderline (p 0.053). NDE-like features most frequent with dissociatives. H21 10-25 % → 5-15 %. [results/E19/](../results/E19/README.md)
 
-## E20. Qualia spaces as enriched categories: triangle inequality and asymmetry (H22, €0, public data) — PREREGISTERED, NOT RUN
+## E20. Qualia spaces as enriched categories: triangle inequality and asymmetry (H22, €0, public data) — DONE 2026-12-14
 - **Line:** A, mathematical-foundations sub-line ([12 Mathematical foundations](12-mathematical-foundations.md)). Fixes the formal language for the background-field model before more data are spent.
 - **Question:** do human similarity data satisfy the Lawvere-metric axioms (zero self-distance, triangle inequality) assumed by the categorical approach to qualia, and are they asymmetric?
 - **Data:** colour similarity (OSF 9xwr2, per participant, ordered pairs), Rothkopf Morse and Miller-Nicely consonant confusions. Used in E7 only as symmetrised averages; no asymmetry or triangle statistic computed (declared).
-- **Preregistration:** [preregistro/E20-qualia-enriched-category.md](../preregistro/E20-qualia-enriched-category.md). Waiting for go-ahead.
+- **Preregistration:** [preregistro/E20-qualia-enriched-category.md](../preregistro/E20-qualia-enriched-category.md).
+- **Result:** H22 met. Triangle inequality holds within noise (colour 0.004 % significant violations, Morse 3.0 %); Morse asymmetric (p 0.0005). Colour order information absent (H22b not evaluable there); consonants not evaluable (only a symmetrised similarity is public). [results/E20/](../results/E20/README.md)
+
+## E21. Variance channel of a shared background field in GCP 1 (H23, €0, public data) — PREREGISTERED, NOT RUN
+- **Origin:** Lean-checked result (formal/): behind the GCP XOR mask a shared bias field is invisible in the mean (E18's BG1 is exactly zero for it) and survives only as cross-egg co-modulation of variance.
+- **Test:** zero-lag minus lagged (1-300 s) cross-egg covariance of z² − 1 in 1,000 fresh GCP 1 days (not used in E18).
+- **Preregistration:** [preregistro/E21-variance-channel-gcp.md](../preregistro/E21-variance-channel-gcp.md). Waiting for go-ahead.
 

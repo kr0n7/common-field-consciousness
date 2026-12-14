@@ -1,0 +1,53 @@
+{
+ "D1_colour": {
+  "participants": 426,
+  "items": 93,
+  "missing_pairs_obs": 0,
+  "ordered_info": false,
+  "identity_ratings": 1448,
+  "identity_mean": 0.5973756906077348,
+  "identity_share_nonzero": 0.39640883977900554,
+  "triples": 778596,
+  "sig_violations": 34,
+  "sig_share": 4.366834661364816e-05,
+  "median_v": -4.600300944176297,
+  "obs_share_v_pos": 0.001962506871342776,
+  "max_v": 1.6222222222222227,
+  "H22a_pass": true,
+  "log10_BF10_median_neg": 229578.4756504547
+ },
+ "D2_morse": {
+  "items": 36,
+  "n_assumed": 598,
+  "identity_violations": 0,
+  "triples": 42840,
+  "sig_violations": 1289,
+  "sig_share": 0.030088702147525678,
+  "median_v": -1.7970615687597802,
+  "obs_share_v_pos": 0.06764705882352941,
+  "max_v": 4.299793790938703,
+  "R_obs": 0.018878823749073306,
+  "R_null_mean": 0.0021952805880707344,
+  "R_null_q95": 0.0025170331343133596,
+  "p_asym": 0.0004997501249375312,
+  "H22a_pass": true,
+  "log10_BF10_median_neg": 8289.054298631634
+ },
+ "D3_consonants": {
+  "symmetric": true,
+  "diag": 0.0,
+  "exploratory": {
+   "triples": 3360,
+   "sig_violations": 40,
+   "sig_share": 0.011904761904761904,
+   "median_v": -0.8981481481481481,
+   "obs_share_v_pos": 0.011904761904761904,
+   "max_v": 0.18981481481481477
+  }
+ },
+ "H22a": true,
+ "H22b": true,
+ "H22b_evaluable": [
+  "D2_morse"
+ ]
+}

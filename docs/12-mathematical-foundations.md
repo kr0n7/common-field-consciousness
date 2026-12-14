@@ -3,11 +3,11 @@ type: research line
 project: Consciousness - Common field
 line: A (frontier, formal)
 created: 2026-12-14
-status: plan only, nothing executed
+status: first block run 2026-12-14 (E20, F1, F3, N1 in Lean); rest planned
 ---
 # Mathematical foundations: what would a background field have to be, formally?
 
-Opened 2026-12-14. Plan and preregistration only; **no task has been run**. Execution waits for an explicit go-ahead.
+Opened 2026-12-14. Go-ahead given the same day for the first block (E20, F1, F3, sub-line N with Lean). Results in section 7; everything else is still a plan.
 
 ## 1. Why this line
 Line A has tested the common field empirically (E1, E3-P, E8, E14, E18, E19) and the results are nulls or mechanism-specific. Two readings remain: there is no field, or the hypotheses were stated in a mathematical language that cannot express where a background field would show up. Physics treats the physical as causally closed; if that closure is the hidden assumption, no detector test can ever pass. This line makes the field hypothesis **formally precise** before more data are spent on it, so that each surviving version comes with the exact assumption it violates and the experiment that can see it.
@@ -110,6 +110,30 @@ Central question: are Ax1-Ax6 jointly consistent with physical closure? Either o
 | N-T4 | Lean formalisation of the core lemma | Proof assistant | after N-T2; check Mathlib cache access |
 | N-T5 | Derive and preregister any new prediction (new E/H number) | Preregistration | only if N-T2/N-T3 give one |
 
+## 7. Results (first block, 2026-12-14)
+**E20 (H22 met).** Human dissimilarities satisfy the Lawvere-metric triangle inequality within noise (colour: 34 significant violations in 778,596 triples; Morse: 3.0 %) and Morse is clearly asymmetric (R 0.019 vs null 0.0022, p 0.0005). Enriched, non-symmetric categories are an adequate language; self-distances carry a noise floor (colour identity ratings mean 0.6/7). [results/E20](../results/E20/README.md).
+
+**Lean (machine-checked, [formal/](../formal/README.md)).**
+- F1: under closure (filter depends only on physical state) the output law is independent of the field law; a constant field is observationally a re-parameterised physics. The "honest limit" of note 11 is now a theorem.
+- Masking: a field added to uniform noise is invisible in outputs, for one receiver and jointly for two. Output-only tests are blind to it by construction.
+- GCP mechanics: the XOR mask cancels a raw-bit bias exactly in the mean; it survives only in the variance (1/4 − e² per bit). Hence E18's BG1 statistic is exactly zero for a shared bias field (`bg1_blind`), and the only open channel is the cross-egg covariance of squared deviations, (2m)²·Var(e²) (`variance_channel`).
+- F3: N-invariance (background) and additivity (local) are incompatible except with zero coupling (`F3_nogo`): the criterion 1 = 10 is now a formal dividing line between E18-type and E3/E9/E10-type tests.
+- N1: an explicit model satisfies Ax2, Ax4, Ax6 (BG1 = 0, compatible with the E18 null) and Ax5 (strictly positive variance channel). The axiom set is consistent and yields a **new, preregistered prediction: E21** ([preregistro/E21-variance-channel-gcp.md](../preregistro/E21-variance-channel-gcp.md), not run).
+- Rough sensitivity (exploratory, from E18's CI): the mean channel of an unmasked REG would detect a shared bias near e ≈ 10⁻⁴; through the XOR mask, the variance channel only reaches e ≈ 0.04. E1/E18 were roughly 400× less sensitive to a bias-type field than a naive reading suggests.
+
+**N0 gap audit (done).** g1-g5 confirmed against the formal core: the Lean model needed exactly the objects that no reviewed framework provides (a global field state, filters as maps from (physical state, field) to output, N-invariance as an axiom, receivers' access to their own physical state). g4 (non-classical probability) not needed for the first result.
+
+**F2 escape-route table (updated).**
+| Dropped assumption | Detectable class | Status |
+|---|---|---|
+| A3 constant | time-varying field, mean channel | E18 BG1 null, but blind to bias fields behind XOR (proved) |
+| A3 constant, bias type | time-varying field, variance channel | open → E21 (preregistered) |
+| A4 unstructured | sidereal/cosmic structure | E18 BG2 null (mean channel only) |
+| A2 filter = physics | filter carries field information | E14, E19 (partial; mechanism-specific) |
+| A1 closure | dynamical relevance | F4 (calculation, pending) |
+| Noise not uniform / access to physical state | masking broken | requires raw-bit or device-state data (not public for GCP) |
+
 ## 6. Status log
 - 2026-12-14: line opened; literature map, formal programme and E20 preregistration fixed. Nothing executed.
+- 2026-12-14: go-ahead; E20 run (H22 met), F1/F3/N1 proved in Lean 4 + Mathlib (formal/), N0 audit and F2 table done, E21/H23 preregistered (not run).
 - 2026-12-14: parallel sub-line N (new mathematics) added: gap audit, minimal axioms Ax1-Ax6, structures, validation and kill criteria, tasks N-T1…N-T5. Nothing executed.
