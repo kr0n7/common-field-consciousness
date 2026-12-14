@@ -69,5 +69,47 @@ Repositories: [wmayner/pyphi](https://github.com/wmayner/pyphi) (IIT 4.0; workin
 Suggested order: T4 (cheap, data ready) and T1+T3 in parallel, then T2, T5, T6, T7.
 Access note: arxiv.org and mdpi.com are not reachable from the cloud container; full texts are read through the desktop browser or search summaries ("not read in full" marked above).
 
+## 5b. Parallel sub-line N: new mathematics (opened 2026-12-14, plan only)
+F1-F6 work inside existing formalisms. If none of them can express a background field that is both real and detectable, the formalism itself is the gap. Sub-line N builds the missing structure, under the same rules (preregistered predictions, explicit kill criteria). It is judged by consistency and by new predictions, not by elegance.
+
+**N0. Gap audit (what the reviewed formalisms lack).**
+- g1: every framework (IIT, sheaf qualia, FEP, conscious agents) indexes the field by physical subsystems; none has a global object that is neither a physical hidden variable nor a sum over receivers.
+- g2: no formal notion of a *filter* as a lossy map with its own information budget that depends jointly on the receiver and the field.
+- g3: N-invariance (1 = 10) is never an axiom; it has to be imposed by hand.
+- g4: all assume classical or quantum probability; a background field might live in a wider generalized probabilistic theory (GPT; Barrett 2007).
+- g5: the first-person/third-person link is a correspondence, never a map with a computable kernel (what is lost).
+
+**N1. Minimal axioms for a non-local background field (candidate set, to be tested for consistency).**
+- Ax1 Globality: one object Ω, not indexed by space-time position.
+- Ax2 N-invariance: the field's contribution to any receiver is unchanged when disjoint receivers are added or removed (a functor on the receiver category invariant under disjoint union).
+- Ax3 Filtering: each receiver R receives f_R: Ω → E_R, a lossy morphism fixed jointly by R's physical state and Ω.
+- Ax4 No-signalling: receivers cannot signal through Ω (otherwise bounded by E8/H8).
+- Ax5 Non-triviality: at least one observable statistic is not computable from physics alone.
+- Ax6 Empirical bounds: compatible with the nulls of E1, E3-P, E8, E18 (as numerical constraints).
+
+Central question: are Ax1-Ax6 jointly consistent with physical closure? Either outcome is a result. A no-go theorem (Ax2 + Ax4 + Ax5 + closure are inconsistent) tells us exactly which axiom a real field must drop. A model (construction) gives a concrete, new prediction.
+
+**N2. Structures to build or adapt.**
+- Sheaf obstruction as signature: in Abramsky & Brandenburger (2011, *New J. Phys.* 13:113036) contextuality *is* the failure of a global section. A background field modelled as a global section therefore predicts **non-contextual** report statistics across receivers; a contextual signature would argue against this model. Link to the contextuality strand and to E8.
+- Filter category: receivers as objects, filters as morphisms; information loss measured by the functorial characterization of entropy (Baez, Fritz & Leinster 2011, *Entropy* 13:1945), which makes "how much the filter removes" unique up to a constant.
+- Enrichment base chosen by data: Lawvere [0,∞] or another quantale, depending on E20.
+- GPT extension: a state space wider than quantum with a shared, N-invariant component; check whether it violates known bounds (Tsirelson, information causality).
+
+**N3. Validation and falsification.**
+- v1 Formal consistency: axioms and the key lemma (F1 or a no-go) checked in a proof assistant (Lean 4 + Mathlib, which has categories and sheaves). Dependency to check: Mathlib's build cache host must be reachable from the environment.
+- v2 Toy models: numerical simulation of receivers and filters; the theorem must match the simulation.
+- v3 New prediction: any construction must give at least one prediction that differs from both physics and the local/additive model, with sign and rough magnitude, preregistered before data.
+- v4 Must pass the substitution dilemma (F5).
+- Kill criteria: no consistent model after N1-N2 → record the no-go as the result and reframe Line A around the dropped axiom; a model whose only predictions are already excluded by E1/E3-P/E8/E18 → discarded.
+
+| # | Task | Kind | Gate |
+|---|---|---|---|
+| N-T1 | N0 gap audit, written | Formal | Go-ahead |
+| N-T2 | N1 axioms: consistency or no-go (paper proof) | Formal | after N-T1 |
+| N-T3 | N2 sheaf/contextuality and filter-category constructions | Formal + toy code | after N-T2 |
+| N-T4 | Lean formalisation of the core lemma | Proof assistant | after N-T2; check Mathlib cache access |
+| N-T5 | Derive and preregister any new prediction (new E/H number) | Preregistration | only if N-T2/N-T3 give one |
+
 ## 6. Status log
 - 2026-12-14: line opened; literature map, formal programme and E20 preregistration fixed. Nothing executed.
+- 2026-12-14: parallel sub-line N (new mathematics) added: gap audit, minimal axioms Ax1-Ax6, structures, validation and kill criteria, tasks N-T1…N-T5. Nothing executed.
