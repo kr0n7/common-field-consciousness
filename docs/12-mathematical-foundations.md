@@ -1,0 +1,73 @@
+---
+type: research line
+project: Consciousness - Common field
+line: A (frontier, formal)
+created: 2026-12-14
+status: plan only, nothing executed
+---
+# Mathematical foundations: what would a background field have to be, formally?
+
+Opened 2026-12-14. Plan and preregistration only; **no task has been run**. Execution waits for an explicit go-ahead.
+
+## 1. Why this line
+Line A has tested the common field empirically (E1, E3-P, E8, E14, E18, E19) and the results are nulls or mechanism-specific. Two readings remain: there is no field, or the hypotheses were stated in a mathematical language that cannot express where a background field would show up. Physics treats the physical as causally closed; if that closure is the hidden assumption, no detector test can ever pass. This line makes the field hypothesis **formally precise** before more data are spent on it, so that each surviving version comes with the exact assumption it violates and the experiment that can see it.
+
+Criterion kept from [11 Background field](11-background-field.md): the field is **background**, not local; 1 mind = 10 minds. A formalism that makes the effect grow with the number of minds is out of scope for this line.
+
+## 2. Literature and repositories (map, 2026-12-14)
+Labels as in [02 Framework](02-marco-de-trabajo.md): A consensus, B serious minority, C speculative, D failed.
+
+| Strand | Key work | What it gives this line | Label |
+|---|---|---|---|
+| Axiomatic/categorical IIT | Kleiner & Tull 2021, *The mathematical structure of IIT* ([arXiv 2002.07655](https://arxiv.org/abs/2002.07655)); Tull & Kleiner, IIT in process theories ([arXiv 2002.07654](https://arxiv.org/abs/2002.07654)) | A generalised IIT defined on any physical theory (classical, quantum) via symmetric monoidal categories: lets us ask which "theories of consciousness" admit a substrate-free, global component | B |
+| IIT limits | Infinite family of substrates satisfying all IIT postulates with arbitrarily large Φ ([arXiv 2610.02219](https://arxiv.org/abs/2610.02219), not read in full) | Matches E17 (expander > brain-like): Φ is not bounded by brain-likeness | C (preprint) |
+| Falsifiability constraints | Doerig et al. 2019 unfolding argument; Kleiner & Hoel 2021 substitution dilemma; Kleiner 2024 "structural turn" (*Conscious. Cogn.* 119:103653) | Formal test any field theory must pass: not falsified a priori by substitution, not trivial | B |
+| Closure of the physical | Kleiner & Hartmann, *The closure of the physical is unscientific* ([arXiv 2110.03518](https://arxiv.org/abs/2110.03518)); Kleiner & Ludwig 2023, *If consciousness is dynamically relevant, AI isn't conscious* ([arXiv 2304.05077](https://arxiv.org/abs/2304.05077)) | The central formal fork: a field with effects must break physical closure somewhere ("dynamical relevance"); otherwise it is invisible by construction | B |
+| Consciousness and collapse | Chalmers & McQueen 2021 ([arXiv 2105.02314](https://arxiv.org/abs/2105.02314)), IIT + CSL; Kent's critique | The only worked model where a consciousness quantity changes physical dynamics; simple versions refuted by the quantum Zeno effect; bounded by collapse experiments (Gran Sasso, see H15) | C |
+| Structural / qualia spaces | Tsuchiya & Saigo 2021 (Yoneda), Tsuchiya, Phillips & Saigo 2022 (enriched categories, *Conscious. Cogn.* 101:103319); Lee-Youngzie, Tsuchiya, Robinson, Dietz & Monti 2026, sheaf model of global phenomenal consciousness (*Entropy* 28:615); Dietz & Robinson, statistical sheaf methods ([arXiv 2611.00361](https://arxiv.org/abs/2611.00361), not read in full) | A language where "one field, many filters" is a sheaf with restriction maps; and an open empirical question (do qualia similarity data satisfy enriched-category axioms?) that public data can answer | B (2022), C (2026 sheaf) |
+| Observer-first physics | Müller, *Law without law* (Quantum 2020) and *Algorithmic idealism* ([arXiv 2412.02826](https://arxiv.org/abs/2412.02826)); Wiseman, Cavalcanti & Rieffel 2023, thoughtful Local Friendliness no-go (Quantum 7:1112) | Rigorous frameworks where the observer is primitive and physics is derived; LF gives an in-principle experiment where "observer" status matters | B (math), C (as consciousness theory) |
+| Quantum free energy principle | Fields, Friston, Glazebrook & Levin, generic quantum FEP ([arXiv 2112.15242](https://arxiv.org/abs/2112.15242)); Fields et al. 2025, inner screens (*Neurosci. Conscious.* niaf009) | Boundaries (Markov blankets / holographic screens) as the formal object of a "filter" | C |
+| Conscious agents | Hoffman, Prakash & Prentner 2023, *Fusions of consciousness* (*Entropy* 25:129): Markov kernels → decorated permutations → scattering | Claims spacetime as a projection of agent dynamics; no distinct prediction published; mapping auditable | C |
+| Formalised analytic idealism | "Conscious Agents and Markov Blankets: Formal Tools for Structural Idealism" ([PhilArchive AUSCAA-4](https://philarchive.org/rec/AUSCAA-4); proofs unverified) | Claims dissociation = Markov-blanket boundary, fusion condition (BMIC) | C/unverified |
+| Information decomposition / emergence | Mediano, Rosas et al. ΦID; Hoel 2025, causal emergence 2.0 ([arXiv 2503.13395](https://arxiv.org/abs/2503.13395)) | Measures for "something at the whole that is not in the parts" (already used in E17) | B |
+| Contextuality | Dzhafarov & Kujala, contextuality-by-default; Leggett-Garg tests in perception (Zhan, Khrennikov & Zhu 2024, *Entropy* 26:950) | Whether report statistics need a non-classical probability space; most behavioural systems show none | B |
+| Computational observers | Wolfram observer theory/ruliad (book 2026, announced) | No formal prediction yet | C |
+
+Repositories: [wmayner/pyphi](https://github.com/wmayner/pyphi) (IIT 4.0; working commit fixed in E17), [Imperial-MIND-lab/integrated-info-decomp](https://github.com/Imperial-MIND-lab/integrated-info-decomp) (ΦID, `phyid`), [oizumi-lab GWTune](https://oizumi-lab.github.io/GWTune) and [PythonOT/POT](https://github.com/PythonOT/POT) (Gromov-Wasserstein, used in E7), CbD tools (Dzhafarov group, R/Mathematica; to be checked), giotto-tda / ripser (persistent homology). Venue to watch: Models of Consciousness (AMCS), MoC7 Copenhagen, 12-16 Oct 2026.
+
+## 3. Formal programme (the problem to solve)
+**F1. Undetectability lemma (proof task).** State the background-field model as: a global section *s* of a sheaf over the space of receivers (minds, detectors); each receiver sees only its restriction ρ_U(s) passed through a filter f_U that depends on that receiver's physical state. Assumptions: (A1) physical closure, (A2) the filter is a function of the receiver's physical state only, (A3) *s* is constant in time, (A4) *s* has no spatial or orientation structure. Claim to prove: under A1-A4 every observable joint distribution of receivers factorises into what physics alone predicts, so no experiment can detect *s*. Deliverable: written proof, plus a numerical sanity check on toy models. This turns note 11's "honest limit" into a theorem and makes the escape routes exhaustive.
+
+**F2. Escape-route table.** Each assumption dropped gives one detectable class: ¬A3 time variation (tested: BG1 null, E18); ¬A4 cosmic structure (tested: BG2 null, E18); ¬A2 filter carries information beyond physical state (tested in part: E14, E19); ¬A1 dynamical relevance (not tested: F4). The table states which existing result bounds which route, and whether any route remains open for public data.
+
+**F3. Additivity check (1 = 10).** Show formally that a sheaf/global-section model gives N-independence, whereas a cosheaf (sum over receivers) gives the local, additive model. This fixes the criterion in mathematics and separates E3/E9/E10 (cosheaf) from E18 (sheaf).
+
+**F4. Dynamical-relevance bound (calculation task).** Take the Chalmers-McQueen / Kleiner type of model (collapse rate as a function of an integrated-information quantity). Using published CSL/Diósi-Penrose bounds and the E17 Φ values, compute which coupling constants are still allowed for brains versus lab systems. Same spirit as H11 (order-of-magnitude calculation, no new data). Output: allowed region or exclusion.
+
+**F5. Substitution audit.** Apply the Kleiner-Hoel dilemma to the background-field model: if receivers with identical input/output have different filters, is the model falsified a priori or trivial? Written argument only.
+
+**F6. Hoffman/structural-idealism audit.** Re-implement the Markov-chain → decorated-permutation map from Hoffman et al. 2023 on small chains and check whether it yields any quantity that is not a relabelling (a prediction). Check the stated proof of "P·D·A ⇒ Markov blanket" in the structural-idealism paper.
+
+**E20 (empirical, preregistered).** Do human qualia similarity data satisfy the axioms of a [0,∞]-enriched category (Lawvere metric: triangle inequality, zero self-distance) and are they symmetric? This is the open empirical question behind the categorical approach (Tsuchiya, Phillips & Saigo) and the precondition for using that language in F1. Public data only. See [preregistro/E20-qualia-enriched-category.md](../preregistro/E20-qualia-enriched-category.md); hypothesis H22 in [07 Credence log](07-registro-de-credencias.md).
+
+## 4. Cross-links (explicit, as required)
+- **Line A:** F2 is built on E14, E18, E19 and note 11; F4 extends H15 (collapse bounds) and E17 (Φ). F3 re-reads E3/E9/E10 as tests of the additive model.
+- **Line B (justified link):** E20 reuses the colour similarity data of E7, but tests the human data only (axioms of the structure), not human-model alignment. If E20 passes, E7's geometry can be stated as an enriched-category comparison; that is a methodological link, not evidence for Line A. Kleiner & Ludwig's dynamical-relevance argument bears on AI consciousness (H4) only through F4; any such use will be flagged.
+
+## 5. Task plan and gates
+| # | Task | Kind | Needs | Gate before running |
+|---|---|---|---|---|
+| T1 | F1 proof + toy-model check | Formal | Python, CPU | Go-ahead |
+| T2 | F2 escape-route table | Formal + existing results | none | after T1 |
+| T3 | F3 sheaf vs cosheaf | Formal | none | with T1 |
+| T4 | E20 Lawvere/symmetry test | Empirical (public) | OSF zip of E7 data (files.osf.io, allowed); Morse (raw GitHub) | Go-ahead; preregistration already fixed |
+| T5 | F4 collapse bound | Calculation | published bounds; E17 Φ values | Go-ahead |
+| T6 | F5 substitution audit | Formal | none | after T1 |
+| T7 | F6 Hoffman / structural-idealism audit | Formal + code | paper PDFs (MDPI/PhilArchive may need the desktop browser) | Go-ahead |
+| T8 | Literature watch for this line | Sweep | daily/weekly sweeps | Ongoing |
+
+Suggested order: T4 (cheap, data ready) and T1+T3 in parallel, then T2, T5, T6, T7.
+Access note: arxiv.org and mdpi.com are not reachable from the cloud container; full texts are read through the desktop browser or search summaries ("not read in full" marked above).
+
+## 6. Status log
+- 2026-12-14: line opened; literature map, formal programme and E20 preregistration fixed. Nothing executed.

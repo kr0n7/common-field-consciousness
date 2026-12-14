@@ -41,6 +41,7 @@ Roles: human researcher = human interface (embodied experiments, phenomenologica
 - [x] E15-E17 (2026-12-12, Line A, preregistration PR 46, results PR 49): NDE profile (NDERF metadata) inconclusive; dreams before events (SDDb) not evaluable; Φ/emergence: Φ proxies do not track exact Φ and reward size (H19 → 5-10 %).
 - [x] E18 (2026-12-11, Line A, background field, PR 45/48): simultaneity between distant GCP 1 eggs and sidereal modulation, both null (H20 → 1-3 %).
 - [x] E19 (2026-12-12, PR 50/53): Erowid reports coded with an own LLM; mechanism-specific profile (H21 → 5-15 %).
+- [ ] Mathematical foundations (line A, opened 2026-12-14, plan only): formal programme F1-F6 (undetectability lemma for a background field, escape routes, sheaf vs cosheaf for 1 = 10, collapse-based dynamical-relevance bound, substitution audit, Hoffman/structural-idealism audit) and E20/H22 (enriched-category axioms on public qualia data, preregistered). Tasks T1-T8 in [12 Mathematical foundations](12-mathematical-foundations.md); nothing runs without go-ahead.
 - [ ] Full NDE reports (source not reachable from our environment) and E16 with a dream source carrying daily timestamps.
 
 ## Phase 4. Synthesis (quarterly)
