@@ -40,6 +40,9 @@ Typical error to avoid: using Q1 data to "prove" Q4, or treating Q4 as if it wer
 6. "Common origin" and "shared stimulus" controls whenever correlation between minds is sought.
 7. With foundation models (e.g. UBM): fix in the preregistration the model, weight version, layer and primary metric. Validate first on public data. Embeddings inherit artifacts: control for movement and speech.
 8. Symmetric reach (2026-12-13): before data, the preregistration states which part of the hypothesis a failure would cut; a success counts no further than that same reach (Chis-Ciure's Reach Principle, 2026, arXiv 2611.06925, preprint).
+9. Identifiability before measuring (2026-12-14): check whether the planned observables can tell the hypotheses apart. If two models (e.g. with and without a field) give exactly the same observables, that experiment decides nothing: find the different measurement that breaks the degeneracy and preregister that one.
+10. Two independent routes (2026-12-14): every key number or claim is obtained by two independent routes (different code, a different model or an analytic calculation). Mathematical statements are proved in Lean; a numerical value that crosses a threshold is certified with an interval argument (continuity or interval arithmetic), not by rounding.
+11. Reanalysing published work (2026-12-14): first reproduce with the authors' own code and data; check the parameters stated in the paper against those the code actually varies; look for gaps in the space of published results and decide whether they are forbidden by the model or simply unexplored before interpreting them.
 
 ## 6. Explicit credences
 Each hypothesis carries a subjective probability and is updated with a dated log in [07 Credence log](07-registro-de-credencias.md). This keeps "open-mindedness" measurable and stops it turning into belief.
