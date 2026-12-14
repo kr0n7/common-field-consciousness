@@ -15,5 +15,3 @@ The day excess is computed by the FFT pipeline (E18 code) and, independently, by
 ## 3. Unchanged
 Hypothesis, data, primary statistic, α and decision rule of the original preregistration.
 
-## 4. Two-route check result (run before the test step)
-20 random day-hours from the processed days: maximum relative error FFT vs direct lagged matrix products 1.6 × 10⁻¹³ (c_0) and 5.6 × 10⁻¹¹ (lag mean). Pass. Output: `results/E21/check_routes.json` (published with the results).

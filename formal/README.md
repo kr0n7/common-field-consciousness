@@ -23,4 +23,11 @@ lake env lean CFC/Check.lean
 | `F6_support_invariance`, `F6_example` | Hoffman et al.'s Markov → decorated-permutation map depends only on the support graph; two kernels with the same support and different stationary laws get the same permutation | F6 |
 | `N1_consistent_model` | An explicit model satisfies N-invariance, BG1 = 0 (compatible with E18) and a strictly positive variance channel: the axiom set is consistent and makes a new prediction | N1 |
 
-Scope: finite state spaces, laws as weight functions; conditional independence of receivers given the field is part of the model definition, not derived from measure theory.
+Scope and limits (after adversarial review, 2026-12-14). Most theorems are short algebraic or definitional facts; their value is in fixing the model exactly, not in depth. In particular:
+- `F1_closure_invisible` assumes the output does not depend on the field (A2 as stated) and concludes the law does not either: it formalises the definition of the "honest limit", it does not discover it.
+- `bg1_blind` and `variance_channel` are identities about conditional moments that the user supplies; the link from the XOR mask to "conditional mean constant" uses `bit_mean_pair`/`trial_mean` (exact alternating mask, independent bits), and conditional independence of eggs given the field is a modelling assumption. The factor 16 = (2m/50)² with m = 100 pairs is in the prose, not in Lean.
+- `N1_consistent_model` proves only the two covariance facts (zero mean-channel covariance, positive variance-channel covariance); Ax2, Ax4 and Ax6 are not instantiated as Lean statements. The model has no fixed scale: E21 bounds its parameter, it cannot refute it.
+- `e21_degenerate` / `e21_identified` hold by construction of the profile models; they state the identifiability logic, nothing deeper.
+- `dpOfRel` is our reconstruction of Hoffman et al.'s Definition 3 from the text; `F6_support_invariance` is proved for that reconstruction.
+- `F3_nogo` shows background (N-invariant) and additive models are incompatible except with zero coupling; it does not by itself classify experiments.
+- Finite state spaces, laws as weight functions; weights are required to sum to 1 (non-negativity where stated).

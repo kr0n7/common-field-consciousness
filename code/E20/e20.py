@@ -49,7 +49,7 @@ for p, f in enumerate(fs):
     d = np.diag(M); diag += list(d[~np.isnan(d)])
 # order information: per-participant matrices are symmetric copies?
 sym = all(np.array_equal(np.nan_to_num(pd.read_csv(f, index_col=0).values, nan=-1),
-                         np.nan_to_num(pd.read_csv(f, index_col=0).values.T, nan=-1)) for f in fs[:50])
+                         np.nan_to_num(pd.read_csv(f, index_col=0).values.T, nan=-1)) for f in fs)
 P = len(fs)
 def group(w):
     s = np.tensordot(w, S, 1); c = np.tensordot(w, C, 1)
