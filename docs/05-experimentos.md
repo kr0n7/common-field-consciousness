@@ -207,11 +207,11 @@ The original order (E4 → E8-A → E1 → E7 → E3.0 + E9 → E10 → E5 → E
 - **Question:** do human similarity data satisfy the Lawvere-metric axioms (zero self-distance, triangle inequality) assumed by the categorical approach to qualia, and are they asymmetric?
 - **Data:** colour similarity (OSF 9xwr2, per participant, ordered pairs), Rothkopf Morse and Miller-Nicely consonant confusions. Used in E7 only as symmetrised averages; no asymmetry or triangle statistic computed (declared).
 - **Preregistration:** [preregistro/E20-qualia-enriched-category.md](../preregistro/E20-qualia-enriched-category.md).
-- **Result:** H22 met. Triangle inequality holds within noise (colour 0.004 % significant violations, Morse 3.0 %); Morse asymmetric (p 0.0005). Colour order information absent (H22b not evaluable there); consonants not evaluable (only a symmetrised similarity is public). [results/E20/](../results/E20/README.md)
+- **Result:** H22 met. Triangle inequality holds within noise (colour 0.004 % significant violations, Morse 3.0 %); Morse asymmetric (p < 0.0005, optimistic: noise model too narrow). Colour order information absent (H22b not evaluable there); consonants not evaluable (only a symmetrised similarity is public). [results/E20/](../results/E20/README.md)
 
 ## E21. Variance channel of a shared background field in GCP 1 (H23, €0, public data) — DONE 2026-12-14
 - **Origin:** Lean-checked result (formal/): behind the GCP XOR mask a shared bias field is invisible in the mean (E18's BG1 is exactly zero for it) and survives only as cross-egg co-modulation of variance.
 - **Test:** zero-lag minus lagged (1-300 s) cross-egg covariance of z² − 1 in 1,000 fresh GCP 1 days (not used in E18).
 - **Preregistration:** [preregistro/E21-variance-channel-gcp.md](../preregistro/E21-variance-channel-gcp.md); amendment 1 (identifiability, two routes) before the test.
-- **Result:** null. Day excess −1.0 × 10⁻⁵ (CI −3.5 to 1.5 × 10⁻⁵), p 0.77. Bound: rms shared raw-bit bias e ≤ 0.029. With E18, both GCP 1 channels are closed for a bias-type field; only pre-XOR raw bits (not public) would go further. [results/E21/](../results/E21/README.md)
+- **Result:** null. Day excess −1.0 × 10⁻⁵ (CI −3.5 to 1.5 × 10⁻⁵), p 0.77. Bound: fast (< 300 s) rms shared raw-bit bias e ≤ 0.029 (CV 1). Holds for alternating-mask eggs; slow variation and Mindsong mean effects not covered. Pre-XOR raw bits (not public) would go further. [results/E21/](../results/E21/README.md)
 
