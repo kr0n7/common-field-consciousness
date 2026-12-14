@@ -258,3 +258,151 @@ theorem N1_consistent_model (m ε : ℝ) (hm : m ≠ 0) (hε : ε ≠ 0) :
   exact mul_pos this hv
 
 end CFC
+
+namespace CFC
+
+/-! ## 7. Identifiability of E21 (rule 9: constructive identifiability)
+
+Second-moment observables of a network: the cross-egg covariance of squared deviations
+for every pair. Model F (background field, Ax1: no spatial index) gives the same value
+`κ` for every pair. Model P (a shared *physical* modulation of the noise, e.g. a
+technical common cause) can give exactly the same numbers: the detection statistic alone
+does not identify a field. The degeneracy is broken only by the pair profile: a physical
+cause indexed by distance (or device) with a non-constant profile differs from F on some
+pair, while F is flat by construction. -/
+
+/-- Pairwise second-moment profile of a model on pairs of eggs. -/
+abbrev Profile (ι : Type*) := ι → ι → ℝ
+
+/-- Model F: flat profile (globality). -/
+def fieldProfile {ι : Type*} (κ : ℝ) : Profile ι := fun _ _ => κ
+
+/-- Model P: profile through a pair feature (distance class, device-type match). -/
+def physProfile {ι D : Type*} (κ : ℝ) (g : D → ℝ) (dist : ι → ι → D) : Profile ι :=
+  fun i j => κ * g (dist i j)
+
+/-- Degeneracy: if the physical profile is constant (g ≡ 1 on the features that occur),
+the two models are observationally identical on every pair. -/
+theorem e21_degenerate {ι D : Type*} (κ : ℝ) (g : D → ℝ) (dist : ι → ι → D)
+    (hg : ∀ i j, g (dist i j) = 1) : physProfile κ g dist = fieldProfile κ := by
+  funext i j; simp [physProfile, fieldProfile, hg]
+
+/-- Breaking the degeneracy: if two pairs have features with different `g`, no flat
+(field) profile equals the physical one, whatever `κ'` the field model uses. -/
+theorem e21_identified {ι D : Type*} (κ κ' : ℝ) (hκ : κ ≠ 0) (g : D → ℝ)
+    (dist : ι → ι → D) (i j k l : ι) (hne : g (dist i j) ≠ g (dist k l)) :
+    physProfile κ g dist ≠ fieldProfile κ' := by
+  intro h
+  have h1 := congrFun (congrFun h i) j
+  have h2 := congrFun (congrFun h k) l
+  simp only [physProfile, fieldProfile] at h1 h2
+  exact hne (mul_left_cancel₀ hκ (h1.trans h2.symm))
+
+/-- The detection statistic of E21 is the pair average; it cannot separate F from a flat
+physical profile with the same mean. -/
+theorem e21_mean_only {ι : Type*} [Fintype ι] (κ : ℝ) (p : Profile ι)
+    (hp : ∀ i j, p i j = κ) :
+    (∑ i, ∑ j, p i j) = ∑ i, ∑ j, fieldProfile (ι := ι) κ i j := by
+  simp [hp, fieldProfile]
+
+end CFC
+
+namespace CFC
+
+/-! ## 8. F4: Φ-indexed collapse (dynamical relevance) — consistency region
+
+Model (Chalmers-McQueen type, linear in an integration measure): a superposition of
+states of a system with integration `Φ` collapses at rate `λ Φ`. Dynamical relevance for
+a brain needs `λ Φb ≥ Γ` (Γ ≈ 1/(100 ms) = 10 s⁻¹). A tested system `s` that kept a
+superposition with measured collapse-rate bound `B` needs `λ Φs ≤ B`. -/
+
+/-- Exact consistency criterion (no rounding): an admissible coupling exists iff
+`Γ Φs ≤ B Φb`. -/
+theorem F4_consistent_iff (Γ B Φb Φs : ℝ) (hΦb : 0 < Φb) (hΦs : 0 < Φs) :
+    (∃ k : ℝ, Γ ≤ k * Φb ∧ k * Φs ≤ B) ↔ Γ * Φs ≤ B * Φb := by
+  constructor
+  · rintro ⟨k, h1, h2⟩
+    have := mul_le_mul_of_nonneg_right h1 hΦs.le
+    have h3 := mul_le_mul_of_nonneg_right h2 hΦb.le
+    nlinarith
+  · intro h
+    refine ⟨Γ / Φb, by rw [div_mul_cancel₀ _ hΦb.ne'], ?_⟩
+    rw [div_mul_eq_mul_div, div_le_iff₀ hΦb]
+    exact h
+
+/-- Monotone no-go: if the rate is any monotone function of `Φ` and a tested system has
+`Φs ≥ Φb`, the brain cannot be dynamically relevant unless the bound `B` already allows
+rate `Γ` in that system. -/
+theorem F4_monotone_nogo (r : ℝ → ℝ) (hr : Monotone r) (Γ B Φb Φs : ℝ)
+    (hb : Γ ≤ r Φb) (hs : r Φs ≤ B) (hΦ : Φb ≤ Φs) : Γ ≤ B :=
+  le_trans hb (le_trans (hr hΦ) hs)
+
+end CFC
+
+namespace CFC
+
+/-! ## 9. F6: audit of the Markov-chain → decorated-permutation map
+(Hoffman, Prakash & Prentner 2023, *Entropy* 25:129, Definitions 2-3)
+
+The map uses only *which* transitions have positive probability (communicating classes,
+recurrence), never the probabilities. We define it on the support relation, as in the
+paper's Definition 3 for arbitrary graphs, and prove that kernels with the same support
+get the same decorated permutation, while their stationary laws can differ. The map
+therefore discards all quantitative dynamics; masses, rates or amplitudes cannot come
+from it. -/
+
+section Hoffman
+variable {n : ℕ}
+
+/-- Reachability in the support graph. -/
+def reach (R : Fin n → Fin n → Prop) (a b : Fin n) : Prop := Relation.ReflTransGen R a b
+
+/-- Mutual communication. -/
+def comm (R : Fin n → Fin n → Prop) (a b : Fin n) : Prop := reach R a b ∧ reach R b a
+
+/-- `c` lies in the cyclic window `a, a+1, …, a+k` (mod n). -/
+def inWindow (a c : Fin n) (k : ℕ) : Prop := ∃ j ≤ k, (a.val + j) % n = c.val
+
+open Classical in
+/-- Decorated permutation (as a value in `ℕ`, `a ≤ σ a ≤ a + n`), defined from the support
+relation only: transient states are fixed; for a recurrent state, the first offset whose
+window contains its communicating class (offset `n` if none smaller works). -/
+noncomputable def dpOfRel (R : Fin n → Fin n → Prop) (a : Fin n) : ℕ :=
+  if (∀ b, reach R a b → reach R b a) then
+    (if h : ∃ k, k < n ∧ ∀ c, comm R a c → inWindow a c k then a.val + Nat.find h
+      else a.val + n)
+  else a.val
+
+/-- The map applied to a Markov kernel: through its support. -/
+noncomputable def dpOfKernel (Q : Fin n → Fin n → ℝ) : Fin n → ℕ :=
+  dpOfRel (fun a b => 0 < Q a b)
+
+/-- Support invariance: same positive pattern ⇒ same decorated permutation. -/
+theorem F6_support_invariance (Q Q' : Fin n → Fin n → ℝ)
+    (h : ∀ a b, 0 < Q a b ↔ 0 < Q' a b) : dpOfKernel Q = dpOfKernel Q' := by
+  have : (fun a b => 0 < Q a b) = (fun a b => 0 < Q' a b) := by
+    funext a b; exact propext (h a b)
+  unfold dpOfKernel; rw [this]
+
+end Hoffman
+
+/-- Two 2-state kernels with the same support (all entries positive) and different
+stationary laws: uniform for `Q`, `(5/6, 1/6)` for `Q'`. The decorated permutation is
+identical; the dynamics are not. -/
+theorem F6_example :
+    let Q : Fin 2 → Fin 2 → ℝ := fun _ _ => 1/2
+    let Q' : Fin 2 → Fin 2 → ℝ := fun a b =>
+      if a = 0 then (if b = 0 then 9/10 else 1/10) else (if b = 0 then 1/2 else 1/2)
+    dpOfKernel Q = dpOfKernel Q' ∧
+    -- π = (1/2, 1/2) is stationary for Q but not for Q'; (5/6, 1/6) is stationary for Q'
+    ((1/2 : ℝ) * Q 0 0 + 1/2 * Q 1 0 = 1/2) ∧
+    ((1/2 : ℝ) * Q' 0 0 + 1/2 * Q' 1 0 ≠ 1/2) ∧
+    ((5/6 : ℝ) * Q' 0 0 + 1/6 * Q' 1 0 = 5/6) := by
+  intro Q Q'
+  refine ⟨F6_support_invariance Q Q' ?_, ?_, ?_, ?_⟩
+  · intro a b; fin_cases a <;> fin_cases b <;> simp [Q, Q'] <;> norm_num
+  · simp [Q]; norm_num
+  · simp [Q']; norm_num
+  · simp [Q']; norm_num
+
+end CFC
