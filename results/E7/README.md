@@ -33,5 +33,12 @@ Language and vision controls, partial RSA and GW with 1000 permutations: [enmien
 ## Amendment 2
 Generalisation to objects, odours, Morse and consonants with 5 models: [enmienda2/README.md](enmienda2/README.md).
 
+## Publication
+Preprint (Zenodo, 2026-12-14, CC BY 4.0): "Shared relational geometry between human and machine quality spaces: label-free alignment, language-free controls, and cross-domain generalisation". DOI [10.5281/zenodo.25212149](https://doi.org/10.5281/zenodo.25212149). It reports this folder, [amendment 1](enmienda1/README.md) and [amendment 2](enmienda2/README.md); every number in it was checked against `results.csv`, `enmienda1/*.csv` and `enmienda2/*.csv` on 2026-12-14.
+
+Notes on the preprint:
+- CIELAB 8.6 % here vs 4.3 % in Kawakita et al. 2024: the preprint (section 3.1) documents that their LAB matrix used the CIEDE2000 colour difference, while `code/E7/colorspace.py` (`dist_matrix`) uses Euclidean distance in CIELAB, and that the GW search grids differ. That contribution has not been isolated by recomputing a CIEDE2000 matrix in this pipeline.
+- Rule D4 (amendment 2): the preprint says that Gemma-3-4B passes the partial-RSA criterion (D2) in objects and odours. Llama-3.2-3B also passes D2 in objects (partial RSA 0.15, Mantel p 0.0125; `enmienda2/rsa.csv`), as [enmienda2/README.md](enmienda2/README.md) states. This does not change D1, D3 or D4.
+
 ## Files
 `results.csv`, `scaling.txt`, `matrices/*.npy` (symmetric and `_asym`).
