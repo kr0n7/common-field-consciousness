@@ -19,6 +19,8 @@ Layers {21, 31, 41} of 62 × α {2, 4, 8, 16}. Fixed rule chose **layer 31, α =
 - Identification: 3/50 (6 %), all at the start of a semantically flooded answer ("Yes! It's snowing!").
 
 ## Reading
+
+> Interpretation: AI draft, not signed ([Framework](../../docs/02-marco-de-trabajo.md) rule 13). Applies to this README and its amendments until a human sign-off (name or handle, date) is added here.
 At this layer and strength the injection does not produce detection beyond a global shift towards "Yes": the model answers "Yes" to anything. It reproduces the Hahami et al. objection, not Anthropic's or Macar et al.'s positive result. Gaslight: the model does not mistake a word in the text for an injected thought (0/50 false "Yes").
 
 ## Limits

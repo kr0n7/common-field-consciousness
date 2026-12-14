@@ -5,6 +5,8 @@
 - `prueba_seca_stub.*`: dry run of `llm_trials.py` with a deterministic responder (S ≈ 0, compatible with a local model).
 
 ## Conclusions
+
+> Interpretation: AI draft, not signed ([Framework](../../docs/02-marco-de-trabajo.md) rule 13). Applies to this README and its amendments until a human sign-off (name or handle, date) is added here.
 1. Local models (common origin, noise, memory, shared output) give S ≤ 2; rate of S > 2 at the exact boundary ≈ 5 % (nominal).
 2. Positive control: S = 2√2 detected 100 %; S = 2.1 with power 0.90 at 2,500 trials/combination (0.8 with ~2,000).
 3. Leaks with signalling, biased RNG and postselection (flagged or silent) are flagged as INVALID in ≥ 98 % of replicates; false invalidations ≈ 2-4 %.
