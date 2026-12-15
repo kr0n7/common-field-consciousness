@@ -32,6 +32,7 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | [10 Analytic idealism](docs/10-analytic-idealism-testability.md) | Parallel line: testable predictions of analytic idealism (E14) |
 | [11 Background field](docs/11-background-field.md) | Local vs background field: predictions and re-reading of Line A |
 | [12 Mathematical foundations](docs/12-mathematical-foundations.md) | Formal frontier of Line A: literature map, formal programme F1-F6, task plan (not run) |
+| [13 Reproducibility and CI](docs/13-reproducibility.md) | Supported checks, CI, what remains manual |
 | [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H24 and their probability |
 | [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
 | [formal/](formal/README.md) | Lean 4 + Mathlib proofs of the background-field core (F1, F3, N1, variance channel) |
