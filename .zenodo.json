@@ -16,7 +16,10 @@
     "AI consciousness",
     "introspection",
     "hyperscanning",
-    "preregistration"
+    "preregistration",
+    "representational similarity",
+    "lean4",
+    "open science"
   ],
   "related_identifiers": [
     {
@@ -25,5 +28,6 @@
       "resource_type": "publication-preprint",
       "scheme": "doi"
     }
-  ]
+  ],
+  "version": "0.2.0"
 }
