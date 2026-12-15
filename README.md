@@ -27,12 +27,12 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | [02 Framework](docs/02-marco-de-trabajo.md) | Question levels, evidence, method rules |
 | [03 Initial summary](docs/03-resumen-inicial.md) | State of the field (Dec 2026) |
 | [04 Theory map](docs/04-mapa-de-teorias.md) | Theories and evidence, with sources |
-| [05 Experiments](docs/05-experimentos.md) | Protocols E1-E21 and E3-P, by line |
+| [05 Experiments](docs/05-experimentos.md) | Protocols E1-E22 and E3-P, by line |
 | [06 Living index: AI and labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, tools and papers on AI and consciousness |
 | [10 Analytic idealism](docs/10-analytic-idealism-testability.md) | Parallel line: testable predictions of analytic idealism (E14) |
 | [11 Background field](docs/11-background-field.md) | Local vs background field: predictions and re-reading of Line A |
 | [12 Mathematical foundations](docs/12-mathematical-foundations.md) | Formal frontier of Line A: literature map, formal programme F1-F6, task plan (not run) |
-| [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H23 and their probability |
+| [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H24 and their probability |
 | [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
 | [formal/](formal/README.md) | Lean 4 + Mathlib proofs of the background-field core (F1, F3, N1, variance channel) |
 | [code/](code/) | Code per experiment (E1, E3.0, E3P, E4, E5, E6, E7, E8, E10, E13-E20) |
@@ -70,6 +70,7 @@ Two models are separated: a *local/additive* field (grows with the number and pr
 | E5 | Gemma3-27B-IT (Q3_K_S, CPU), concept injection, N = 50. Bias-corrected detection null at α 4, 5, 6 and 8: the injection turns unrelated "No" questions into "Yes". A cosine probe reads the injected concept in layers 33-58 (≥ 40 %) but it collapses at the last layer (10 %); verbal identification 0-8 %. OLMo-3.1-32B (Q2_K): DPO roughly doubles a concept-specific detection signal that SFT already shows weakly, at equal α (p = 0.010 at α 2, 0.0001 at α 4); identification 0/50. [Results](results/E5/README.md) · [Amendment 2](results/E5/enmienda2/README.md) · [Amendment 3](results/E5/enmienda3/README.md) |
 | E6 | Public sleep EEG. Sleep-EDF (78 subjects): the wake→sleep trajectory turns 7.1 min before scored sleep onset (95 % CI −9.3 to −5.1; H2a met) with no critical slowing (H2b not met); a UBM wake/sleep probe (0.85) puts the turn at −8.5 min. DREAM (Siclari/Tononi N2 + Zhang & Wamsley): "experience" vs "nothing" is not decodable from the last 24 s (H1 null). [Results](results/E6/README.md) |
 | E7 | Real data (Kawakita 2024, 426 participants) vs Qwen2.5 0.5B-7B. Unsupervised GW alignment above chance from 3B instruct (top-1 15 %, 7B 5 %; p = 0.02); RSA with humans rises with scale (0 to 0.70). Amendment 1: survives colorimetry, pixel and color-name controls (partial RSA 0.27-0.34); language-free DINOv2 also shares the structure (0.36-0.40). [Results](results/E7/README.md) · [Amendment 1](results/E7/enmienda1/README.md) Amendment 2 (other domains): shared graded geometry extends to objects, odors and Morse (partial RSA 0.23-0.39), not to consonants; one-to-one GW only for objects with Qwen 7B (Holm p 0.01), so the preregistered generalization rule is not met. [Amendment 2](results/E7/enmienda2/README.md) GW for controls (100 permutations): CLIP p 0.0099, GloVe names p 0.03; DINOv2, random weights, RGB, ResNet and word2vec not significant. **Preprint:** [10.5281/zenodo.25212149](https://doi.org/10.5281/zenodo.25212149) |
+| E22 | E7 amendment 3 (H24): I-JEPA (latent prediction) vs MAE (pixel reconstruction), same ViT-H/14 and ImageNet-1k, against human colour and object geometry. **Preregistered 2026-12-15, not run.** [Preregistration](preregistro/E22-E7-amendment3-jepa.md) |
 | E13 | Line B (basal cognition). Preregistered reanalysis of public *Physarum* habituation data: decrement and spontaneous recovery replicate with salt (p < 10⁻⁵⁰ and < 10⁻¹¹); caffeine is not a repellent on crossing time and the preregistered specificity contrast was misspecified, so H14 as preregistered is not met. Transfer by fusion is mostly graded with the habituated fraction. [Results](results/E13/README.md) |
 
 Cross-line link (explicit): E7's shared relational geometry between humans and models is a *common-origin* correlation (same world, human text); it is not evidence for Line A. E8 is the bridge test: any channel-free correlation must satisfy |S| ≤ 2.

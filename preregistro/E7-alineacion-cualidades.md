@@ -44,3 +44,6 @@ Reason: the positive result of Qwen2.5 3B/7B instruct (p = 0.02, the minimum wit
 
 ## Amendment 2 (2026-12-11)
 Generalisation to objects (THINGS-48), odours (Dravnieks), consonants (Miller-Nicely) and Morse (Rothkopf), and to Llama-3.2-3B and Gemma-3-4B: [E7-enmienda2-dominios.md](E7-enmienda2-dominios.md).
+
+## Amendment 3 (2026-12-15, E22/H24, preregistered, not run)
+I-JEPA vs MAE (same ViT-H/14, same ImageNet-1k data; latent vs pixel prediction) in colour and objects: [E22-E7-amendment3-jepa.md](E22-E7-amendment3-jepa.md).
