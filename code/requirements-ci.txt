@@ -1,0 +1,8 @@
+# Minimal environment for the deterministic checks run in CI (docs/13-reproducibility.md).
+# Experiment-specific environments are documented per experiment; this file does not cover them.
+numpy==2.5.5
+scipy==1.18.1
+numba==0.68.1
+mne==1.13.2
+scikit-learn==1.10.0
+pytest==9.2.0

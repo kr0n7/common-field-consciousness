@@ -163,7 +163,7 @@ Research lines: **A · Common field** = E1, E2, E3.0, E3, E3-P, E8, E9, E10, E11
 - **Results:** [results/E13/](../results/E13/README.md). Next useful step: raw *Stentor* (Rajan 2023) or anticipation (Saigusa) data if they appear in a reachable repository; E12 still needs an own culture.
 
 ## Current priorities (audit 2026-12-13)
-Superseded on 2026-12-14 by the active-line cap in [01 Action plan](01-plan-de-accion.md#active-lines-cap-2026-12-14): four active lines, the rest parked with a reopening criterion.
+Superseded on 2026-12-14 by the active-line cap in [01 Action plan](01-plan-de-accion.md#active-lines-2026-12-15): four active lines, the rest parked with a reopening criterion; replaced on 2026-12-15 by the lead programme and six active lines chosen by the human researcher.
 
 The original order (E4 → E8-A → E1 → E7 → E3.0 + E9 → E10 → E5 → E3 (+E11) → E6 → E8-B → E12 → E2) is complete except for what needs hardware, participants or unpublished data. Open items, by priority:
 - **Line A (background field, [11 Background field](11-background-field.md)):** 1) E1 with GCP 2: add scheduled events every quarter (GCP 1 closed on 2026-04-03). 2) E2: wait for the multisite Ganzfeld. 3) E16: only with a dream source carrying daily timestamps. 4) E8-B: needs a pilot and 25 pairs. Tests of the local version (E3, E9, E10 amendment 2, E11) drop in priority: a null does not touch the background field.
@@ -223,3 +223,33 @@ The original order (E4 → E8-A → E1 → E7 → E3.0 + E9 → E10 → E5 → E
 - **Test:** partial RSA with humans (colour | CIELAB + RGB + random ViT-H; objects | GloVe + word2vec + random ViT-H), paired bootstrap of I-JEPA − MAE; GW top-1 with sequential null. Rules J1-J4; rule 9 and 12 sections in the preregistration.
 - **Preregistration:** [preregistro/E22-E7-amendment3-jepa.md](../preregistro/E22-E7-amendment3-jepa.md). Waiting for a go from the human contributor before computing any matrix.
 - **Watched:** 360°-JEPA (latent prediction along physical rays, 2026) announced code and weights; if released before the run, added as an exploratory pair.
+
+## E23. Composition of qualia geometries across domains (H25, €0, lead programme "geometry of experience") — PREREGISTERED 2026-12-15, NOT RUN
+- **Question:** do compound experiences have a geometry predictable from their components (Lawvere tensor r = 1, categorical product r = ∞, or Minkowski r between)?
+- **Test:** factorial A × B similarity data in two domain pairs (one cross-modal): decomposability contrasts and cross-validated Minkowski fit vs a free interaction model. Lean lemmas (F9) before data. If public data are lacking, waits for E24 phase B.
+- **Preregistration:** [preregistro/E23-qualia-geometry-composition.md](../preregistro/E23-qualia-geometry-composition.md).
+
+## E24. Shared geometry on novel artificial stimuli (H26, €0 phase A, Line B) — PREREGISTERED 2026-12-15, NOT RUN
+- **Question:** without shared language or culture, does relational geometry converge between models trained only on the stimuli and pretrained vision models, beyond the generator, and (phase B) with humans?
+- **Test:** CPPN textures (G1) with two control generators (Gabor mixtures, warped G1); partial RSA controlling for generator latents and pixels; GW. Phase B (human triplets) waits for participants and ethics.
+- **Preregistration:** [preregistro/E24-novel-artificial-stimuli.md](../preregistro/E24-novel-artificial-stimuli.md).
+
+## E25. Adversarial controls for E7 (H27, €0, Line B) — PREREGISTERED 2026-12-15, NOT RUN
+- **Question:** can E7's alignment be manufactured? Controls: shuffled-label word2vec, a synthetic corpus with planted random geometry (pipeline false-positive rate), models trained only on the test domain's statistics.
+- **Preregistration:** [preregistro/E25-E7-adversarial-controls.md](../preregistro/E25-E7-adversarial-controls.md).
+
+## E26. Variance-channel replication (H28, €0, Line A) — PREREGISTERED 2026-12-15, NOT RUN
+- **Question:** does E21's null replicate on independent data? GCP 2 raw data are not public, so 1,000 GCP 1 days disjoint from E21 (independent in time, not in network), frozen E21 pipeline and two-route check.
+- **Preregistration:** [preregistro/E26-variance-channel-replication.md](../preregistro/E26-variance-channel-replication.md).
+
+## E27. Detection without identification in humans, a baseline for E5 (H29, €0, Line B) — PREREGISTERED 2026-12-15, NOT RUN
+- **Question:** do public masking/attentional-blink data show detection above chance with identification at chance, as E5 does in models?
+- **Preregistration:** [preregistro/E27-human-report-gating.md](../preregistro/E27-human-report-gating.md).
+
+## E28. Sleep-transition replication on HMC (H30, €0, Line B) — PREREGISTERED 2026-12-15, NOT RUN
+- **Question:** does E6's trajectory turn ~7 min before scored sleep onset replicate on a second public dataset (HMC, 151 clinical PSGs) with the frozen pipeline?
+- **Preregistration:** [preregistro/E28-sleep-transition-replication.md](../preregistro/E28-sleep-transition-replication.md).
+
+## E29. Information geometry of the introspection channel (H31, €0, Line B) — PREREGISTERED 2026-12-15, BEFORE E5 AMENDMENT 5
+- **Question:** is the E5 profile that of a lossy channel with a last-layer bottleneck? Four predictions (DPI bound on identification, localisation readable mid-network, quantisation lowers capacity, detection survives low capacity) scored on E5 amendment 5.
+- **Preregistration:** [preregistro/E29-introspection-channel.md](../preregistro/E29-introspection-channel.md).

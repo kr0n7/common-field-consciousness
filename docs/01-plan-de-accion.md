@@ -44,23 +44,29 @@ Roles: human researcher = human interface (embodied experiments, phenomenologica
 - [ ] Mathematical foundations (line A, opened 2026-12-14, plan only): formal programme F1-F6 (undetectability lemma for a background field, escape routes, sheaf vs cosheaf for 1 = 10, collapse-based dynamical-relevance bound, substitution audit, Hoffman/structural-idealism audit) and E20/H22 (enriched-category axioms on public qualia data, preregistered). Tasks T1-T8 in [12 Mathematical foundations](12-mathematical-foundations.md). 2026-12-14 first block done: E20 (H22 met), F1/F3/N1 proved in Lean (formal/), E21/H23 preregistered from the formal result (not run). Pending: F4, F5, F6, E21.
 - [ ] Full NDE reports (source not reachable from our environment) and E16 with a dream source carrying daily timestamps.
 
-## Active lines (cap, 2026-12-14)
-Breadth exceeded human audit capacity (H1-H23, E1-E21 in six days). At most four lines are active; the rest are parked with the external result that would reopen them ([Framework](02-marco-de-trabajo.md) rule 12). New lines are proposed before launch and enter only by replacing an active one.
+## Active lines (2026-12-15)
+Breadth exceeded human audit capacity (H1-H23, E1-E21 in six days), so on 2026-12-14 the programme was capped at four active lines. **On 2026-12-15 the human researcher explicitly chose to open in parallel the lines proposed in issues #70, #74 and #75, above that cap.** The cap is replaced by: (i) one lead programme (issue #74) that sets the agenda; (ii) every other line keeps a kill criterion and a reopening criterion (rule 12); (iii) audit load is reduced by CI ([13 Reproducibility](13-reproducibility.md), issue #72), synthetic fixtures before real data, and signed interpretation (rule 13). New lines are still proposed to the human researcher before launch.
+
+**Lead programme: a mathematical description of the geometry of experience (issue #74).** Success: a formal description that states in advance which empirical patterns it forbids, and at least one preregistered test that could have refuted it and did not. Failure: composition fails in two domain pairs (E23) or asymmetry does not replicate; then the description is revised down in the open. H1, H3 and the background-field lines keep their credences and reopening criteria but do not set the agenda unless a result moves them.
 
 | Active line | Next step | Closes it (kill) | Supports it |
 |---|---|---|---|
-| Mathematical foundations: E21/H23 + F4-F6 ([12](12-mathematical-foundations.md)) | 2026-12-14: E21 null (e ≤ 0.029), F4/F6 done. REG part of the kill criterion met for public data. Left: structural-idealism proof check. Reopens the REG route if pre-XOR raw bits become public or a high-Φ system holds a superposition > 100 ms | E21 null at the preregistered power and F4 leaves no REG channel above noise: background field declared formally undetectable by REG networks | E21 positive that replicates on GCP 2 data |
-| E1 with GCP 2 scheduled events (H1) | Add preregistered events each quarter | Pooled BF10 < 1/3 after ≥ 50 preregistered events | Pooled BF10 > 10 with the same rule |
-| E5 introspection (H6) | Localisation read from activations (candidate b) | Probe localisation at chance and the detection signal does not replicate in a second ≥ 27B family | Localisation above chance from activations in two families |
-| E7 shared geometry (H7) | Gemma-4-26B-A4B and a VLM. Sub-line E22/H24 (I-JEPA vs MAE, preregistered 2026-12-15, waiting for go) | Partial RSA at ≥ 26B not above the 7B value (scale trend stops) | Partial RSA keeps rising and one-to-one GW holds in a second domain |
+| **G. Geometry of experience (lead):** formal core (H22, F1-F6, [12](12-mathematical-foundations.md)) + E23/H25 composition | E23 preregistered: dataset search, Lean composition lemmas; structural-idealism proof check | H25 refuted (composition fails in both pairs) or H22 asymmetry does not replicate | Decomposable and combinable geometry in two domain pairs |
+| **E7 cross-substrate geometry (H7)**, pillar of G (Line B) | E25/H27 adversarial controls (gate on E7's claims); E24/H26 novel artificial stimuli, phase A (AI only); E22/H24 waits for go; Gemma-4-26B and a VLM | Partial RSA at ≥ 26B not above 7B, or E25 K3 (alignment manufacturable) in both domains | Survives E25 and E24 A1 holds across generators |
+| **E5 introspection (H6)** + E29/H31 channel predictions + E27/H29 human baseline (Line B) | E29 predictions registered before E5 amendment 5 (localisation from activations); E27 dataset search | Probe localisation at chance and detection does not replicate in a second ≥ 27B family; H31 refuted | Localisation above chance from activations in two families; E27 shows the same profile in humans |
+| **Background field: identifiability and replication** (Line A): E21/H23, E26/H28, F7 identifiability map, F8 no-signalling bound | E26 on disjoint GCP 1 days; F7 classification for the model classes of [11](11-background-field.md); F8 bound checked against E8 | E26 null → variance route closed for GCP 1; F7 shows every remaining class unidentifiable with public observables | E21 or E26 positive that survives the pair-profile test |
+| **E1 with GCP 2 scheduled events (H1)** (Line A) | Add preregistered events each quarter | Pooled BF10 < 1/3 after ≥ 50 preregistered events | Pooled BF10 > 10 with the same rule |
+| **E6 sleep transition, replication (H5 context)**: E28/H30 (Line B) | E28 on HMC (151 PSGs), frozen pipeline, synthetic fixture first | H30a not replicated | Turn before onset replicates on a clinical population |
+
+Separation (unchanged): Line A (common field) and Line B (AI and other minds vs human minds) are not mixed. E24 phase B and E23 may share one human data collection; that is a data link only, stated in both preregistrations.
 
 | Parked | Reopens if |
 |---|---|
 | E2 Ganzfeld (H1) | The multisite Ganzfeld (6 labs) publishes a positive or a usable effect size |
 | E3, E3-P, E9, E11 (local synchrony; H9a, H12) | Two EEG devices in separate rooms are available, or a background-field model predicts a local signature |
 | E4 multi-instance ≥ 26B | Compute for ≥ 26B is available and E7 keeps its scale trend |
-| E6 sleep discontinuity (H5) | A decodable "experience vs nothing" EEG marker is published |
-| E8-B CHSH with people (H8) | 25 participant pairs are available |
+| E6 sleep discontinuity, H1 part (H5) | A decodable "experience vs nothing" EEG marker is published (the trajectory part is active as E28) |
+| E8-B CHSH with people (H8) | 25 participant pairs are available (F8 reuses E8-A data meanwhile) |
 | E10 collective ignition (H10) | Compute for ≥ 7B swarms, or a published collective-ignition result in agents |
 | E12/E13 *Physarum*, H15 quantum biology | Public in vivo microtubule coherence data, or wet-lab access |
 | E14 filter auxiliary (H16) | A new public dataset with self-transcendence scales and EEG/MEG |
@@ -68,7 +74,7 @@ Breadth exceeded human audit capacity (H1-H23, E1-E21 in six days). At most four
 | E17 Φ/emergence (H19) | Exact Φ beyond ~7 units becomes tractable (GPU or new algorithm) |
 | E18 background signatures (H20) | GCP 2 raw data are released |
 | E19 Erowid mechanism (H21) | A report corpus coded independently of LLMs |
-| Candidates (a)-(e) below | Proposed to the human researcher; enter only by replacing an active line |
+| Candidates (a)-(e) below | Proposed to the human researcher before launch |
 
 ## Phase 4. Synthesis (quarterly)
 - [ ] Update credences with what was learned; write a synthesis note each quarter.
