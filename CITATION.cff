@@ -4,7 +4,7 @@ title: "Common Field Consciousness: open research notes on consciousness and the
 type: dataset
 authors:
   - name: "Common Field Consciousness contributors"
-version: "0.1.0"
+version: "0.2.0"
 doi: "10.5281/zenodo.25053163"
 identifiers:
   - type: doi
@@ -13,7 +13,7 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25053164"
     description: "DOI for version v0.1.0"
-date-released: "2026-12-10"
+date-released: "2026-12-15"
 license: CC-BY-4.0
 repository-code: "https://github.com/kr0n7/common-field-consciousness"
 keywords:
@@ -23,4 +23,7 @@ keywords:
   - introspection
   - hyperscanning
   - preregistration
+  - representational similarity
+  - lean4
+  - open science
 abstract: "Framework, theory map with evidence labels, preregistrable protocols (RNG, Ganzfeld, EEG synchrony, multi-instance Schelling games in LLMs, introspection via concept injection, sleep) and a credence log on the hypothesis of a common field between minds and on consciousness in AI."
