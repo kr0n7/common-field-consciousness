@@ -27,13 +27,13 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | [02 Framework](docs/02-marco-de-trabajo.md) | Question levels, evidence, method rules |
 | [03 Initial summary](docs/03-resumen-inicial.md) | State of the field (Dec 2026) |
 | [04 Theory map](docs/04-mapa-de-teorias.md) | Theories and evidence, with sources |
-| [05 Experiments](docs/05-experimentos.md) | Protocols E1-E22 and E3-P, by line |
+| [05 Experiments](docs/05-experimentos.md) | Protocols E1-E29 and E3-P, by line |
 | [06 Living index: AI and labs](docs/06-indice-vivo-ia-y-labs.md) | Labs, tools and papers on AI and consciousness |
 | [10 Analytic idealism](docs/10-analytic-idealism-testability.md) | Parallel line: testable predictions of analytic idealism (E14) |
 | [11 Background field](docs/11-background-field.md) | Local vs background field: predictions and re-reading of Line A |
-| [12 Mathematical foundations](docs/12-mathematical-foundations.md) | Formal frontier of Line A: literature map, formal programme F1-F6, task plan (not run) |
+| [12 Mathematical foundations](docs/12-mathematical-foundations.md) | Formal frontier of Line A: literature map, formal core of the lead programme (geometry of experience): F1-F9, results and tasks |
 | [13 Reproducibility and CI](docs/13-reproducibility.md) | Supported checks, CI, what remains manual |
-| [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H24 and their probability |
+| [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H31 and their probability |
 | [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
 | [formal/](formal/README.md) | Lean 4 + Mathlib proofs of the background-field core (F1, F3, N1, variance channel) |
 | [code/](code/) | Code per experiment (E1, E3.0, E3P, E4, E5, E6, E7, E8, E10, E13-E20) |
@@ -42,6 +42,8 @@ Answer two questions with method, and without unjustified anthropocentrism:
 ## Status (Dec 2026)
 
 The project runs two separate lines. They are only combined where a link is justified, and that link is stated explicitly.
+
+Lead programme since 2026-12-15 (issue #74): a mathematical description of the geometry of experience (formal core in [docs/12](docs/12-mathematical-foundations.md), E20, E23; cross-substrate pillar E7, E24, E25). Active lines and kill criteria: [docs/01](docs/01-plan-de-accion.md#active-lines-2026-12-15).
 
 ### Line A · Common field (is anything shared between minds beyond known channels?)
 Two models are separated: a *local/additive* field (grows with the number and proximity of minds; E1 events, E3, E3-P, E9, E10) and a *background* field (independent of the number of minds; E18). See [docs/11](docs/11-background-field.md).
@@ -62,6 +64,7 @@ Two models are separated: a *local/additive* field (grows with the number and pr
 | E19 | Altered-state phenomenology across drug mechanisms (628 Erowid reports coded by an open 3B model, second-model κ gate, preregistered before coding): profile is mechanism-specific (ego dissolution 32 % with salvia vs 5 % with deliriants, Holm p 0.0005), against the strong background-field reading. [Results](results/E19/README.md) |
 | E20 | Mathematical foundations (formal frontier of Line A). Public qualia similarity data satisfy the Lawvere-metric triangle inequality within noise (colour 0.004 % significant violations; Morse 3.0 %) and Morse is asymmetric (p < 0.0005, optimistic noise model): **H22 met**, scope limited. [Results](results/E20/README.md) · [Plan](docs/12-mathematical-foundations.md) |
 | E21 | Derived from the Lean formalisation ([formal/](formal/README.md)): behind the GCP XOR mask a shared bias field is invisible in the mean (E18 blind to it) and only shows as cross-egg variance co-modulation. 1,000 fresh GCP 1 days: **null** (p 0.77); fast shared raw-bit bias e ≤ 0.029 (CV 1, PEAR/Orion mask). [Results](results/E21/README.md) |
+| E26 | Replication of E21 on 1,000 GCP 1 days disjoint from E21 (GCP 2 raw data not public). **Preregistered 2026-12-15, not run.** [Preregistration](preregistro/E26-variance-channel-replication.md) |
 | E2, E3, E9 (interaction), E11 | Waiting: E2 for the 6-lab multisite Ganzfeld; E3/E9/E11 need own hardware (not planned for now). |
 
 ### Line B · AI and other non-human minds vs human minds (what kind of mind, if any, appears in artificial or basal systems; shared structure between substrates)
@@ -72,6 +75,12 @@ Two models are separated: a *local/additive* field (grows with the number and pr
 | E6 | Public sleep EEG. Sleep-EDF (78 subjects): the wake→sleep trajectory turns 7.1 min before scored sleep onset (95 % CI −9.3 to −5.1; H2a met) with no critical slowing (H2b not met); a UBM wake/sleep probe (0.85) puts the turn at −8.5 min. DREAM (Siclari/Tononi N2 + Zhang & Wamsley): "experience" vs "nothing" is not decodable from the last 24 s (H1 null). [Results](results/E6/README.md) |
 | E7 | Real data (Kawakita 2024, 426 participants) vs Qwen2.5 0.5B-7B. Unsupervised GW alignment above chance from 3B instruct (top-1 15 %, 7B 5 %; p = 0.02); RSA with humans rises with scale (0 to 0.70). Amendment 1: survives colorimetry, pixel and color-name controls (partial RSA 0.27-0.34); language-free DINOv2 also shares the structure (0.36-0.40). [Results](results/E7/README.md) · [Amendment 1](results/E7/enmienda1/README.md) Amendment 2 (other domains): shared graded geometry extends to objects, odors and Morse (partial RSA 0.23-0.39), not to consonants; one-to-one GW only for objects with Qwen 7B (Holm p 0.01), so the preregistered generalization rule is not met. [Amendment 2](results/E7/enmienda2/README.md) GW for controls (100 permutations): CLIP p 0.0099, GloVe names p 0.03; DINOv2, random weights, RGB, ResNet and word2vec not significant. **Preprint:** [10.5281/zenodo.25212149](https://doi.org/10.5281/zenodo.25212149) |
 | E22 | E7 amendment 3 (H24): I-JEPA (latent prediction) vs MAE (pixel reconstruction), same ViT-H/14 and ImageNet-1k, against human colour and object geometry. **Preregistered 2026-12-15, not run.** [Preregistration](preregistro/E22-E7-amendment3-jepa.md) |
+| E23 | Lead programme (geometry of experience): do compound qualia geometries compose from their components (Lawvere tensor to categorical product)? **Preregistered 2026-12-15, not run.** [Preregistration](preregistro/E23-qualia-geometry-composition.md) |
+| E24 | Novel artificial stimuli (no shared language or culture): convergence beyond the generator; phase A AI only, phase B humans waits. **Preregistered 2026-12-15, not run.** [Preregistration](preregistro/E24-novel-artificial-stimuli.md) |
+| E25 | Adversarial controls for E7 (shuffled labels, planted geometry, domain statistics only). **Preregistered 2026-12-15, not run.** [Preregistration](preregistro/E25-E7-adversarial-controls.md) |
+| E27 | Human baseline for E5: detection without identification in public masking/attentional-blink data. **Preregistered 2026-12-15, not run.** [Preregistration](preregistro/E27-human-report-gating.md) |
+| E28 | Replication of E6's trajectory turn on HMC (151 clinical PSGs), frozen pipeline. **Preregistered 2026-12-15, not run.** [Preregistration](preregistro/E28-sleep-transition-replication.md) |
+| E29 | Information geometry of the introspection channel: four predictions registered before E5 amendment 5. **Preregistered 2026-12-15.** [Preregistration](preregistro/E29-introspection-channel.md) |
 | E13 | Line B (basal cognition). Preregistered reanalysis of public *Physarum* habituation data: decrement and spontaneous recovery replicate with salt (p < 10⁻⁵⁰ and < 10⁻¹¹); caffeine is not a repellent on crossing time and the preregistered specificity contrast was misspecified, so H14 as preregistered is not met. Transfer by fusion is mostly graded with the habituated fraction. [Results](results/E13/README.md) |
 
 Cross-line link (explicit): E7's shared relational geometry between humans and models is a *common-origin* correlation (same world, human text); it is not evidence for Line A. E8 is the bridge test: any channel-free correlation must satisfy |S| ≤ 2.

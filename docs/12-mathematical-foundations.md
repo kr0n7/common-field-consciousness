@@ -139,7 +139,19 @@ Central question: are Ax1-Ax6 jointly consistent with physical closure? Either o
 | A1 closure | dynamical relevance | F4 (calculation, pending) |
 | Noise not uniform / access to physical state | masking broken | requires raw-bit or device-state data (not public for GCP) |
 
+## 8. Tasks opened 2026-12-15 (issues #70, #74)
+This document is now the formal core of the lead programme "geometry of experience" ([01](01-plan-de-accion.md#active-lines-2026-12-15)). New tasks, each with a kill criterion:
+
+**F7. Identifiability map for background-field models (issue #70 item 1).** For each model class in [11](11-background-field.md) and F2 (constant, time-varying mean, bias type behind a mask, structured, filter-only), state which observables identify it: mean, variance, higher moments, cross-detector covariance, pair profile. Prove in Lean, extending `e21_degenerate`/`e21_identified`, which classes are structurally unidentifiable from each observable family. Purpose: say in advance what no RNG-network experiment can decide, so that channel-by-channel nulls are not over-read. Kill criterion: a complete classification for the model classes in docs/11 (done or shown impossible).
+
+**F8. No-signalling bound with fixed marginals (issue #70 item 4).** For any classical common-cause model with binary outcomes, derive the maximum of each correlator and of CHSH compatible with the observed marginals (local polytope intersected with the marginal constraints; linear programme, plus the Fréchet-Hoeffding bounds for single correlators as the analytic route). Prove the analytic part in Lean; publish the bound as a reusable result. Kill criterion: bound derived and checked against E8-A data (S = −0.38 must lie inside it; any point outside would be an error in data or in the bound).
+
+**F9 (formal part of E23).** Lean: ℓ¹ and ℓ^∞ products, and Minkowski combinations (1 ≤ r ≤ ∞), of Lawvere metrics are Lawvere metrics; decomposable and combinable dissimilarities restrict to their components. Fixes what [E23](../preregistro/E23-qualia-geometry-composition.md) may conclude.
+
+Empirical companions: E23/H25 (composition), E26/H28 (variance-channel replication). Introspection channel (E29/H31) is Line B and is formalised in its own preregistration.
+
 ## 6. Status log
+- 2026-12-15: lead programme (issue #74); F7, F8, F9 opened with E23 and E26 preregistered (not run).
 - 2026-12-14: line opened; literature map, formal programme and E20 preregistration fixed. Nothing executed.
 - 2026-12-14: adversarial review (second model) applied: wording of Lean claims downgraded to their exact scope, E21 scope (fast variation, PEAR/Orion), E20 deviations declared, H22 → 60-70 %.
 - 2026-12-14: second block: E21 null (e ≤ 0.029), F4 exact criterion and monotone no-go (Lean), F5 written, F6 Hoffman map audited (Lean), H22 revised to 70-80 % after issue #65.
