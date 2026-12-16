@@ -1,6 +1,6 @@
 # Preregistration E26: replication of the E21 variance-channel test on independent data (H28)
 
-- **Status:** preregistered 2026-12-15, **not run**. No data selected for this test have been downloaded.
+- **Status:** preregistered 2026-12-15 (no data downloaded then). **Run 2026-12-16: null** (p 0.42), see [results/E26](../results/E26/README.md).
 - **Line:** A (common field), background-field and identifiability sub-line (issue #70 item 5). Formal basis: `variance_channel` and `e21_*` theorems in `formal/CFC/Basic.lean`.
 
 ## 1. Question and hypothesis

@@ -15,3 +15,13 @@ import CFC.Basic
 #print axioms CFC.F4_monotone_nogo
 #print axioms CFC.F6_support_invariance
 #print axioms CFC.F6_example
+#print axioms CFC.F8_fh_upper
+#print axioms CFC.F8_fh_lower
+#print axioms CFC.F8_fh_upper_attained
+#print axioms CFC.chsh_det
+#print axioms CFC.F8_chsh_fixed_marginals
+#print axioms CFC.F7_obs_equiv
+#print axioms CFC.F7_masked_unidentifiable
+#print axioms CFC.F7_pair_law
+#print axioms CFC.F7_sign_blind
+#print axioms CFC.F7_slow_blind
