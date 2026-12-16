@@ -150,7 +150,24 @@ This document is now the formal core of the lead programme "geometry of experien
 
 Empirical companions: E23/H25 (composition), E26/H28 (variance-channel replication). Introspection channel (E29/H31) is Line B and is formalised in its own preregistration.
 
+## 9. Results of the background-field line (2026-12-16): F7, F8, E26
+**F7 (done; Lean `F7_*`, 26 theorems audited).** Identifiability map. Columns are observable families of an RNG network; "—" = structurally unidentifiable (no experiment on that family can decide, whatever the sample size).
+
+| Model class (docs/11, F2) | Mean | Variance | Higher moments | Cross-detector covariance of means (E18 BG1) | Cross-detector covariance of variances (E21/E26) | Pair profile (field vs shared physics) |
+|---|---|---|---|---|---|---|
+| Constant field (A3+A4) | — | — | — | — | — | — (`F1_constant_field_is_physics`: a re-parameterised physics) |
+| Filter-only under closure (A2) | — | — | — | — | — | — (`F1_closure_invisible`) |
+| Field added to uniform noise (one-time pad) | — | — | — | — | — | — (`F7_masked_unidentifiable`, all families) |
+| Bias field behind exact alternating XOR (PEAR, Orion) | — (`trial_mean`) | only e², not its sign | only e² (`F7_pair_law`, `F7_sign_blind`) | — (`bg1_blind`) | detects Var(e²) varying faster than the lag window; slow part — (`F7_slow_blind`) | needed for a field reading (`e21_identified`) |
+| Time-varying mean, unmasked (or Mindsong) | detects | — | — | detects | — | needed (`e21_identified`) |
+| Structured (sidereal/cosmic) | as the channel it acts through, plus harmonics | | | E18 BG2 | | needed |
+
+Consequences: (1) E1/E18/E21/E26 nulls never touch the first three rows; no RNG-network experiment can. (2) For bias fields behind XOR only Var(e²) on fast time scales is reachable; a slow or constant e² is undecidable from GCP outputs. (3) Any detection, in any class, is a field only with a flat pair profile and a non-flat physical alternative excluded. Kill criterion met (complete for the docs/11 classes).
+
+**F8 (done).** Any common-cause model with ±1 outcomes obeys −1 + |α+β| ≤ E_ab ≤ 1 − |α−β| (Lean, attained) and S ∈ [−2, 2] ∩ (sum of the four bounds) (Lean); the exact LP bound equals the capped sum (numerical, 3,000 random marginal sets). E8-A: local bound with its marginals S ∈ [−2.00, 1.46]; observed S = −0.38 inside. [results/F8](../results/F8/README.md).
+
 ## 6. Status log
+- 2026-12-16: background-field line run: F7 classification (Lean), F8 bound (Lean + LP; E8-A inside), E26 (see §9).
 - 2026-12-15: lead programme (issue #74); F7, F8, F9 opened with E23 and E26 preregistered (not run).
 - 2026-12-14: line opened; literature map, formal programme and E20 preregistration fixed. Nothing executed.
 - 2026-12-14: adversarial review (second model) applied: wording of Lean claims downgraded to their exact scope, E21 scope (fast variation, PEAR/Orion), E20 deviations declared, H22 → 60-70 %.

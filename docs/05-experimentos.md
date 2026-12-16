@@ -238,9 +238,10 @@ The original order (E4 → E8-A → E1 → E7 → E3.0 + E9 → E10 → E5 → E
 - **Question:** can E7's alignment be manufactured? Controls: shuffled-label word2vec, a synthetic corpus with planted random geometry (pipeline false-positive rate), models trained only on the test domain's statistics.
 - **Preregistration:** [preregistro/E25-E7-adversarial-controls.md](../preregistro/E25-E7-adversarial-controls.md).
 
-## E26. Variance-channel replication (H28, €0, Line A) — PREREGISTERED 2026-12-15, NOT RUN
+## E26. Variance-channel replication (H28, €0, Line A) — DONE 2026-12-16
 - **Question:** does E21's null replicate on independent data? GCP 2 raw data are not public, so 1,000 GCP 1 days disjoint from E21 (independent in time, not in network), frozen E21 pipeline and two-route check.
 - **Preregistration:** [preregistro/E26-variance-channel-replication.md](../preregistro/E26-variance-channel-replication.md).
+- **Result (2026-12-16, [results/E26](../results/E26/README.md)):** null, p 0.42 (1,000 disjoint days, two-route check passed); fast shared bias e ≤ 0.034 (E21 + E26 pooled, exploratory: 0.029). With E21, the variance route is closed for GCP 1 (preregistered rule). F7 ([12 §9](12-mathematical-foundations.md)) lists what no RNG-network observable can decide; F8 ([results/F8](../results/F8/README.md)) gives the fixed-marginal CHSH bound (E8-A inside).
 
 ## E27. Detection without identification in humans, a baseline for E5 (H29, €0, Line B) — PREREGISTERED 2026-12-15, NOT RUN
 - **Question:** do public masking/attentional-blink data show detection above chance with identification at chance, as E5 does in models?

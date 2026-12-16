@@ -406,3 +406,191 @@ theorem F6_example :
   · simp [Q']; norm_num
 
 end CFC
+
+namespace CFC
+
+/-! ## 10. F8: correlator and CHSH bounds of a classical common-cause model with fixed marginals
+
+Local model: hidden state `l : Λ` with weights `w`; outcomes `A₀ A₁ B₀ B₁ : Λ → ℝ` in `{-1, 1}`.
+Marginals `α i = E A_i`, `β j = E B_j`; correlators `E A_i B_j`. For `±1` values,
+`1 - AB = |A - B|` and `1 + AB = |A + B|` pointwise, which gives the Fréchet-Hoeffding
+bounds `-1 + |α + β| ≤ E[AB] ≤ 1 - |α - β|`. CHSH (`S = E₀₀ - E₀₁ + E₁₀ + E₁₁`, the
+convention of code/E8/chsh.py) stays in `[-2, 2]`. -/
+
+/-- A value in `{-1, 1}`. -/
+def Pm1 (x : ℝ) : Prop := x = 1 ∨ x = -1
+
+theorem pm1_one_sub_mul {x y : ℝ} (hx : Pm1 x) (hy : Pm1 y) : 1 - x * y = |x - y| := by
+  rcases hx with rfl | rfl <;> rcases hy with rfl | rfl <;> norm_num
+
+theorem pm1_one_add_mul {x y : ℝ} (hx : Pm1 x) (hy : Pm1 y) : 1 + x * y = |x + y| := by
+  rcases hx with rfl | rfl <;> rcases hy with rfl | rfl <;> norm_num
+
+/-- Fréchet-Hoeffding upper bound for any common-cause model. -/
+theorem F8_fh_upper {Λ : Type*} [Fintype Λ] (w : Λ → ℝ) (hw : ∀ l, 0 ≤ w l)
+    (h1 : ∑ l, w l = 1) (A B : Λ → ℝ) (hA : ∀ l, Pm1 (A l)) (hB : ∀ l, Pm1 (B l)) :
+    E w (fun l => A l * B l) ≤ 1 - |E w A - E w B| := by
+  have key : 1 - E w (fun l => A l * B l) = ∑ l, w l * |A l - B l| := by
+    unfold E
+    have : ∀ l, w l * |A l - B l| = w l - w l * (A l * B l) := by
+      intro l; rw [← pm1_one_sub_mul (hA l) (hB l)]; ring
+    simp_rw [this, Finset.sum_sub_distrib, h1]
+  have hab : E w A - E w B = ∑ l, w l * (A l - B l) := by
+    unfold E; rw [← Finset.sum_sub_distrib]; exact Finset.sum_congr rfl (fun l _ => by ring)
+  have : |E w A - E w B| ≤ ∑ l, w l * |A l - B l| := by
+    rw [hab]
+    refine (Finset.abs_sum_le_sum_abs _ _).trans (le_of_eq ?_)
+    exact Finset.sum_congr rfl (fun l _ => by rw [abs_mul, abs_of_nonneg (hw l)])
+  linarith
+
+/-- Fréchet-Hoeffding lower bound for any common-cause model. -/
+theorem F8_fh_lower {Λ : Type*} [Fintype Λ] (w : Λ → ℝ) (hw : ∀ l, 0 ≤ w l)
+    (h1 : ∑ l, w l = 1) (A B : Λ → ℝ) (hA : ∀ l, Pm1 (A l)) (hB : ∀ l, Pm1 (B l)) :
+    -1 + |E w A + E w B| ≤ E w (fun l => A l * B l) := by
+  have key : 1 + E w (fun l => A l * B l) = ∑ l, w l * |A l + B l| := by
+    unfold E
+    have : ∀ l, w l * |A l + B l| = w l + w l * (A l * B l) := by
+      intro l; rw [← pm1_one_add_mul (hA l) (hB l)]; ring
+    simp_rw [this, Finset.sum_add_distrib, h1]
+  have hab : E w A + E w B = ∑ l, w l * (A l + B l) := by
+    unfold E; rw [← Finset.sum_add_distrib]; exact Finset.sum_congr rfl (fun l _ => by ring)
+  have : |E w A + E w B| ≤ ∑ l, w l * |A l + B l| := by
+    rw [hab]
+    refine (Finset.abs_sum_le_sum_abs _ _).trans (le_of_eq ?_)
+    exact Finset.sum_congr rfl (fun l _ => by rw [abs_mul, abs_of_nonneg (hw l)])
+  linarith
+
+/-- The upper bound is attained: for any marginals in `[-1, 1]` there is a two-variable law
+(four weights on `{±1}²`) with those marginals and correlator `1 - |α - β|`. -/
+theorem F8_fh_upper_attained (α β : ℝ) (ha : |α| ≤ 1) (hb : |β| ≤ 1) :
+    ∃ p₁₁ p₁₀ p₀₁ p₀₀ : ℝ, 0 ≤ p₁₁ ∧ 0 ≤ p₁₀ ∧ 0 ≤ p₀₁ ∧ 0 ≤ p₀₀ ∧
+      p₁₁ + p₁₀ + p₀₁ + p₀₀ = 1 ∧ p₁₁ + p₁₀ - p₀₁ - p₀₀ = α ∧ p₁₁ + p₀₁ - p₁₀ - p₀₀ = β ∧
+      p₁₁ + p₀₀ - p₁₀ - p₀₁ = 1 - |α - β| := by
+  rw [abs_le] at ha hb
+  rcases le_total β α with h | h
+  · refine ⟨(1 + β)/2, (α - β)/2, 0, (1 - α)/2, by linarith, by linarith, le_refl _, by linarith,
+      by ring, by ring, by ring, ?_⟩
+    rw [abs_of_nonneg (by linarith)]; ring
+  · refine ⟨(1 + α)/2, 0, (β - α)/2, (1 - β)/2, by linarith, le_refl _, by linarith, by linarith,
+      by ring, by ring, by ring, ?_⟩
+    rw [abs_of_nonpos (by linarith)]; ring
+
+/-- CHSH for one deterministic strategy. -/
+theorem chsh_det {a₀ a₁ b₀ b₁ : ℝ} (h0 : Pm1 a₀) (h1 : Pm1 a₁) (h2 : Pm1 b₀) (h3 : Pm1 b₁) :
+    |a₀ * b₀ - a₀ * b₁ + a₁ * b₀ + a₁ * b₁| ≤ 2 := by
+  rcases h0 with rfl | rfl <;> rcases h1 with rfl | rfl <;> rcases h2 with rfl | rfl <;>
+    rcases h3 with rfl | rfl <;> norm_num
+
+/-- CHSH for any common-cause model, combined with the fixed-marginal bound:
+`S ≤ min(2, U₀₀ - L₀₁ + U₁₀ + U₁₁)` with `U = 1 - |α - β|`, `L = -1 + |α + β|`
+(and symmetrically for the lower side). -/
+theorem F8_chsh_fixed_marginals {Λ : Type*} [Fintype Λ] (w : Λ → ℝ) (hw : ∀ l, 0 ≤ w l)
+    (h1 : ∑ l, w l = 1) (A₀ A₁ B₀ B₁ : Λ → ℝ) (hA₀ : ∀ l, Pm1 (A₀ l)) (hA₁ : ∀ l, Pm1 (A₁ l))
+    (hB₀ : ∀ l, Pm1 (B₀ l)) (hB₁ : ∀ l, Pm1 (B₁ l)) :
+    let S := E w (fun l => A₀ l * B₀ l) - E w (fun l => A₀ l * B₁ l)
+      + E w (fun l => A₁ l * B₀ l) + E w (fun l => A₁ l * B₁ l)
+    |S| ≤ 2 ∧
+    S ≤ (1 - |E w A₀ - E w B₀|) - (-1 + |E w A₀ + E w B₁|)
+      + (1 - |E w A₁ - E w B₀|) + (1 - |E w A₁ - E w B₁|) ∧
+    (-1 + |E w A₀ + E w B₀|) - (1 - |E w A₀ - E w B₁|)
+      + (-1 + |E w A₁ + E w B₀|) + (-1 + |E w A₁ + E w B₁|) ≤ S := by
+  intro S
+  refine ⟨?_, ?_, ?_⟩
+  · have hS : S = ∑ l, w l * (A₀ l * B₀ l - A₀ l * B₁ l + A₁ l * B₀ l + A₁ l * B₁ l) := by
+      simp only [S, E, ← Finset.sum_sub_distrib, ← Finset.sum_add_distrib]
+      exact Finset.sum_congr rfl (fun l _ => by ring)
+    rw [hS]
+    refine (Finset.abs_sum_le_sum_abs _ _).trans ?_
+    calc ∑ l, |w l * (A₀ l * B₀ l - A₀ l * B₁ l + A₁ l * B₀ l + A₁ l * B₁ l)|
+        ≤ ∑ l, w l * 2 := Finset.sum_le_sum (fun l _ => by
+          rw [abs_mul, abs_of_nonneg (hw l)]
+          exact mul_le_mul_of_nonneg_left (chsh_det (hA₀ l) (hA₁ l) (hB₀ l) (hB₁ l)) (hw l))
+      _ = 2 := by rw [← Finset.sum_mul, h1, one_mul]
+  · have := F8_fh_upper w hw h1 _ _ hA₀ hB₀
+    have := F8_fh_lower w hw h1 _ _ hA₀ hB₁
+    have := F8_fh_upper w hw h1 _ _ hA₁ hB₀
+    have := F8_fh_upper w hw h1 _ _ hA₁ hB₁
+    simp only [S]; linarith
+  · have := F8_fh_lower w hw h1 _ _ hA₀ hB₀
+    have := F8_fh_upper w hw h1 _ _ hA₀ hB₁
+    have := F8_fh_lower w hw h1 _ _ hA₁ hB₀
+    have := F8_fh_lower w hw h1 _ _ hA₁ hB₁
+    simp only [S]; linarith
+
+end CFC
+
+namespace CFC
+
+/-! ## 11. F7: identifiability map for background-field model classes
+
+An observable family is any function of the joint output law. Two models with the same
+joint output law cannot be told apart by any observable (`F7_obs_equiv`). Combined with
+sections 1-4 and 7 this classifies the classes of docs/11 and the F2 table:
+
+* constant field (A3+A4) and filter-only under closure (A2): output law equals that of a
+  field-free physics (`F1_constant_field_is_physics`, `F1_closure_invisible`), so no
+  observable of any order identifies them;
+* field added to uniform noise: joint output law of two receivers is uniform whatever
+  the field (`mask_two_receivers`), so it is unidentifiable from every family
+  (`F7_masked_unidentifiable`);
+* bias field behind an exactly alternating XOR mask: the law of each masked bit pair
+  depends on the bias only through `e²` (`F7_pair_law`), so the sign is unidentifiable
+  from every observable (`F7_sign_blind`), the mean channel is blind (`trial_mean`), and
+  only the variance channel sees it, through `Var(e²)` (`variance_channel`);
+* a lag-subtracted statistic (E21) is blind to field variation slower than its lag window
+  (`F7_slow_blind`);
+* in every class, a detection identifies a field (versus a shared physical cause) only
+  through a non-flat pair profile (`e21_degenerate`, `e21_identified`). -/
+
+/-- Observational equivalence: equal output laws give equal values of every observable. -/
+theorem F7_obs_equiv {O : Type*} (L L' : O → ℝ) (h : L = L') (Φ : (O → ℝ) → ℝ) :
+    Φ L = Φ L' := by rw [h]
+
+/-- A field acting additively on uniform noise of two receivers is indistinguishable, by
+any observable of the joint output law, from no field at all (zero coupling). -/
+theorem F7_masked_unidentifiable {n : ℕ} [NeZero n] {Ω : Type*} [Fintype Ω]
+    (pω : Ω → ℝ) (h1 : ∑ ω, pω ω = 1) (φ₁ φ₂ : Ω → ZMod n)
+    (Φ : (ZMod n → ZMod n → ℝ) → ℝ) :
+    Φ (fun o₁ o₂ => ∑ ω, ∑ x₁ : ZMod n, ∑ x₂ : ZMod n,
+        pω ω * (1 / (n:ℝ)) * (1 / (n:ℝ)) *
+        ((if x₁ + φ₁ ω = o₁ then 1 else 0) * (if x₂ + φ₂ ω = o₂ then 1 else 0)))
+    = Φ (fun o₁ o₂ => ∑ ω, ∑ x₁ : ZMod n, ∑ x₂ : ZMod n,
+        pω ω * (1 / (n:ℝ)) * (1 / (n:ℝ)) *
+        ((if x₁ + (fun _ => (0 : ZMod n)) ω = o₁ then 1 else 0) *
+         (if x₂ + (fun _ => (0 : ZMod n)) ω = o₂ then 1 else 0))) := by
+  congr 1
+  funext o₁ o₂
+  rw [mask_two_receivers pω h1 φ₁ φ₂ o₁ o₂, mask_two_receivers pω h1 _ _ o₁ o₂]
+
+/-- Law of one masked bit pair `s = b₁ + (1 - b₂)`, bits independent with `P(1) = 1/2 + e`:
+`P(s = 0) = P(s = 2) = 1/4 - e²`, `P(s = 1) = 1/2 + 2e²`. -/
+theorem F7_pair_law (e : ℝ) :
+    (1 - (1/2 + e)) * (1/2 + e) = 1/4 - e^2 ∧
+    (1/2 + e) * (1 - (1/2 + e)) = 1/4 - e^2 ∧
+    (1/2 + e) * (1/2 + e) + (1 - (1/2 + e)) * (1 - (1/2 + e)) = 1/2 + 2 * e^2 := by
+  refine ⟨by ring, by ring, by ring⟩
+
+/-- Masked pair law as a function on `{0, 1, 2}`. -/
+noncomputable def pairLaw (e : ℝ) : Fin 3 → ℝ := fun s =>
+  if s = 0 then (1 - (1/2 + e)) * (1/2 + e)
+  else if s = 1 then (1/2 + e) * (1/2 + e) + (1 - (1/2 + e)) * (1 - (1/2 + e))
+  else (1/2 + e) * (1 - (1/2 + e))
+
+/-- Sign blindness: biases `e` and `-e` give the same masked pair law, hence the same value
+of every observable built from it (all moments, all orders). -/
+theorem F7_sign_blind (e : ℝ) (Φ : (Fin 3 → ℝ) → ℝ) : Φ (pairLaw e) = Φ (pairLaw (-e)) := by
+  congr 1
+  funext s
+  unfold pairLaw
+  split_ifs <;> ring
+
+/-- Slow-variation blindness of a lag-subtracted statistic: if the field state at the lag is
+the same as at zero lag (variation slower than the window), the zero-lag minus lagged
+covariance is exactly zero. -/
+theorem F7_slow_blind {α β : Type*} [Fintype α] (w : α → ℝ) (g : β → ℝ)
+    (a₀ aL : α → β) (hslow : ∀ x, aL x = a₀ x) :
+    Cov w (fun x => g (a₀ x)) (fun x => g (a₀ x)) - Cov w (fun x => g (a₀ x)) (fun x => g (aL x))
+      = 0 := by
+  simp [hslow]
+
+end CFC

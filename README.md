@@ -35,7 +35,7 @@ Answer two questions with method, and without unjustified anthropocentrism:
 | [13 Reproducibility and CI](docs/13-reproducibility.md) | Supported checks, CI, what remains manual |
 | [07 Credence log](docs/07-registro-de-credencias.md) | Hypotheses H1-H31 and their probability |
 | [preregistro/](preregistro/) | OSF template and draft preregistrations per experiment |
-| [formal/](formal/README.md) | Lean 4 + Mathlib proofs of the background-field core (F1, F3, N1, variance channel) |
+| [formal/](formal/README.md) | Lean 4 + Mathlib proofs of the background-field core (F1, F3, F4, F6, F7, F8, N1, variance channel) |
 | [code/](code/) | Code per experiment (E1, E3.0, E3P, E4, E5, E6, E7, E8, E10, E13-E20) |
 | [results/](results/) | Published results, nulls included |
 
@@ -64,7 +64,7 @@ Two models are separated: a *local/additive* field (grows with the number and pr
 | E19 | Altered-state phenomenology across drug mechanisms (628 Erowid reports coded by an open 3B model, second-model κ gate, preregistered before coding): profile is mechanism-specific (ego dissolution 32 % with salvia vs 5 % with deliriants, Holm p 0.0005), against the strong background-field reading. [Results](results/E19/README.md) |
 | E20 | Mathematical foundations (formal frontier of Line A). Public qualia similarity data satisfy the Lawvere-metric triangle inequality within noise (colour 0.004 % significant violations; Morse 3.0 %) and Morse is asymmetric (p < 0.0005, optimistic noise model): **H22 met**, scope limited. [Results](results/E20/README.md) · [Plan](docs/12-mathematical-foundations.md) |
 | E21 | Derived from the Lean formalisation ([formal/](formal/README.md)): behind the GCP XOR mask a shared bias field is invisible in the mean (E18 blind to it) and only shows as cross-egg variance co-modulation. 1,000 fresh GCP 1 days: **null** (p 0.77); fast shared raw-bit bias e ≤ 0.029 (CV 1, PEAR/Orion mask). [Results](results/E21/README.md) |
-| E26 | Replication of E21 on 1,000 GCP 1 days disjoint from E21 (GCP 2 raw data not public). **Preregistered 2026-12-15, not run.** [Preregistration](preregistro/E26-variance-channel-replication.md) |
+| E26 | Replication of E21 on 1,000 GCP 1 days disjoint from E21 (GCP 2 raw data not public): **null** (p 0.42), e ≤ 0.034. With E21 the variance route is closed for GCP 1. F7 identifiability map and F8 fixed-marginal CHSH bound in [docs/12](docs/12-mathematical-foundations.md). [Results](results/E26/README.md) |
 | E2, E3, E9 (interaction), E11 | Waiting: E2 for the 6-lab multisite Ganzfeld; E3/E9/E11 need own hardware (not planned for now). |
 
 ### Line B · AI and other non-human minds vs human minds (what kind of mind, if any, appears in artificial or basal systems; shared structure between substrates)
