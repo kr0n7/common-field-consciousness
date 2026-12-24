@@ -1,0 +1,130 @@
+{
+ "downloads/things/variables/im.mat": {
+  "sha256": "e779801eee7da1ea008a513f4746c5706cad9f390682dabf9457b3e34f481f27",
+  "bytes": 105708298,
+  "source": "https://osf.io/download/k4cyq/"
+ },
+ "downloads/things/variables/words48.mat": {
+  "sha256": "b6a0cc9058138293b5b0a39d503f41be965ea22572db60af19c0e930d66bf8a0",
+  "bytes": 643,
+  "source": "https://osf.io/download/js96m/"
+ },
+ "downloads/things/variables/words.mat": {
+  "sha256": "6b18fabf86c5d7e69d5f34c65dfa9625a3c08b4e078a5a0f83870f7e90a031ad",
+  "bytes": 14488,
+  "source": "https://osf.io/download/qe8sj/"
+ },
+ "models--facebook--ijepa_vith14_1k/snapshots/f157467ea509bc356ff9f61fd3c0d840eec5e04e/.gitattributes": {
+  "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+  "bytes": 1519,
+  "source": "hf:facebook/ijepa_vith14_1k"
+ },
+ "models--facebook--ijepa_vith14_1k/snapshots/f157467ea509bc356ff9f61fd3c0d840eec5e04e/config.json": {
+  "sha256": "4ea10a6c56020bfcdaff768056a3d5763b991c81da9556a79ef1ad0a06d61846",
+  "bytes": 497,
+  "source": "hf:facebook/ijepa_vith14_1k"
+ },
+ "models--facebook--ijepa_vith14_1k/snapshots/f157467ea509bc356ff9f61fd3c0d840eec5e04e/model.safetensors": {
+  "sha256": "ad6c1f6e318ace5633bea4496bc5c76248f6dc59c9a0d8a010cf31ed9dee2da8",
+  "bytes": 2523108984,
+  "source": "hf:facebook/ijepa_vith14_1k"
+ },
+ "models--facebook--ijepa_vith14_1k/snapshots/f157467ea509bc356ff9f61fd3c0d840eec5e04e/preprocessor_config.json": {
+  "sha256": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+  "bytes": 325,
+  "source": "hf:facebook/ijepa_vith14_1k"
+ },
+ "models--facebook--ijepa_vith14_1k/snapshots/f157467ea509bc356ff9f61fd3c0d840eec5e04e/README.md": {
+  "sha256": "c8994b9403b518abe546573e9df8fdf4e98972be70be44243c23cdca72df9b12",
+  "bytes": 3115,
+  "source": "hf:facebook/ijepa_vith14_1k"
+ },
+ "models--facebook--vit-mae-huge/snapshots/fb81d96af90a5819874d638f8f576033f04e38ef/.gitattributes": {
+  "sha256": "fa057bb09b78fe6d33af5a01440be5e8c881cd8055de35ee5588ea759cf57bfc",
+  "bytes": 1175,
+  "source": "hf:facebook/vit-mae-huge"
+ },
+ "models--facebook--vit-mae-huge/snapshots/fb81d96af90a5819874d638f8f576033f04e38ef/config.json": {
+  "sha256": "00ef935ec884f0ed85aadaeba47457d80d073b9181554d74b0cc617ef0e903c1",
+  "bytes": 677,
+  "source": "hf:facebook/vit-mae-huge"
+ },
+ "models--facebook--vit-mae-huge/snapshots/fb81d96af90a5819874d638f8f576033f04e38ef/preprocessor_config.json": {
+  "sha256": "a250969c94afba52d785a0e08dd36e13aeda97c4dd2b7fd0d24b457288536cea",
+  "bytes": 217,
+  "source": "hf:facebook/vit-mae-huge"
+ },
+ "models--facebook--vit-mae-huge/snapshots/fb81d96af90a5819874d638f8f576033f04e38ef/pytorch_model.bin": {
+  "sha256": "89404c28ea8289eaf371f926b9b947738e58135c4e094c2402b033c794414a68",
+  "bytes": 2628551461,
+  "source": "hf:facebook/vit-mae-huge"
+ },
+ "models--facebook--vit-mae-huge/snapshots/fb81d96af90a5819874d638f8f576033f04e38ef/README.md": {
+  "sha256": "4bb4887ab2335a757970c919c85663d214f88c7c2fb1566141f4502a356eb1da",
+  "bytes": 2968,
+  "source": "hf:facebook/vit-mae-huge"
+ },
+ "models--facebook--vit-mae-huge/snapshots/fb81d96af90a5819874d638f8f576033f04e38ef/tf_model.h5": {
+  "sha256": "e357e5e8a2e6c86129a081c51a9262291145abf253ca1711474a1b3fdc71d5fb",
+  "bytes": 2629173320,
+  "source": "hf:facebook/vit-mae-huge"
+ },
+ "models--facebook--ijepa_vitg16_22k/snapshots/2306205e956b753a39dae4fd38ec1c74145257d3/.gitattributes": {
+  "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+  "bytes": 1519,
+  "source": "hf:facebook/ijepa_vitg16_22k"
+ },
+ "models--facebook--ijepa_vitg16_22k/snapshots/2306205e956b753a39dae4fd38ec1c74145257d3/config.json": {
+  "sha256": "f8c586acc62e9e448eef1b31903f92879de73d07f95f73d22defc57caa50d6fb",
+  "bytes": 513,
+  "source": "hf:facebook/ijepa_vitg16_22k"
+ },
+ "models--facebook--ijepa_vitg16_22k/snapshots/2306205e956b753a39dae4fd38ec1c74145257d3/model.safetensors": {
+  "sha256": "1eb25fdbbcbac89bce19da8ba74f677b6388864af934e470799f71ca3433ff3e",
+  "bytes": 4045549448,
+  "source": "hf:facebook/ijepa_vitg16_22k"
+ },
+ "models--facebook--ijepa_vitg16_22k/snapshots/2306205e956b753a39dae4fd38ec1c74145257d3/preprocessor_config.json": {
+  "sha256": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+  "bytes": 325,
+  "source": "hf:facebook/ijepa_vitg16_22k"
+ },
+ "models--facebook--ijepa_vitg16_22k/snapshots/2306205e956b753a39dae4fd38ec1c74145257d3/README.md": {
+  "sha256": "14eea2675a57fe85bedc2d3f407ded4d9fb49e011843ea9cd2bc9fc8bc0bab08",
+  "bytes": 3118,
+  "source": "hf:facebook/ijepa_vitg16_22k"
+ },
+ "downloads/360-jepa-c-dinov3-l.pth": {
+  "sha256": "33cf1b4d0d80dc419ec8a525fbe9d3e53f911261d993707f7cb526c72cb2f82f",
+  "bytes": 1212651965,
+  "source": "hf:Sofilyzia/360-JEPA"
+ },
+ "facebook/dinov3-vitl16-pretrain-lvd1689m": {
+  "error": "GatedRepoError: 401 Client Error (recorded at download attempt, download_assets.py)"
+ },
+ "downloads/360-jepa-c-mtpano-140k.pth": {
+  "sha256": "b5bce92e7ff613ec702eb9ebe5c6467f6b0d8c6f8f63c4d346efcf9b986d3f68",
+  "bytes": 1212653292,
+  "source": "https://huggingface.co/Sofilyzia/360-JEPA/resolve/main/360-jepa-c-mtpano-140k.pth"
+ },
+ "models--jdzhang0929--MTPano/snapshots/0337a682b8a8e104422be1ee0113088068c84dfc/.gitattributes": {
+  "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+  "bytes": 1519,
+  "source": "hf:jdzhang0929/MTPano"
+ },
+ "models--jdzhang0929--MTPano/snapshots/0337a682b8a8e104422be1ee0113088068c84dfc/mtpano_model_140k.pth.tar": {
+  "sha256": "6c42f4dbeb5202e7ee59706363e5829d639bdbfcf0906a2ee5acc9b9ca9ec263",
+  "bytes": 7019027602,
+  "source": "hf:jdzhang0929/MTPano"
+ },
+ "models--jdzhang0929--MTPano/snapshots/0337a682b8a8e104422be1ee0113088068c84dfc/mtpano_model_408k.pth.tar": {
+  "sha256": "ce7c896afeddf72d0f7a2472bb5f3361ad6448ecad643fa9f8e092653793985d",
+  "bytes": 7019027602,
+  "source": "hf:jdzhang0929/MTPano"
+ },
+ "models--jdzhang0929--MTPano/snapshots/0337a682b8a8e104422be1ee0113088068c84dfc/README.md": {
+  "sha256": "2d0834c57e3e3d3b0e227974b736cc8c465a6b4749ed35e2c7fc36debcd2da36",
+  "bytes": 4879,
+  "source": "hf:jdzhang0929/MTPano"
+ }
+}
