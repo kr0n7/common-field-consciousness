@@ -1,0 +1,11 @@
+domain,model,partial_rsa,note
+colour,vis__dinov2s,0.3402,"stored E7 matrix, E22 covariate set (CIELAB+RGB+vith_random)"
+colour,vis__dinov2b,0.2826,"stored E7 matrix, E22 covariate set (CIELAB+RGB+vith_random)"
+colour,vis__clip,0.2144,"stored E7 matrix, E22 covariate set (CIELAB+RGB+vith_random)"
+colour,qwen2.5__7__instruct,0.334,"stored E7 matrix, E22 covariate set (CIELAB+RGB+vith_random)"
+objects,qwen2.5-7b-instruct,0.279,"stored E7 amendment-2 matrix, E22 covariate set (GloVe+word2vec+vith_random)"
+objects,qwen2.5-3b-instruct,0.3138,"stored E7 amendment-2 matrix, E22 covariate set (GloVe+word2vec+vith_random)"
+objects,llama-3.2-3b-instruct,0.1501,"stored E7 amendment-2 matrix, E22 covariate set (GloVe+word2vec+vith_random)"
+objects,gemma-3-4b-it,0.2605,"stored E7 amendment-2 matrix, E22 covariate set (GloVe+word2vec+vith_random)"
+colour,ijepa_h,0.2982,E22
+objects,ijepa_h,0.3095,E22
