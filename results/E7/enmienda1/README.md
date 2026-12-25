@@ -61,6 +61,8 @@ Run with the same sequential procedure but capped at **100 permutations** instea
 - Overall: one-to-one alignment above chance is found in CIELAB, Qwen 3B/7B, CLIP and GloVe; not in self-supervised vision, ImageNet ResNet or pixel space.
 
 ## Preregistered decisions
+
+> Interpretation: AI draft, not signed ([Framework](../../../docs/02-marco-de-trabajo.md) rule 13). Applies to this README and its amendments until a human sign-off (name or handle, date) is added here.
 - **R1, language-free route: YES (by RSA).** DINOv2 small/base, without any language, share with humans structure that CIELAB does not explain (0.40 / 0.36). It holds when additionally controlling for RGB and for the same network with random weights (0.35 / 0.28, exploratory). The random network also exceeds CIELAB (0.25): part of the signal is pixel geometry, but visual training adds +0.10-0.15. DINOv2 GW pending.
 - **R2, inheritance from the language of names in the LLM: NO.** Adding GloVe or word2vec of names lowers Qwen's partial by < 2 % (0.33 → 0.33). The extra-colorimetric part of the LLM does not come from colour-name co-occurrence. And 0.27-0.29 remains even when controlling for trained DINOv2: Qwen and DINOv2 capture different parts of the human structure.
 - **R3, language helps vision: NO, the opposite.** CLIP (image trained with text) is less human than DINOv2 beyond CIELAB (−0.13 to −0.17, CI excludes 0).

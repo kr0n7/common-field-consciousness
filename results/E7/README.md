@@ -15,6 +15,8 @@ Run 2026-12-10, CPU (4 cores), bfloat16. Human data: Kawakita et al. 2024 (OSF 9
 Chance top-1 = 1/93 = 1.1 %. Published reference (Kawakita 2024): GPT-4 91.4 %, GPT-3.5 11.8 %, CIELAB 4.3 %.
 
 ## Reading
+
+> Interpretation: AI draft, not signed ([Framework](../../docs/02-marco-de-trabajo.md) rule 13). Applies to this README and its amendments until a human sign-off (name or handle, date) is added here.
 - **H1 (alignment > chance):** yes for 3B instruct and 7B instruct (p = 0.02, the minimum with 50 permutations); no for ≤ 1.5B or for 3B base.
 - **H2 (scale):** RSA grows monotonically with size (rho = 1.0 in instruct and base; slope 0.68 per decade in instruct). Top-1 is not monotonic: 3B instruct (15 %) beats 7B instruct (5 %) even though 7B has higher RSA. Top-1 GW is sensitive to fine structure; the global geometry is already there, one-to-one matching not yet.
 - **H3 (exploratory):** instruct > base at equal size (3B: 0.60 vs 0.27 RSA). 7B instruct is close to CIELAB in RSA (0.70 vs 0.76) but far from the human ceiling (76 % top-1) and from GPT-4 (91 %).
