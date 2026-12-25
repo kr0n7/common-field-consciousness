@@ -1,6 +1,8 @@
 # Preregistration E21: the variance channel of a shared background field in GCP 1 (H23)
 
-Line A, mathematical-foundations sub-line. Derived from the Lean-checked results in [formal/](../formal/README.md) (sections 3, 4 and 6 of `CFC/Basic.lean`) and [docs/12](../docs/12-mathematical-foundations.md). Fixed 2026-12-14, **before** any squared-deviation statistic was computed on GCP data. Not run: execution waits for the go-ahead.
+- **Status:** preregistered 2026-12-14, fixed before data. **Run: null** (one-sided p = 0.77), rms bias bound e ≤ 0.029; see [results/E21](../results/E21/README.md).
+
+Line A, mathematical-foundations sub-line. Derived from the Lean-checked results in [formal/](../formal/README.md) (sections 3, 4 and 6 of `CFC/Basic.lean`) and [docs/12](../docs/12-mathematical-foundations.md). Fixed 2026-12-14, **before** any squared-deviation statistic was computed on GCP data.
 
 ## 1. Why
 GCP eggs XOR their raw bits with a balanced mask (alternating 1010… for PEAR/Orion; a balanced 560-bit mask for Mindsong). Formal result (proved): a field that acts as a shared **bias** on raw bits cancels exactly in the mean of every masked pair, so the per-second sum keeps mean 100 and the BG1 statistic of E18 (zero-lag cross-egg product of z) is exactly zero (`bg1_blind`). The same field lowers every egg's variance by a factor 1 − 4e²; if e varies in time and is shared, the cross-egg covariance of squared deviations is 16·Var(e²) in z units (`variance_channel`), strictly positive when e² varies (`var_pos_of_two_values`). E1 and E18 were therefore blind by construction to the simplest background field that acts on the noise source. E21 tests the only channel left open.

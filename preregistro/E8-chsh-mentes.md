@@ -4,7 +4,7 @@
 
 Based on [plantilla-osf.md](plantilla-osf.md) and on the protocol in [docs/05-experimentos.md](../docs/05-experimentos.md). Fields prefilled from the protocol; anything marked **TO BE FIXED** is decided before registration.
 
-- **Status:** draft
+- **Status:** run. Phase A run 2026-12-10 (pipeline audit and real run, two instances of qwen2.5:1.5b, 10,000 trials): S = -0.38, clean audit. Phase B without participants run 2026-12-11: LLM agents that know the game and agree a pact exceed 75 % wins in 0/20 cases. The human phase of phase B has not been run. Results: [results/E8](../results/E8/README.md).
 
 ## Hypotheses
 - H1 (local-model prediction): |S| ≤ 2 in phase A (LLM) and in phase B (humans).
