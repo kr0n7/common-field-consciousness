@@ -4,7 +4,7 @@ title: "Common Field Consciousness: open research notes on consciousness and the
 type: dataset
 authors:
   - name: "Common Field Consciousness contributors"
-version: "0.2.0"
+version: "0.3.0"
 doi: "10.5281/zenodo.25053163"
 identifiers:
   - type: doi
@@ -13,7 +13,10 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25053164"
     description: "DOI for version v0.1.0"
-date-released: "2026-12-15"
+  - type: doi
+    value: "10.5281/zenodo.25301546"
+    description: "DOI for version v0.2.0"
+date-released: "2026-12-25"
 license: CC-BY-4.0
 repository-code: "https://github.com/kr0n7/common-field-consciousness"
 keywords:
