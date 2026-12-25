@@ -1,6 +1,6 @@
 # Preregistration E22 · E7 amendment 3 (2026-12-15): does latent prediction of the world give a more human relational geometry than pixel reconstruction? (H24)
 
-- **Status:** preregistered 2026-12-15, **not run**. No model matrix has been computed for any model listed here. Execution waits for an explicit go from the human contributor.
+- **Status:** preregistered 2026-12-15. **Run 2026-12-24: H24 supported by J1** (Δ partial RSA I-JEPA − MAE: colour +0.4082 [0.2732, 0.5505]; objects +0.2581 [0.1063, 0.3959]; `ijepa_h` passes J3 in both domains, `mae_h` fails J3 in both at the preregistered readout). J2 positive only via MAE in colour. The run was executed after the explicit go from the human contributor that this preregistration required. See [results/E22](../results/E22/README.md).
 - **Line:** B (AI and other minds vs human minds). Sub-line of E7 (H7); it does not open a new active line.
 - **Base:** [E7-alineacion-cualidades.md](E7-alineacion-cualidades.md) (original and amendment 1) and [E7-enmienda2-dominios.md](E7-enmienda2-dominios.md). Same human data, same analysis code paths.
 
