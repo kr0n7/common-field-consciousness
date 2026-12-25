@@ -88,6 +88,8 @@ J2: `ijepa_h` does not align item-to-item in either domain (colour top-1 = 0 %; 
 
 ## Decision rules and credences
 
+> Interpretation: AI draft, not signed ([Framework](../../docs/02-marco-de-trabajo.md) rule 13). Applies to this README and its amendments until a human sign-off (name or handle, date) is added here.
+
 - **J1 (H24): supported** (Δ > 0, CI excluding 0, in both domains; `ijepa_h` passes J3 in both). H24's credence moves up from its prior of 45–55 %.
 - **J2 (H7): positive via MAE in colour** (Holm p = 0.036), negative for I-JEPA in both domains and for every model in objects. H7's credence moves only by this rule: language-free item alignment was found, by the pixel-reconstruction model and only in the domain where the preregistration itself warns the evidence is weakest.
 - **Stopping rule:** the sub-line closes only if J1 is not supported in both domains **and** J2 is negative for `ijepa_h` and `ijepa_g`. Neither condition holds (J1 is supported), so the sub-line does not close.

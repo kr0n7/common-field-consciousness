@@ -29,6 +29,8 @@ Bold: Mantel p ≤ 0.002; * p < 0.05; ns not significant. Full tables: `gw.csv`,
 - **D4 (families):** no non-Qwen model passes D1. Gemma 4B does pass D2 in objects and odours.
 
 ## Reading
+
+> Interpretation: AI draft, not signed ([Framework](../../../docs/02-marco-de-trabajo.md) rule 13). Applies to this README and its amendments until a human sign-off (name or handle, date) is added here.
 - The graded geometry (RSA) shared with humans appears in 3 of 4 new domains and survives each domain's physical or lexical reference; it grows with scale in odours (0.19 → 0.39) and Morse.
 - Label-free one-to-one matching (GW) only emerges in colour (amendment 1) and objects, and only with Qwen 7B in objects: at this scale the fine structure is not enough to identify items outside colour.
 - Odours: chemistry (Morgan) aligns by GW better than any LLM, although the LLMs capture more perceptual variance (RSA) than chemistry.
