@@ -1,4 +1,4 @@
-/home/user/common-field-consciousness/code/E3.0/criterio_b.py:52: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+code/E3.0/criterio_b.py:52: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
   mont = mne.channels.make_standard_montage("standard_1005")
 /usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
   warnings.warn(depr_msg, FutureWarning)

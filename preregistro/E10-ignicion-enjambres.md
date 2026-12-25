@@ -4,7 +4,7 @@
 
 Based on [plantilla-osf.md](plantilla-osf.md) and on the protocol in [docs/05-experimentos.md](../docs/05-experimentos.md). Fields prefilled from the protocol; anything marked **TO BE FIXED** is decided before registration.
 
-- **Status:** run 2026-12-10 (results in [results/E10](../results/E10/README.md)). Scale extension 2026-12-11 with Qwen2.5-3B, Llama-3.2-3B and Gemma-3-4B, same design and analysis, 5 replicates ([results/E10/scale3b](../results/E10/scale3b/README.md)).
+- **Status:** run 2026-12-10 (results in [results/E10](../results/E10/README.md)). Scale extension 2026-12-11 with Qwen2.5-3B, Llama-3.2-3B and Gemma-3-4B, same design and analysis, 5 replicates ([results/E10/scale3b](../results/E10/scale3b/README.md)). An earlier draft of this preregistration, [E10-ignicion-colectiva.md](E10-ignicion-colectiva.md), was superseded by this version before the run.
 
 ## Hypotheses
 - H1: with a limited-capacity board, adoption of a signal as a function of its strength follows a sigmoid with a sharp threshold (ΔAIC sigmoid vs linear).

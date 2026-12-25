@@ -1,5 +1,7 @@
 # E21 amendment 1: identifiability and two-route check (before the test step)
 
+- **Status:** fixed 2026-12-14, before the test step. Applied in the E21 run (null, one-sided p = 0.77): the two-route check passed before the test step, and the per-pair identifiability analysis, conditional on a pass of the primary test, was not run. See [results/E21](../results/E21/README.md).
+
 Fixed 2026-12-14 while the GCP 1 days were downloading and **before** `variance_channel.py test` (the only step that computes the day excesses and the test) was run. Applies method rules 9 and 10 of [docs/02](../docs/02-marco-de-trabajo.md).
 
 ## 1. Identifiability (rule 9), Lean-checked

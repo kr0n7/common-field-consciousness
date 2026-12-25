@@ -4,7 +4,7 @@
 
 Based on [plantilla-osf.md](plantilla-osf.md) and on [docs/05-experimentos.md](../docs/05-experimentos.md).
 
-- **Status:** draft
+- **Status:** draft, superseded before the run by [E10-ignicion-enjambres.md](E10-ignicion-enjambres.md), the version used for the run. E10 was run 2026-12-10, with a scale extension on 2026-12-11 (Qwen2.5-3B, Llama-3.2-3B, Gemma-3-4B). Results: [results/E10](../results/E10/README.md).
 
 ## Hypotheses
 - H10a: with a limited-capacity board, adoption of an injected signal follows a sigmoid (ΔAIC ≥ 10 against linear).
