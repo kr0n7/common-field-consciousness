@@ -93,4 +93,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). In short: every change goes in through a
 
 ## License and citation
 - Text: [CC BY 4.0](LICENSE). Code and scripts: [MIT](LICENSE-CODE).
-- Cite: see [CITATION.cff](CITATION.cff). Concept DOI for all versions: [10.5281/zenodo.25053163](https://doi.org/10.5281/zenodo.25053163) (resolves to the latest). Each release also gets its own Zenodo DOI; v0.1.0: [10.5281/zenodo.25053164](https://doi.org/10.5281/zenodo.25053164).
+- Cite: see [CITATION.cff](CITATION.cff). Concept DOI for all versions: [10.5281/zenodo.25053163](https://doi.org/10.5281/zenodo.25053163) (resolves to the latest). Each release also gets its own Zenodo DOI; v0.1.0: [10.5281/zenodo.25053164](https://doi.org/10.5281/zenodo.25053164); v0.2.0: [10.5281/zenodo.25301546](https://doi.org/10.5281/zenodo.25301546).
